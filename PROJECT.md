@@ -104,6 +104,9 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 
 | Dataset | Role | Data file | Documentation | Processing notebook | Verification | SHA-256 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 2026 公報候選人層級公報策略 | analysis | [資料](data/processed/bulletin_policy_2026_candidates.csv) | [資料文件](data/processed/bulletin_policy_2026_documentation.ipynb) | [處理](data/code/bulletin_policy_2026.ipynb) | 已重讀驗證 | `c55c2dad19ad41f6d535dbaf9f5fe2dbca05ae2389d862aa05d37754073521f2` |
+| 2026 公報逐項政見與來源 | analysis | [資料](data/processed/bulletin_policy_2026_claims.csv) | [資料文件](data/processed/bulletin_policy_2026_documentation.ipynb) | [處理](data/code/bulletin_policy_2026.ipynb) | 已重讀驗證 | `faed011a5449604f7222ed1227bbcd7634707dce70d5ed6ce60d364d40ab888d` |
+| 2026 公報公報編碼決策快照 | coding input | [資料](data/processed/bulletin_policy_2026_coding.json) | [資料文件](data/processed/bulletin_policy_2026_documentation.ipynb) | [處理](data/code/bulletin_policy_2026.ipynb) | 已重讀驗證 | `0456b1af11ae0f2d679a6a1c0df63f4684698332449a423c66ea43e9935624a0` |
 | social_links_round2_raw_20261114 | raw source manifest | [來源](data/raw/social_links_20261114_round2/file_manifest.json) | [說明](data/raw/social_links_20261114_round2_documentation.ipynb) | not applicable (public source extraction) | 來源bytes/hash核對；14觀察、12候選人；歷史來源非目前帳號核實 | 18573434982326289755a359e7afa495cc60b9edc0659e9502a10e6af78b1223 |
 | candidate_social_links_scope_20261114 | collection / evidence | [資料](data/processed/candidate_social_links_scope_20261114.csv) | [說明](data/processed/social_links_scope_20261114_documentation.ipynb) | [處理](data/code/prepare_social_links_scope_20261114.ipynb)；2026-11-16就地更新：[social_links_20261116.ipynb](data/code/social_links_20261116.ipynb) | 2026-11-16 clean kernel就地更新（楊喬茵指示）：280列×13欄（加三個note欄）、鍵唯一、既有非缺漏格不變；兩輪搜尋後437缺格中補入213格（串仔非官方目錄7、連結頁6、搜尋摘要「不確定」200），另49格為多個同名帳號未填，175格未找到。舊版ac9dab6e…在commit 4529580；20261114說明notebook仍綁舊hash，尚未更新 | d20a9aaafba91da223218505a544c571aa631461b285e364d351ff08c06424e1 |
 | social_link_evidence_added_20261116 | collection / evidence | [資料](data/processed/social_link_evidence_added_20261116.csv) | 見處理筆記本README | [處理](data/code/social_links_20261116.ipynb) | 2026-11-16 clean kernel；957筆帳號觀察（含排除與較弱層級）、鍵唯一、來源檔hash與標題原文核對 | a584a27d7a5d3c02d0efff9177fd9f681a1780b129b5e6e8a4501b1531c21f5b |
@@ -3643,6 +3646,9 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 
 | Name | Contribution | Commit reference |
 | --- | --- | --- |
+| RUEI-HSIANG, CHANG（AI 協助） | [公報向量十二組逐例核查](finding/bulletin_embedding_walkthrough_2026.ipynb)，重新編碼 22 個段落與 19 份全文，核對原始文字、向量與三群相似度。 | 待提交 |
+| RUEI-HSIANG, CHANG（AI 協助） | [既有背景三群的公報比較](finding/bulletin_comparison_existing_clusters_2026.ipynb)，核對 266 份全文向量、四項政見指標及三群原文例句。 | 待提交 |
+| RUEI-HSIANG, CHANG（AI 協助） | [2026 公報 S5、S6、S7、S10](data/code/bulletin_policy_2026.ipynb)，逐項保留來源與編碼，並驗證候選人彙總。 | 待提交 |
 | 張睿庠 | [2026公報政見逐人逐段向量與來源查核](report/bulletin_embeddings_2026.md) | 待提交 |
 | 楊喬茵（AI協助） | [2026選舉公報抽取](data/code/bulletin_2026.ipynb)：下載45份公報，抽出279/280位候選人的號次、出生日期、性別、出生地、政黨、學歷、經歷與政見全文（政見184人為OCR；游智彬資格不符未列公報） | `6ab71fe`（已推送並核對：2026-11-18 origin/main 指向此 commit） |
 | 楊喬茵（AI協助） | [280人社群連結第三輪補查](data/code/social_links_20261116.ipynb)：兩輪搜尋，437缺格補入213格（200格為搜尋摘要「不確定」層級，待人工點開確認），就地更新整合表並加note欄；證據表957筆 | `161adeb`（已推送並核對：2026-11-16 origin/main 指向此 commit） |
