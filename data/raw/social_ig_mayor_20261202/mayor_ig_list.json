@@ -1,0 +1,497 @@
+[
+{
+"key": "2026-C1-002",
+"name": "沈伯洋",
+"city": "臺北市",
+"office": "直轄市長",
+"handle": "pumashen",
+"prior": "source_attribution_verified_previous_round",
+"verdict": "本人_先前來源核對"
+},
+{
+"key": "2026-C1-005",
+"name": "蔣萬安",
+"city": "臺北市",
+"office": "直轄市長",
+"handle": "wanan.chiang",
+"prior": "source_attribution_verified_previous_round",
+"verdict": "本人_先前來源核對"
+},
+{
+"key": "2026-C1-007",
+"name": "蘇巧慧",
+"city": "新北市",
+"office": "直轄市長",
+"handle": "su.chiaohui",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C1-008",
+"name": "李四川",
+"city": "新北市",
+"office": "直轄市長",
+"handle": "hammer__lee",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C1-010",
+"name": "張善政",
+"city": "桃園市",
+"office": "直轄市長",
+"handle": "sancheng624",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "本人"
+},
+{
+"key": "2026-C1-011",
+"name": "黃世杰",
+"city": "桃園市",
+"office": "直轄市長",
+"handle": "schuanglawyer",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C1-012",
+"name": "何欣純",
+"city": "臺中市",
+"office": "直轄市長",
+"handle": "a_chun1973",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C1-013",
+"name": "江啟臣",
+"city": "臺中市",
+"office": "直轄市長",
+"handle": "taichungjohnny",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C1-015",
+"name": "謝龍介",
+"city": "臺南市",
+"office": "直轄市長",
+"handle": "hsiehlungchieh",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C1-017",
+"name": "葉人文",
+"city": "臺南市",
+"office": "直轄市長",
+"handle": "tainanyesman",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C1-018",
+"name": "陳亭妃",
+"city": "臺南市",
+"office": "直轄市長",
+"handle": "chen_tingfei",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C1-019",
+"name": "張靜",
+"city": "高雄市",
+"office": "直轄市長",
+"handle": "mm1i2tw",
+"prior": "uncertain_search_profile_name_only",
+"verdict": "非本人_同名一般人"
+},
+{
+"key": "2026-C1-020",
+"name": "賴瑞隆",
+"city": "高雄市",
+"office": "直轄市長",
+"handle": "zenolai",
+"prior": "source_attribution_verified_previous_round",
+"verdict": "本人_先前來源核對"
+},
+{
+"key": "2026-C1-022",
+"name": "柯志恩",
+"city": "高雄市",
+"office": "直轄市長",
+"handle": "prof.kochihen",
+"prior": "source_attribution_verified_previous_round",
+"verdict": "本人_先前來源核對"
+},
+{
+"key": "2026-C2-024",
+"name": "鄭朝方",
+"city": "新竹縣",
+"office": "縣（市）長",
+"handle": "new.change13",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-025",
+"name": "朱定瑀",
+"city": "新竹縣",
+"office": "縣（市）長",
+"handle": "chenanan645",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-026",
+"name": "徐欣瑩",
+"city": "新竹縣",
+"office": "縣（市）長",
+"handle": "shesingingtw",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-027",
+"name": "陳品安",
+"city": "苗栗縣",
+"office": "縣（市）長",
+"handle": "vote4pinan",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-028",
+"name": "鍾東錦",
+"city": "苗栗縣",
+"office": "縣（市）長",
+"handle": "tungchinchung",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "待討論_身分相符但窗口內無選舉貼文"
+},
+{
+"key": "2026-C2-030",
+"name": "陳素月",
+"city": "彰化縣",
+"office": "縣（市）長",
+"handle": "sayyessayhi",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-031",
+"name": "邱建富",
+"city": "彰化縣",
+"office": "縣（市）長",
+"handle": "chenfu168",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-032",
+"name": "魏平政",
+"city": "彰化縣",
+"office": "縣（市）長",
+"handle": "weipingcheng0616",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-033",
+"name": "温世政",
+"city": "南投縣",
+"office": "縣（市）長",
+"handle": "wen_shih_cheng",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-034",
+"name": "許淑華",
+"city": "南投縣",
+"office": "縣（市）長",
+"handle": "shuhua_hsu",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-035",
+"name": "吳炳輝",
+"city": "雲林縣",
+"office": "縣（市）長",
+"handle": "r50144",
+"prior": "uncertain_search_profile_name_only",
+"verdict": "無法判定_私人帳號"
+},
+{
+"key": "2026-C2-036",
+"name": "張嘉郡",
+"city": "雲林縣",
+"office": "縣（市）長",
+"handle": "dr.chiachunchang",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-037",
+"name": "劉建國",
+"city": "雲林縣",
+"office": "縣（市）長",
+"handle": "liu.cn.ko",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-040",
+"name": "蔡易餘",
+"city": "嘉義縣",
+"office": "縣（市）長",
+"handle": "chiayionefish",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-041",
+"name": "蘇清泉",
+"city": "屏東縣",
+"office": "縣（市）長",
+"handle": "ptdrsu",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-042",
+"name": "周春米",
+"city": "屏東縣",
+"office": "縣（市）長",
+"handle": "choulittlerice",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-044",
+"name": "吳宗憲",
+"city": "宜蘭縣",
+"office": "縣（市）長",
+"handle": "jameswu_not_jacky",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-046",
+"name": "林國漳",
+"city": "宜蘭縣",
+"office": "縣（市）長",
+"handle": "lin.kuo.chang",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-048",
+"name": "游淑貞",
+"city": "花蓮縣",
+"office": "縣（市）長",
+"handle": "candyyu1125",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-049",
+"name": "張峻",
+"city": "花蓮縣",
+"office": "縣（市）長",
+"handle": "changjun.hl",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-050",
+"name": "魏嘉賢",
+"city": "花蓮縣",
+"office": "縣（市）長",
+"handle": "weijiaxian_hualien",
+"prior": "unverified_lead",
+"verdict": "無法判定_帳號不存在"
+},
+{
+"key": "2026-C2-052",
+"name": "陳瑩",
+"city": "臺東縣",
+"office": "縣（市）長",
+"handle": "asenayig",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-053",
+"name": "吳秀華",
+"city": "臺東縣",
+"office": "縣（市）長",
+"handle": "wu_h0501",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-056",
+"name": "吳淑瑾",
+"city": "澎湖縣",
+"office": "縣（市）長",
+"handle": "wu_shuchin",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-058",
+"name": "周倪安",
+"city": "澎湖縣",
+"office": "縣（市）長",
+"handle": "nianchou123123",
+"prior": "uncertain_search_profile_name_only",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-061",
+"name": "葉竹林",
+"city": "澎湖縣",
+"office": "縣（市）長",
+"handle": "yehchulin2020",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-062",
+"name": "洪和成",
+"city": "金門縣",
+"office": "縣（市）長",
+"handle": "honghercheng",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-063",
+"name": "李文良",
+"city": "金門縣",
+"office": "縣（市）長",
+"handle": "2026kmliang",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-065",
+"name": "陳玉珍",
+"city": "金門縣",
+"office": "縣（市）長",
+"handle": "lovekinmen",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-066",
+"name": "張國威",
+"city": "金門縣",
+"office": "縣（市）長",
+"handle": "wdgogogo",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-069",
+"name": "王忠銘",
+"city": "連江縣",
+"office": "縣（市）長",
+"handle": "cmwang1958",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "待討論_身分相符但窗口內無選舉貼文"
+},
+{
+"key": "2026-C2-071",
+"name": "謝國樑",
+"city": "基隆市",
+"office": "縣（市）長",
+"handle": "kl_george_hsieh",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-073",
+"name": "童子瑋",
+"city": "基隆市",
+"office": "縣（市）長",
+"handle": "tungtung_keelung",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-074",
+"name": "高虹安",
+"city": "新竹市",
+"office": "縣（市）長",
+"handle": "drannkao2021",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-075",
+"name": "莊競程",
+"city": "新竹市",
+"office": "縣（市）長",
+"handle": "legislator2020",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-076",
+"name": "何志勇",
+"city": "新竹市",
+"office": "縣（市）長",
+"handle": "chihyungho",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-077",
+"name": "黃宏成台灣阿成世界偉人財神總統",
+"city": "嘉義市",
+"office": "縣（市）長",
+"handle": "hu73911",
+"prior": "uncertain_search_profile_role_match",
+"verdict": "無法判定_窗口內無貼文"
+},
+{
+"key": "2026-C2-078",
+"name": "陳愷璜",
+"city": "嘉義市",
+"office": "縣（市）長",
+"handle": "lv50317",
+"prior": "uncertain_search_profile_name_only",
+"verdict": "無法判定_私人帳號"
+},
+{
+"key": "2026-C2-079",
+"name": "張啓楷",
+"city": "嘉義市",
+"office": "縣（市）長",
+"handle": "qikai.zhang01",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-080",
+"name": "王美惠",
+"city": "嘉義市",
+"office": "縣（市）長",
+"handle": "ahueimoto",
+"prior": "unverified_lead",
+"verdict": "本人"
+},
+{
+"key": "2026-C2-081",
+"name": "王義成",
+"city": "嘉義市",
+"office": "縣（市）長",
+"handle": "jason243036",
+"prior": "uncertain_search_profile_name_only",
+"verdict": "無法判定_窗口內無貼文"
+}
+]
