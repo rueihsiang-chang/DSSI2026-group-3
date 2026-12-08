@@ -36,6 +36,10 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 
 ## Student Preferences
 
+- 2026-12-08（楊喬茵／S8、S9主視覺編碼）：[編碼規則](report/s8_s9_codebook_20261208.md)經學生確認——S8光環人物為總統、各黨黨主席，議員另含同黨縣市長候選人；只依看板上印的姓名或報導文字判斷人物，不靠長相；本人任一張看板出現即記1，看過至少一張且沒有才記0。S9本人任一張看板以所屬政黨黨色為主色即記1；無黨籍及無公認黨色的政黨記NA不入分母。找不到本人看板者S8、S9留空記「未取得」，不記0；Google AI模式回答只當找來源的線索。黨色對照（含民眾黨白底不算、青綠才算）為Claude暫定，待小組確認；時間窗、政黨所掛合體看板、「任一張」與主要主視覺不一致、同名候選人等5項待小組決定（見規則第七節）。
+
+- 2026-12-08（楊喬茵／分群定案）：確定[臺灣情境權重分群](finding/candidate_pam_taiwan_weights_20261208.ipynb)為現行主版本。決定：縣市長（80人）與臺北、高雄議員（187人）分開分群、分開設權重，用267人；各變數先調整為實際貢獻相等再乘倍數——縣市長 年齡1、性別0.5、學歷0.5、政黨1.5、首次參選1、政治家族0.5；議員 年齡2、性別1、學歷0.5、政黨0.5、首次參選1、政治家族0.5。過程中楊喬茵判斷家族權重過重（原1.5–2倍時群別等於首次參選×家族組合），改0.5、首次參選改1；議員年齡、性別加重是比較年齡1.5／性別1等組合後選定，已知穩定度較低（平均ARI 0.704）。**G6政治家族新定義**：三親等內血親或姻親，或配偶，曾任公職；里長（含村里長）不算，一般軍職與常任文官仍不算；配偶經楊喬茵確認要算。87→80人（7人原依據僅里長改0，紀建漢改以姑姑紀政為依據）。權重依據為AI整理的臺灣地方政治文獻建議（派系與家族傳承、去政黨標籤化、SNTV、婦女保障名額），倍數本身屬學生決定的研究判斷。
+
 - 2026-11-11（清理舊finding）：使用者要求移除G5/G6兩欄分群finding；已刪兩市209／210人、全國351人及兩市群特徵共4份finding Notebook、4份伴隨報告與4個圖檔目錄。保留原始／整理後資料與資料準備、資料文件，避免破壞G1–G6及S1輸入。原producer缺檔已在索引／文件註記，不冒稱可重跑舊finding；目前有效finding為G1–G6完整189人方法比較。11/10舊簡報未在本次刪除範圍，不作現行結論。
 
 - 2026-11-11（最新分群更正）：使用者明確要求G1–G6共同分群，取代只用G5/G6；選擇只保留六欄完整189人（11首長／178議員），排除21位缺年齡且全為首次參選議員。PAM與average-linkage Gower比較，限定提案K3–5與每群至少8人之候選解為合併PAM3、議員PAM4，結果探索性且議員對學歷處理敏感；[完整結果](report/taipei_kaohsiung_g1_g6_model_comparison_20261111.md)。舊兩欄finding其後依使用者要求移除；S1之210人資料快照保留。
@@ -88,7 +92,7 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | Data sources / documentation | CEC 2026 登記 PDF、轉表及 2001–2022 縣市長既有整理表；見下方 Data Artifacts |
 | Unit of observation | 2026 候選人登記；歷史線索為一筆歷史姓名命中 |
 | 2026-10-18 additional collection | 議員登記1,502、MOI名錄872、立委現任113／離職10，分表保存；Meta13次存取未取得可驗證貼文；三份新增Notebook已執行，見本次資料列與蒐集紀錄 |
-| Current task / target variables | [G1–G6方法比較11/11](report/taipei_kaohsiung_g1_g6_model_comparison_20261111.md)：完整189人，六欄等權Gower；比較PAM與階層式K2–5；提案條件內候選解合併PAM3（48／77／64）、議員PAM4（72／28／47／31），bootstrap與學歷敏感度揭露，非定案類型；首長11只探索。舊兩欄finding及報告已移除；全國500人補值與S1 210人工作單保留資料快照，未將新C群覆寫其中。11/10舊簡報非現行結論。   目前另推進[189人S1–S10蒐集](report/strategy_collection_20261111.md)：帳號線索122人、來源歸屬核對49人；賴瑞隆FB兩篇試抓確認窗口活躍，S2–S10尚未齊。 |
+| Current task / target variables | **現行主分群（2026-12-08定案）**：[臺灣情境權重PAM](finding/candidate_pam_taiwan_weights_20261208.ipynb)，縣市長4群（曾參選無黨籍／小黨23、首次參選20、藍營家族居多19、綠營家族居多18），議員5群（40多歲男性偏綠45、50多歲女性偏藍42、60歲以上男性39、40歲以下女性家族居多31、首次參選30）；[群別對照](finding/candidate_pam_taiwan_weights_20261208_assets/cluster_labels_tw_weights.csv)。穩定度縣市長0.783、議員0.704，個別歸群不宜過度解讀。11/11（189人）與11/14（政黨光譜k=3/4）分群改為歷史版本；12/08臺北議員與全臺縣市長的地圖政見finding仍使用11/14政黨光譜k=4群別，尚未改用新分群。 **S8／S9主視覺（2026-12-08）**：280人中242人已編碼、38人未取得看板（S8＝1共58人、0共162人、22人待確認；S9＝1共125人、0共43人、NA 66人）；Claude單人編碼、57列有待複查旗標；[規則](report/s8_s9_codebook_20261208.md)。已整理為[處理後資料](data/processed/visual_s8_s9_20261208.csv)（[處理](data/code/visual_s8_s9_20261208.ipynb)），含S8_status／S9_status狀態欄，分析時只用coded列：S8＝1占26.4%（分母220）、S9＝1占74.4%（分母168）。  以下為先前紀錄：[G1–G6方法比較11/11](report/taipei_kaohsiung_g1_g6_model_comparison_20261111.md)：完整189人，六欄等權Gower；比較PAM與階層式K2–5；提案條件內候選解合併PAM3（48／77／64）、議員PAM4（72／28／47／31），bootstrap與學歷敏感度揭露，非定案類型；首長11只探索。舊兩欄finding及報告已移除；全國500人補值與S1 210人工作單保留資料快照，未將新C群覆寫其中。11/10舊簡報非現行結論。   目前另推進[189人S1–S10蒐集](report/strategy_collection_20261111.md)：帳號線索122人、來源歸屬核對49人；賴瑞隆FB兩篇試抓確認窗口活躍，S2–S10尚未齊。 |
 | Assignment constraints | 待填 |
 
 ## Data Artifacts
@@ -104,6 +108,16 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 
 | Dataset | Role | Data file | Documentation | Processing notebook | Verification | SHA-256 |
 | --- | --- | --- | --- | --- | --- | --- |
+| 行政區／縣市界線地圖底圖 taipei_map_2026（臺北議員與全臺縣市長地圖共用） | raw source | [資料](data/raw/taipei_map_2026/towns-10t.json) | [來源紀錄](data/raw/taipei_map_2026/source_manifest.json) | not applicable (source) | 2026-12-08 自 taiwan-atlas 1.0.1（MIT；轉自內政部鄉鎮市區界線，簡化版）下載，未改動；368鄉鎮市區、臺北12區 | `51ced4b861185cb6b6f2e8cfdb840f225f0945189188d3f88c9aed0557cd0426` |
+| 全臺縣市長候選人k=4群別與政見占比 | analysis | [資料](data/processed/taiwan_head_cluster_policy_2026.csv) | 見處理筆記本README（processed-data 文件待建立） | [處理](data/code/taiwan_head_cluster_map_2026.ipynb) | 2026-12-08 clean kernel；80列鍵唯一（直轄市長23、縣（市）長57、22縣市）；另記各縣市公報首長候選人總數（81人，魏造文未分群）；九類占比合計=1（74人有占比）；存檔後重讀比對通過 | `4ff0684ed21827a712bae7a7a0b1eb4e57741b7856cb0c40dbc2a3d760b05a6b` |
+| 全臺22縣市界線頂點 | analysis（地圖底圖） | [資料](data/processed/taiwan_county_polygons_2026.csv) | 見處理筆記本README（processed-data 文件待建立） | [處理](data/code/taiwan_head_cluster_map_2026.ipynb) | 2026-12-08 clean kernel；28,020列；22縣市與候選人表一致；環首尾閉合、經緯度範圍核對；存檔後重讀比對通過；簡化界線僅供示意 | `56d906b87f48fad777aec9fd551f547bce58cc6dcd2cbc2b3d39c4cecd91e117` |
+| 臺北市候選人k=4群別與政見占比 | analysis | [資料](data/processed/taipei_cluster_policy_2026.csv) | 見處理筆記本README（processed-data 文件待建立） | [處理](data/code/taipei_cluster_map_2026.ipynb) | 2026-12-08 clean kernel；96列鍵唯一（市長6、議員90）；選區由鍵解析並與公報檔名交叉核對；九類占比合計=1（90人有占比）；存檔後重讀比對通過；群別輸入為finding/candidate_pam_party_spectrum_assets/cluster_labels_spectrum_k3_k4.csv（hash 48891f2d…） | `3c2343ab29b8e722b8286a7ba7846d6dcafcef3da13136db5bb9dc01ce15f3a7` |
+| 臺北市12行政區界線頂點（議員選區對應） | analysis（地圖底圖） | [資料](data/processed/taipei_district_polygons_2026.csv) | 見處理筆記本README（processed-data 文件待建立） | [處理](data/code/taipei_cluster_map_2026.ipynb) | 2026-12-08 clean kernel；3,417列；12區、6選區各2區（依2026議員公報選區標題核對）；環首尾閉合、經緯度範圍核對；存檔後重讀比對通過；簡化界線僅供示意 | `2de61b117aee314bc966ef620a40cf808915128edf90a7da69d72c6896451197` |
+| G6新定義決定紀錄 g6_kin3_no_village_chief_20261208 | raw source（學生決定） | [資料](data/raw/student_decisions_20261208/g6_kin3_no_village_chief_20261208.csv) | [說明](data/code/recode_g6_kin3_20261208.ipynb) | not applicable（逐人檢視G6證據後記錄） | 2026-12-08；8列（7人改0、1人改依據）、鍵唯一；處理notebook逐列核對原值與證據含「里長」 | 63f9f9feb58ad4cfc6cc2c35738b6ac7f45a056ebb816f62ee14557b74fb072b |
+| 267人G1–G6分析檔（G6新定義）candidates_scope_g1_g6_20261208 | analysis | [資料](data/processed/candidates_scope_g1_g6_20261208.csv) | 見處理筆記本README（processed-data 文件待建立） | [處理](data/code/recode_g6_kin3_20261208.ipynb) | 2026-12-08 clean kernel；267列×56欄、鍵唯一；只有7人G6 1→0（87→80），其他欄位不變；新增G6_before／rule／changed／change_reason四欄；存檔後重讀比對通過；輸入為20261110檔LF版（SHA 94469ef7…，與登記之CRLF版同內容） | 9badc1f3c6e3bfdd2cd8669f6ec25b8bcc4d40cc761572b06b9b35ee9b2e2385 |
+| 臺灣情境權重分群群別 cluster_labels_tw_weights | analysis output（現行主分群） | [資料](finding/candidate_pam_taiwan_weights_20261208_assets/cluster_labels_tw_weights.csv) | [finding](finding/candidate_pam_taiwan_weights_20261208.ipynb) | [finding](finding/candidate_pam_taiwan_weights_20261208.ipynb) | 2026-12-08 clean kernel；267列、鍵唯一；縣市長k=4（23／20／19／18）、議員k=5（45／42／39／31／30）；存檔後重讀核對 | ab4fe4a7ab1f1c724f4dac4e3a33ba1308fc3f93d6c47f12493d9077231ef8cd |
+| S8／S9主視覺人工編碼原始紀錄 s8_s9_manual_codes_20261208 | raw source（人工編碼） | [資料](data/raw/visual_s8_s9_20261208/s8_s9_manual_codes_20261208.csv) | [說明](data/raw/visual_s8_s9_20261208/README.md) | not applicable（Claude 2026-12-08 依[規則](report/s8_s9_codebook_20261208.md)單人編碼） | 2026-12-08；280列鍵唯一；自data/temp逐位元組複製，未改動 | 0787ef4e84d5579356779798e7738e6e1970880e3ad1a26a8d0ddee92888d248 |
+| S8／S9主視覺編碼 visual_s8_s9_20261208 | analysis | [資料](data/processed/visual_s8_s9_20261208.csv) | 見處理筆記本README（processed-data 文件待建立） | [處理](data/code/visual_s8_s9_20261208.ipynb) | 2026-12-08 clean kernel；280列×19欄、鍵唯一、公職與選區人數核對；原16欄值不變，加S8_status（coded 220／pending_review 22／not_obtained 38）、S9_status（coded 168／not_applicable 66／pending_review 8／not_obtained 38）、has_review_flag（57）；存檔後重讀比對通過；單人編碼、黨色對照暫定 | 7c0e8a6248ea49475ff6256ea2dc211632e7bfb7b011b63c5de322c41d174eb3 |
 | 2026 公報候選人層級公報策略 | analysis | [資料](data/processed/bulletin_policy_2026_candidates.csv) | [資料文件](data/processed/bulletin_policy_2026_documentation.ipynb) | [處理](data/code/bulletin_policy_2026.ipynb) | 已重讀驗證 | `c55c2dad19ad41f6d535dbaf9f5fe2dbca05ae2389d862aa05d37754073521f2` |
 | 2026 公報逐項政見與來源 | analysis | [資料](data/processed/bulletin_policy_2026_claims.csv) | [資料文件](data/processed/bulletin_policy_2026_documentation.ipynb) | [處理](data/code/bulletin_policy_2026.ipynb) | 已重讀驗證 | `faed011a5449604f7222ed1227bbcd7634707dce70d5ed6ce60d364d40ab888d` |
 | 2026 公報公報編碼決策快照 | coding input | [資料](data/processed/bulletin_policy_2026_coding.json) | [資料文件](data/processed/bulletin_policy_2026_documentation.ipynb) | [處理](data/code/bulletin_policy_2026.ipynb) | 已重讀驗證 | `0456b1af11ae0f2d679a6a1c0df63f4684698332449a423c66ea43e9935624a0` |
@@ -3646,6 +3660,10 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 
 | Name | Contribution | Commit reference |
 | --- | --- | --- |
+| 楊喬茵（AI協助：Claude Code） | [全臺縣市長四群地圖與政見差異](finding/taiwan_head_cluster_policy_map_2026.ipynb)：沿用政黨光譜PAM k=4群別，80位首長候選人；每群一張全臺縣市地圖（[資料準備](data/code/taiwan_head_cluster_map_2026.ipynb)），比較九類政見占比（95% CI、Kruskal–Wallis、兩大組Welch t） | 待提交 |
+| 楊喬茵（AI協助：Claude Code） | [臺北市四群候選人地圖與政見差異](finding/taipei_cluster_policy_map_2026.ipynb)：沿用政黨光譜PAM k=4群別，臺北議員90人；每群一張選區地圖（[資料準備](data/code/taipei_cluster_map_2026.ipynb)），比較九類政見占比（95% CI、Kruskal–Wallis、兩大組Welch t） | 待提交 |
+| 楊喬茵（AI協助：Claude Code） | [臺灣情境權重分群（現行主版本）](finding/candidate_pam_taiwan_weights_20261208.ipynb)：縣市長與議員分開設權重的Gower＋PAM，含穩定度、敏感度與二元變數診斷；[G6新定義改碼](data/code/recode_g6_kin3_20261208.ipynb)（三親等內或配偶、里長不算） | 待提交 |
+| 楊喬茵（AI協助：Claude Code） | [S8／S9主視覺編碼規則](report/s8_s9_codebook_20261208.md)與280人看板編碼（242人已編碼）；[處理](data/code/visual_s8_s9_20261208.ipynb)為[處理後資料](data/processed/visual_s8_s9_20261208.csv) | 待提交 |
 | RUEI-HSIANG, CHANG（AI 協助） | [公報向量十二組逐例核查](finding/bulletin_embedding_walkthrough_2026.ipynb)，重新編碼 22 個段落與 19 份全文，核對原始文字、向量與三群相似度。 | 待提交 |
 | RUEI-HSIANG, CHANG（AI 協助） | [既有背景三群的公報比較](finding/bulletin_comparison_existing_clusters_2026.ipynb)，核對 266 份全文向量、四項政見指標及三群原文例句。 | 待提交 |
 | RUEI-HSIANG, CHANG（AI 協助） | [2026 公報 S5、S6、S7、S10](data/code/bulletin_policy_2026.ipynb)，逐項保留來源與編碼，並驗證候選人彙總。 | 待提交 |
@@ -3682,7 +3700,7 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | 楊喬茵（AI協助） | [臺北市、高雄市議員G1／G3／G5缺口補查](data/code/council_tk_gaps_20261104.ipynb)：79人／208格補上137格（皆手動查核；未併入主表），新聞全文閱讀、中選會歷屆紀錄身分核對，370頁原始來源保存 | [`cc732a1`](https://github.com/youngyooung5408/DSSI2026-group-3/commit/cc732a10a445bb5b2d70f91a397488b79b90c54e)（已推送並核對） |
 | 楊喬茵（AI協助） | [縣市首長G1–G5缺口補查](data/code/mayor_gaps_20261104.ipynb)：23人／35格補上34格（皆手動查核；未併入主表），G5判定標準修訂，79頁原始來源保存 | [`9195b3a`](https://github.com/youngyooung5408/DSSI2026-group-3/commit/9195b3ab307873ec4f6bd5ba424ba3ff1da5be25)（已推送並核對） |
 | 楊喬茵（AI協助） | [臺北市、高雄市議員G1–G6缺值人工核對工作單](data/code/manual_check_worklist_20261104.ipynb)：383格／175人，含核對規則、既有線索與回填欄；人工核對尚未開始 | [`9195b3a`](https://github.com/youngyooung5408/DSSI2026-group-3/commit/9195b3ab307873ec4f6bd5ba424ba3ff1da5be25)（已推送並核對） |
-| 楊喬茵（AI協助：Claude） | [首長IG帳號本人核對、S1–S4與互動數](data/code/mayor_ig_social_20261202.ipynb)：55帳號核對（47本人），窗口貼文數與Reels觀看數，每帳號抽10篇共446篇的讚數、留言數與S3／S4編碼（Claude單人），[編碼規則](report/s3_s4_codebook_draft_20261202.md) | 待提交 |
+| 楊喬茵（AI協助：Claude） | [首長IG帳號本人核對、S1–S4與互動數](data/code/mayor_ig_social_20261202.ipynb)：55帳號核對（47本人），窗口貼文數與Reels觀看數，每帳號抽10篇共446篇的讚數、留言數與S3／S4編碼（Claude單人），[編碼規則](report/s3_s4_codebook_draft_20261202.md) | [b424a6d](https://github.com/youngyooung5408/DSSI2026-group-3/commit/b424a6d)（已推送並核對：2026-12-08 唯讀 ls-remote 遠端 main ffb2cfa 包含此 commit） |
 | RUEI-HSIANG, CHANG（AI協助） | [G1–G6補查與G5／三親等配偶核對](report/g1_g6_audit_20261104.md)：1,583人稽核、35首次來源、43新增非首次、93政治家族正值；原始保存、處理與文件筆記本驗證 | 待提交（貢獻紀錄未完成） |
 | 張睿庠（AI協助） | [第三方網頁快照金鑰清理](report/source_capture_security_20261019.md)、來源指紋／文件維護與提交前掃描器；原始版本私存，遠端舊歷史未清除 | 待提交（貢獻紀錄未完成） |
 | 張睿庠（AI協助） | [第九輪10人政府人物／角色名錄與9人跨公職生日核對](report/municipal_roles_round9_20261019.md)、申報級別／來源分層及版本文件 | 待提交（貢獻紀錄未完成） |

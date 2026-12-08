@@ -1,0 +1,10 @@
+{
+  "file": "data/raw/taipei_map_2026/towns-10t.json",
+  "sha256": "51ced4b861185cb6b6f2e8cfdb840f225f0945189188d3f88c9aed0557cd0426",
+  "source_url": "https://cdn.jsdelivr.net/npm/taiwan-atlas@1.0.1/towns-10t.json",
+  "package": "taiwan-atlas 1.0.1 (https://github.com/dkaoster/taiwan-atlas), MIT license",
+  "upstream": "套件說明：TopoJSON 轉自中華民國內政部鄉鎮市區界線；10t 為簡化版，適合示意地圖，不適合精確面積或界線判定",
+  "downloaded": "2026-12-08",
+  "format": "TopoJSON; objects towns/counties/nation; 臺北市以「台北市」COUNTYNAME 表示，共 12 行政區",
+  "unchanged": true
+}
