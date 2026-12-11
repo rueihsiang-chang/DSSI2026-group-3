@@ -1,0 +1,9 @@
+﻿candidate_key,candidate_name,field,value,method,note
+2026|直轄市議員|桃園市第2選舉區|呂學記,呂學記,birth_roc,51-8-24,manual_visual_reading,文字層缺「日」的數字，目視公報桃園第2選區第1頁卡片判讀
+2026|直轄市議員|桃園市第3選舉區|段林淑婷,段林淑婷,birth_roc,70-9-27,manual_visual_reading,文字層缺「日」的數字，目視公報桃園第3選區第1頁卡片判讀
+2026|直轄市議員|臺中市第17選舉區|瓦力司．比尤,瓦力司‧比尤,name,瓦力司．比尤,name_normalization,公報間隔號與名冊不同，對應名冊寫法
+2026|直轄市議員|臺中市第12選舉區|黃佳恬,黄佳恬,name,黃佳恬,name_normalization,公報用簡體「黄」，對應名冊「黃」
+2026|直轄市議員|臺南市第9選舉區|李啓維,啟李維,name,李啓維,manual_visual_reading,臺南文字層字序錯亂且字形不同，依卡片圖檔對應名冊
+2026|直轄市議員|臺南市第10選舉區|蔡筱薇,蔡筱,name,蔡筱薇,manual_visual_reading,臺南文字層缺字，依卡片圖檔對應名冊
+2026|直轄市議員|臺南市第1選舉區|陳詩薇,陳詩,name,陳詩薇,manual_visual_reading,臺南文字層缺字，依卡片圖檔對應名冊
+2026|直轄市議員|桃園市第7選舉區|張兆恩,張兆恩,G3_education_level,大學以下,unpublished_lowest_rule,公報學歷欄空白（目視卡片確認）；2026-12-10 網路搜尋「張兆恩 桃園市議員 候選人 學歷」未查得，依未公開歸大學以下規則

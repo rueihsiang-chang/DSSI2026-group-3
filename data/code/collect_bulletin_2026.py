@@ -1,7 +1,9 @@
 """Download 2026 (民國115年) CEC election bulletins (選舉公報) for the 280-candidate scope.
 
 Scope: every county/city head (縣市長) bulletin in all 22 counties, plus the
-Taipei and Kaohsiung city-council (市議員) bulletins.
+Taipei and Kaohsiung city-council (市議員) bulletins; New Taipei city-council
+bulletins added 2026-12-08; Taoyuan, Taichung and Tainan added 2026-12-10; council
+bulletins of the remaining 16 counties/cities (縣市議員) also added 2026-12-10.
 
 Source: https://eebulletin.cec.gov.tw/ directory listing (?dir=115/...). PDFs are
 saved unchanged under data/raw/cec_bulletin_2026/<county>/<office folder>/ with a
@@ -19,7 +21,8 @@ BASE = 'https://eebulletin.cec.gov.tw/'
 RAW = ROOT / 'data/raw/cec_bulletin_2026'
 UA = ('Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 '
       '(KHTML, like Gecko) Chrome/130.0 Safari/537.36')
-COUNCIL_COUNTIES = ('臺北市', '高雄市')
+COUNCIL_COUNTIES = ('臺北市', '高雄市', '新北市', '桃園市', '臺中市', '臺南市')  # 新北市 2026-12-08、桃園／臺中／臺南 2026-12-10 依楊喬茵要求加入
+ALL_COUNCILS = True  # 2026-12-10 依楊喬茵要求加入其餘 16 縣市的縣（市）議員公報
 
 
 def get(url):
@@ -48,8 +51,10 @@ def main():
         time.sleep(1)
         offices, _ = listing(cdir)
         wanted = [o for o in offices if re.search(r'/01(市長|縣長)$', o)]
-        if county in COUNCIL_COUNTIES:
-            wanted += [o for o in offices if re.search(r'/02市議員$', o)]
+        if county in COUNCIL_COUNTIES or ALL_COUNCILS:
+            council = [o for o in offices if re.search(r'/02(市|縣)議員$', o)]
+            assert len(council) == 1, (cdir, offices)
+            wanted += council
         assert any(re.search(r'/01(市長|縣長)$', o) for o in wanted), (cdir, offices)
         for odir in wanted:
             time.sleep(1)

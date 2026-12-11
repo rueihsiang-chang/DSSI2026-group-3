@@ -1,0 +1,7 @@
+﻿candidate_key,candidate_name,field,value,method,note
+2026|直轄市議員|新北市第7選舉區|許昭興,許昭興,birth_roc,60-3-6,manual_visual_reading,文字層數字與「基本資料」標題交錯，目視公報第7選區第1頁卡片判讀
+2026|直轄市議員|新北市第7選舉區|陳以樂,陳以樂,birth_roc,80-7-11,manual_visual_reading,文字層數字與標題交錯（易誤讀為87），目視公報第7選區第1頁卡片判讀
+2026|直轄市議員|新北市第6選舉區|游輝宂,游輝宂,name,游輝宂,text_layer_order_fix,文字層將姓名讀為「宂游輝」（字序錯亂），依名冊同選區姓名對應
+2026|直轄市議員|新北市第13選舉區|王珍珍,王珍珍,G3_education_level,大學以下,unpublished_lowest_rule,2026公報學歷欄空白（目視確認），網路搜尋未查得學歷；依2026-11-08規則未公開歸大學以下並加旗標
+2026|直轄市議員|新北市第3選舉區|簡麗花,簡麗花,G3_education_level,大學以下,unpublished_lowest_rule,2026公報學歷欄空白（目視確認），網路搜尋未查得學歷；依2026-11-08規則未公開歸大學以下並加旗標
+2026|直轄市議員|新北市第5選舉區|黃淑珍,黃淑珍,G3_education_level,大學以下,unpublished_lowest_rule,2026公報學歷欄空白（目視確認），網路搜尋未查得學歷；依2026-11-08規則未公開歸大學以下並加旗標
