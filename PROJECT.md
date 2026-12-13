@@ -8,10 +8,10 @@
 
 | Field | Details |
 | --- | --- |
-| Remote repository | https://github.com/youngyooung5408/DSSI2026-group-3 （學生本次確認的目標網址） |
+| Remote repository | https://github.com/rueihsiang-chang/DSSI2026-group-3 （2026-12-14 推送時 GitHub 回報 repo 已由 youngyooung5408/DSSI2026-group-3 搬到此處；舊網址仍會轉址。本機 origin 尚待學生改為新網址） |
 | Target branch | main |
-| Setup status | 本機repository位於data-science-course，分支main；學生完成rebase、來源配置token清理與amend後，研究提交為43fa665。本輪提交技能修訂仍為本地未提交；AI未執行Git寫入。 |
-| Last push verification | 2026-11-10以唯讀git ls-remote實際回讀遠端main=43fa6656aef9218dd8d65ad4dff71f1a026e49f7，與本機main tip相同，確認研究與Mapbox清理版本已發布。本輪新增技能修訂不包含在該commit，仍待學生提交。 |
+| Setup status | 本機 repository 為 DSSI2026-group-3，分支 main。2026-12-14 推送時本機 GitHub 帳號 joymur222-crypto 曾被拒（403），學生換用有權限的帳號後推送成功。AI 未執行 Git 寫入。 |
+| Last push verification | 2026-12-14 以唯讀 git ls-remote 回讀遠端 main = 9e7f6d9322b20e7070aac98992347f3c758f2aa5（新、舊網址相同），與本機 HEAD 相同；含 0c5daf3（IG ABC、政見差異、議員 k=5 定案）與 8b83461（12/11 六都議員 G1–G6 與分群）。 |
 
 ## Research Question
 
@@ -3733,10 +3733,10 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 | 楊喬茵（AI協助：Claude Code） | [臺北市四群候選人地圖與政見差異](finding/taipei_cluster_policy_map_2026.ipynb)：沿用政黨光譜PAM k=4群別，臺北議員90人；每群一張選區地圖（[資料準備](data/code/taipei_cluster_map_2026.ipynb)），比較九類政見占比（95% CI、Kruskal–Wallis、兩大組Welch t） | [bce5a8b](https://github.com/youngyooung5408/DSSI2026-group-3/commit/bce5a8b)（已推送並核對：2026-12-08 唯讀 ls-remote 遠端 main = bce5a8b） |
 | 楊喬茵（AI協助：Claude Code） | [臺灣情境權重分群（現行主版本）](finding/candidate_pam_taiwan_weights_20261208.ipynb)：縣市長與議員分開設權重的Gower＋PAM，含穩定度、敏感度與二元變數診斷；[G6新定義改碼](data/code/recode_g6_kin3_20261208.ipynb)（三親等內或配偶、里長不算） | [bce5a8b](https://github.com/youngyooung5408/DSSI2026-group-3/commit/bce5a8b)（已推送並核對：2026-12-08 唯讀 ls-remote 遠端 main = bce5a8b） |
 | 楊喬茵（AI協助：Claude Code） | [S8／S9主視覺編碼規則](report/s8_s9_codebook_20261208.md)與280人看板編碼（242人已編碼）；[處理](data/code/visual_s8_s9_20261208.ipynb)為[處理後資料](data/processed/visual_s8_s9_20261208.csv) | [bce5a8b](https://github.com/youngyooung5408/DSSI2026-group-3/commit/bce5a8b)（已推送並核對：2026-12-08 唯讀 ls-remote 遠端 main = bce5a8b） |
-| 楊喬茵（AI協助：Claude Code） | [新北市議員111人G1–G6補齊](data/code/ntp_council_g1_g6_20261208.ipynb)：下載2026新北議員公報、讀取出生與學歷、歷屆檔比對G5、網路查證G6（新定義） | 待提交 |
-| 楊喬茵（AI協助：Claude Code） | [六都議員G1–G6與分群](finding/council_six_city_pam_20261210.ipynb)：下載桃園、臺中、臺南議員公報並補齊296人G1–G6（G6兩輪網路查證）、六都學歷衝突48人改用公報值、合併六都594人並以12/08議員權重PAM分群（k=3） | 待提交 |
-| 楊喬茵（AI協助：Claude Code） | [IG 貼文 ABC 指標各群比較（試做）](finding/ig_abc_by_cluster_20261212.ipynb)：解析六都 IG 原始檔為完整內文貼文表（[處理](data/code/ig_posts_abc_prep_20261212.ipynb)、[指標](data/code/ig_abc_indicators_20261212.ipynb)），議員 k=5 與市長比較發文量、最後兩週占比、影片占比；B 內容類型[編碼規則第二版](report/ig_post_content_codebook_20261212.md)與 148 篇試編碼；補算六都 k=3–6 穩定度（[六都分群](finding/council_six_city_pam_20261210.ipynb)表7b）；議員主分群定案 k=5，[五群名單與指標](report/council_six_city_k5_roster_20261214.md)、[敘述性統計](report/council_six_city_k5_descriptives_20261214.md) | 待提交 |
-| 楊喬茵（AI協助：Claude Code） | [六都議員各群公報政見差異（k=5 正式、k=6 對照）](finding/council_policy_by_cluster_20261213.ipynb)：以 B 版公報政見計算 592 位候選人的九大主題占比，比較兩種分群；只有環境在 Holm 校正後兩種分群都顯著 | 待提交 |
+| 楊喬茵（AI協助：Claude Code） | [新北市議員111人G1–G6補齊](data/code/ntp_council_g1_g6_20261208.ipynb)：下載2026新北議員公報、讀取出生與學歷、歷屆檔比對G5、網路查證G6（新定義） | [8b83461](https://github.com/rueihsiang-chang/DSSI2026-group-3/commit/8b83461)（已推送並核對：2026-12-14 唯讀 ls-remote 遠端 main = 9e7f6d9，含 8b83461） |
+| 楊喬茵（AI協助：Claude Code） | [六都議員G1–G6與分群](finding/council_six_city_pam_20261210.ipynb)：下載桃園、臺中、臺南議員公報並補齊296人G1–G6（G6兩輪網路查證）、六都學歷衝突48人改用公報值、合併六都594人並以12/08議員權重PAM分群（k=3） | [8b83461](https://github.com/rueihsiang-chang/DSSI2026-group-3/commit/8b83461)（已推送並核對：2026-12-14 唯讀 ls-remote 遠端 main = 9e7f6d9，含 8b83461） |
+| 楊喬茵（AI協助：Claude Code） | [IG 貼文 ABC 指標各群比較（試做）](finding/ig_abc_by_cluster_20261212.ipynb)：解析六都 IG 原始檔為完整內文貼文表（[處理](data/code/ig_posts_abc_prep_20261212.ipynb)、[指標](data/code/ig_abc_indicators_20261212.ipynb)），議員 k=5 與市長比較發文量、最後兩週占比、影片占比；B 內容類型[編碼規則第二版](report/ig_post_content_codebook_20261212.md)與 148 篇試編碼；補算六都 k=3–6 穩定度（[六都分群](finding/council_six_city_pam_20261210.ipynb)表7b）；議員主分群定案 k=5，[五群名單與指標](report/council_six_city_k5_roster_20261214.md)、[敘述性統計](report/council_six_city_k5_descriptives_20261214.md) | [0c5daf3](https://github.com/rueihsiang-chang/DSSI2026-group-3/commit/0c5daf3)（已推送並核對：2026-12-14 唯讀 ls-remote 遠端 main = 9e7f6d9，含 0c5daf3） |
+| 楊喬茵（AI協助：Claude Code） | [六都議員各群公報政見差異（k=5 正式、k=6 對照）](finding/council_policy_by_cluster_20261213.ipynb)：以 B 版公報政見計算 592 位候選人的九大主題占比，比較兩種分群；只有環境在 Holm 校正後兩種分群都顯著 | [0c5daf3](https://github.com/rueihsiang-chang/DSSI2026-group-3/commit/0c5daf3)（已推送並核對：2026-12-14 唯讀 ls-remote 遠端 main = 9e7f6d9，含 0c5daf3） |
 | RUEI-HSIANG, CHANG（AI 協助） | [公報向量十二組逐例核查](finding/bulletin_embedding_walkthrough_2026.ipynb)，重新編碼 22 個段落與 19 份全文，核對原始文字、向量與三群相似度。 | 待提交 |
 | RUEI-HSIANG, CHANG（Codex 協助） | [全臺縣市議員公報 B 分類、正式名冊與權重核對](data/code/bulletin_policy_B_national_council_2026.ipynb) | 待提交 |
 | RUEI-HSIANG, CHANG（Codex 協助） | [四版政見分類與九組背景分群比較](finding/bulletin_policy_four_classifications_2026.ipynb)，以公報列點計權並保留原文、對象、工具與邊界疑義。 | 待提交 |
