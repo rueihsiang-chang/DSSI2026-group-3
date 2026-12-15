@@ -1,0 +1,255 @@
+% XeLaTeX, two passes from deliverable/poster. All layout coordinates are mm.
+\documentclass{article}
+\usepackage[paperwidth=841mm,paperheight=1189mm,margin=0mm]{geometry}
+\usepackage[UTF8,fontset=none]{ctex}
+\usepackage{tikz,adjustbox,graphicx}
+\setmainfont{Times New Roman}
+\setCJKmainfont{STSongti-TC-Regular}[BoldFont=STSongti-TC-Bold]
+\newCJKfontfamily\hei{STHeitiTC-Light}[BoldFont=STHeitiTC-Medium]
+\newfontfamily\latin{Avenir Next}[BoldFont=Avenir Next Bold]
+\pagestyle{empty}
+\definecolor{royal}{HTML}{174984}
+\definecolor{navy}{HTML}{103463}
+\definecolor{ink}{HTML}{142131}
+\definecolor{ruleblue}{HTML}{5D7795}
+\definecolor{hair}{HTML}{B3C3D3}
+\definecolor{pale}{HTML}{EAF2FA}
+% Match each chart's own legend. Darken small text for contrast on white.
+\definecolor{groupBlue}{HTML}{257DE0}
+\definecolor{groupOrange}{HTML}{F47230}
+\definecolor{groupTeal}{HTML}{00B894}
+\definecolor{groupPink}{HTML}{EE75A3}
+\definecolor{groupGold}{HTML}{EFA400}
+% Council group palette, shared across all A1 figures.
+\definecolor{cYoung}{HTML}{E9B600}
+\definecolor{cFirst}{HTML}{139D50}
+\colorlet{cFamily}{groupPink}
+\colorlet{cFifties}{groupOrange}
+\colorlet{cSenior}{groupBlue}
+\definecolor{policy}{HTML}{6A4CE2}
+\definecolor{activity}{HTML}{008A17}
+\newcommand{\fs}[2]{\fontsize{#1}{#2}\selectfont}
+\newcommand{\textat}[4]{%
+  \node[anchor=north west,text=ink,inner sep=0pt,text width=#3mm]
+    at (#1,#2) {#4\par};}
+\newcommand{\midtext}[3]{%
+  \node[anchor=center,inner sep=0pt,text=ink] at (#1,#2) {#3};}
+\newcommand{\accentdata}[2]{{\color{#1!76!black}\bfseries #2}}
+\newcommand{\panel}[4]{%
+  \draw[ruleblue,line width=.56mm] (#1,#2) rectangle ++(400,#3);
+  \node[anchor=north west,fill=royal,inner xsep=8mm,inner ysep=3.4mm,
+        minimum height=23mm,text=white] at (#1,#2)
+    {\fs{41}{47}\bfseries #4};}
+\newcommand{\subtitleat}[3]{%
+  \node[anchor=west,text=navy,inner sep=0pt] at (#1,#2)
+    {\fs{29}{33}\hei\bfseries #3};}
+\newcommand{\para}[3]{\textat{#1}{#2}{379}{\fs{22}{27}#3}}
+\newcommand{\captionat}[4]{%
+  \textat{#1}{#2}{379}{\fs{19}{23}\hei
+    {\color{navy}\bfseries #3}\quad #4}}
+\newcommand{\divider}[2]{\draw[hair,line width=.42mm] (#1,#2)--++(379,0);}
+% Crop each source at its own title/footnote boundaries, preserving plot labels.
+\newcommand{\plotat}[6]{%
+  \node[inner sep=0pt] at (#1,#2) {%
+    \adjincludegraphics[trim={#5},clip,width=#3mm,max height=#4mm]{asset/#6.png}};}
+\newcommand{\sampleline}[6]{%
+  \node[anchor=west,inner sep=0pt] at (34,#1) {#2};
+  \midtext{167}{#1}{#3}\midtext{230}{#1}{#4}
+  \midtext{302}{#1}{#5}\midtext{375}{#1}{#6}}
+% Weekly charts: deduplicated master.csv by candidate, platform and URL,
+% 2026-08-28 to 11-26. Group by head_party3 / council k5 (all candidates).
+% Each series contains 13 weekly counts divided by a fixed active sample.
+\newcommand{\weeklyaxes}[5]{%
+  \midtext{85}{-12}{\hei\bfseries\fs{26}{30}#1（#2 人）}
+  \foreach \tick in {#3}{
+    \draw[hair,line width=.27mm] (0,{100-\tick*#4})--++(161,0);
+    \node[left,font=\fs{20}{24}] at (0,{100-\tick*#4}) {\tick};}
+  \foreach \week/\dateLabel in {0/{8/28},3/{9/18},6/{10/09},9/{10/30},12/{11/20}}
+    {\midtext{\week*13.4}{109}{\fs{20}{24}\dateLabel}}
+  \begin{scope}[shift={(0,100)},x=13.4mm,y=#4mm]
+    #5
+  \end{scope}}
+\newcommand{\series}[2]{\draw[#1,line width=1.12mm,line join=round]
+  plot[mark=*,mark size=1.23mm] coordinates {#2};}
+\newcommand{\legenditem}[4]{%
+  \fill[#3] (#1,#2) circle[radius=2.2mm];
+  \node[anchor=west,inner sep=0pt] at ({#1+4},#2) {\hei\fs{20}{24}#4};}
+\usepackage{pgfpages}
+\pgfpagesuselayout{resize to}[physical paper width=594mm,physical paper height=841mm]
+\begin{document}
+\null
+\begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm]
+\begin{scope}[shift={(current page.north west)}]
+\fill[navy] (16,16) rectangle (825,146);
+\draw[white,opacity=.58,line width=.45mm] (19,19) rectangle (822,143);
+% https://www.ntu.edu.tw/about/emblem.html
+\midtext{78}{81}{\includegraphics[width=74mm]{asset/ntu-emblem.png}}
+\midtext{462}{46}{\color{white}\fs{91}{100}\bfseries 2026 年地方選舉候選人類型與競選策略}
+\midtext{462}{80}{\color{white}\fs{54}{63}\bfseries 全臺縣市長與六都市議員候選人的政見及社群分析}
+\draw[white,opacity=.55,line width=.45mm] (255.5,97)--(668.5,97);
+\midtext{462}{111}{\color{white}\fs{32}{38}\bfseries
+  張睿庠 \enspace B12303030\qquad 楊喬茵 \enspace B12303061\qquad 許以琳 \enspace B12303131}
+\midtext{462}{131}{\color{white}\fs{26}{31}\latin ECON 5166\quad \hei 第三組期末研究}
+
+% Left column: design, candidate profiles and campaign platforms.
+\panel{16}{155}{204}{研究問題與分析方法}
+\subtitleat{26}{193}{候選人的背景與競選方式有何關聯？}
+\textat{26}{204}{379}{\fs{21}{25}首次參選者是否更常發文？發文頻繁的群體，談政策的貼文占比也更高嗎？不同黨派關注哪些公報議題？我們以年齡、性別、學歷、政黨、參選經驗與政治家族背景分群。政見和貼文只用於分群後的比較，避免用同一項指標界定群別又解釋群間差異。}
+\textat{26}{237}{379}{\fs{21}{25}我們用加權 Gower 距離衡量背景差異，再用 PAM 分群。縣市長調高政黨權重，以重現預設的黨派與參選經驗三群。議員最重視年齡，分為五群。政見與貼文均未參與分群。}
+\captionat{26}{262}{表 1　各項分析的樣本數（人）}{週趨勢納入各平台有貼文紀錄者，內容分析限有完整內文者。}
+\begin{scope}[font=\fs{22}{26}\hei]
+\fill[pale] (26,275) rectangle (406,289);
+\sampleline{282}{\bfseries 公職}{分群}{公報}{IG／FB 週趨勢}{貼文內容}
+\sampleline{297}{全臺縣市長}{80}{77}{55／68}{69}
+\sampleline{312}{六都市議員}{594}{592}{410／185}{447}
+\draw[ruleblue,line width=.45mm] (26,319)--(406,319);
+\end{scope}
+\captionat{26}{324}{哪些人未納入公報分析？}{縣市長 80 人中有 77 人、議員 594 人中有 592 人可分析。游智彬未列正式名冊，無公報。縣市長候選人蕭燐洪、許淑華（南投）、黃世團及議員候選人陳詩薇在資料中無可計數的政見。這五人均保留在背景分群中。}
+\panel{16}{368}{355}{候選人的分群結果}
+\newcommand{\weighttable}[2]{%
+\begin{scope}[shift={(0,#1)},font=\fs{20}{23}\hei]
+\fill[pale] (26,0) rectangle (405,11);
+\foreach \x/\a/\b in {#2}{
+\midtext{\x}{5.5}{\bfseries \a}\midtext{\x}{17}{\b}}
+\draw[ruleblue,line width=.4mm] (26,23)--(405,23);
+\end{scope}}
+\subtitleat{26}{402}{縣市長三群}
+\weighttable{409}{58/變數/分群權重,112/政黨/3,160/年齡/1,208/性別/0.5,256/學歷/0.5,315/首次參選/1,377/政治家族/0.5}
+\newcommand{\grouptitle}[3]{\midtext{#1}{#2}{\fs{19}{23}\hei\bfseries #3}}
+\grouptitle{129}{440}{藍綠（38 人）}
+\grouptitle{216}{440}{非藍綠曾參選（25 人）}
+\grouptitle{303}{440}{非藍綠首次參選（17 人）}
+\plotat{216}{479}{378}{68}{0 {.076\height} 0 {.292\height}}{fig1_cluster_background}
+\captionat{26}{517}{圖 1}{藍綠群有 58\% 來自政治家族，三群最高。非藍綠曾參選群僅 2 人有此背景。非藍綠首次參選群則為零。}
+\textat{26}{529}{184}{\fs{17}{20}\hei\textbf{\color{navy}縣市長的政黨權重}\quad 莊文忠等（2021，《選舉研究》28 卷 1 期）發現，越基層的選舉，政黨標籤越不明顯。本組推測選民選縣市長時比選議員時更看重黨籍，因此提高政黨權重。}
+\draw[hair,line width=.4mm] (215,529)--(215,555);
+\textat{221}{529}{184}{\fs{17}{20}\hei\textbf{\color{navy}議員的年齡權重}\quad 張順全、莊文忠（2024，《選舉研究》31 卷 1 期）以聯合實驗發現，受訪選民較偏好年輕的議員候選人。本組為呈現不同世代的差異，提高議員分群的年齡權重。}
+\subtitleat{26}{562}{六都議員五群}
+\weighttable{572}{58/變數/分群權重,112/政黨/0.5,160/年齡/2,208/性別/1,256/學歷/0.5,315/首次參選/1,377/政治家族/0.5}
+\newcommand{\radarpath}[8]{%
+  \draw[#1,line join=round]
+    (90:{#2*.256mm})--({90-360/7}:{#3*.256mm})--({90-720/7}:{#4*.256mm})--
+    ({90-1080/7}:{#5*.256mm})--({90-1440/7}:{#6*.256mm})--
+    ({90-1800/7}:{#7*.256mm})--({90-2160/7}:{#8*.256mm})--cycle;}
+\midtext{64}{604}{\hei\fs{18}{21}\bfseries 年輕曾參選（83 人）}
+\begin{scope}[shift={(64,646)}]
+\foreach \radius in {6.4,12.8,19.2,25.6} \draw[hair,line width=.24mm] (0,0) circle[radius=\radius mm];
+\foreach \topic [count=\i from 0] in {首次參選,研究所,女性,當選,60 歲以上,39 歲以下,政治家族}{
+\pgfmathsetmacro{\ang}{90-360*\i/7}
+\draw[hair,line width=.2mm] (0,0)--(\ang:25.6mm);
+\node[inner sep=0pt,font=\hei\fs{12}{14}] at (\ang:31mm) {\topic};}
+\radarpath{cYoung,fill=cYoung!27,line width=.95mm}{0}{55.4}{27.7}{73.5}{0}{79.5}{10.8}
+\radarpath{ink!75,line width=.45mm,dash pattern=on 1.3mm off 1mm}{25.1}{60.9}{38.6}{63.6}{24.6}{23.4}{27.8}
+\end{scope}
+\midtext{140}{604}{\hei\fs{18}{21}\bfseries 首次參選（120 人）}
+\begin{scope}[shift={(140,646)}]
+\foreach \radius in {6.4,12.8,19.2,25.6} \draw[hair,line width=.24mm] (0,0) circle[radius=\radius mm];
+\foreach \topic [count=\i from 0] in {首次參選,研究所,女性,當選,60 歲以上,39 歲以下,政治家族}{
+\pgfmathsetmacro{\ang}{90-360*\i/7}
+\draw[hair,line width=.2mm] (0,0)--(\ang:25.6mm);
+\node[inner sep=0pt,font=\hei\fs{12}{14}] at (\ang:31mm) {\topic};}
+\radarpath{cFirst,fill=cFirst!27,line width=.95mm}{100}{60}{26.7}{39.2}{0}{45}{19.2}
+\radarpath{ink!75,line width=.45mm,dash pattern=on 1.3mm off 1mm}{25.1}{60.9}{38.6}{63.6}{24.6}{23.4}{27.8}
+\end{scope}
+\midtext{216}{604}{\hei\fs{18}{21}\bfseries 女性政治家族（124 人）}
+\begin{scope}[shift={(216,646)}]
+\foreach \radius in {6.4,12.8,19.2,25.6} \draw[hair,line width=.24mm] (0,0) circle[radius=\radius mm];
+\foreach \topic [count=\i from 0] in {首次參選,研究所,女性,當選,60 歲以上,39 歲以下,政治家族}{
+\pgfmathsetmacro{\ang}{90-360*\i/7}
+\draw[hair,line width=.2mm] (0,0)--(\ang:25.6mm);
+\node[inner sep=0pt,font=\hei\fs{12}{14}] at (\ang:31mm) {\topic};}
+\radarpath{cFamily,fill=cFamily!27,line width=.95mm}{12.1}{73.4}{79}{83.1}{4}{15.3}{83.1}
+\radarpath{ink!75,line width=.45mm,dash pattern=on 1.3mm off 1mm}{25.1}{60.9}{38.6}{63.6}{24.6}{23.4}{27.8}
+\end{scope}
+\midtext{292}{604}{\hei\fs{18}{21}\bfseries 50 多歲曾參選（127 人）}
+\begin{scope}[shift={(292,646)}]
+\foreach \radius in {6.4,12.8,19.2,25.6} \draw[hair,line width=.24mm] (0,0) circle[radius=\radius mm];
+\foreach \topic [count=\i from 0] in {首次參選,研究所,女性,當選,60 歲以上,39 歲以下,政治家族}{
+\pgfmathsetmacro{\ang}{90-360*\i/7}
+\draw[hair,line width=.2mm] (0,0)--(\ang:25.6mm);
+\node[inner sep=0pt,font=\hei\fs{12}{14}] at (\ang:31mm) {\topic};}
+\radarpath{cFifties,fill=cFifties!27,line width=.95mm}{0}{70.9}{22}{66.1}{.8}{0}{11.8}
+\radarpath{ink!75,line width=.45mm,dash pattern=on 1.3mm off 1mm}{25.1}{60.9}{38.6}{63.6}{24.6}{23.4}{27.8}
+\end{scope}
+\midtext{368}{604}{\hei\fs{18}{21}\bfseries 60 歲以上（140 人）}
+\begin{scope}[shift={(368,646)}]
+\foreach \radius in {6.4,12.8,19.2,25.6} \draw[hair,line width=.24mm] (0,0) circle[radius=\radius mm];
+\foreach \topic [count=\i from 0] in {首次參選,研究所,女性,當選,60 歲以上,39 歲以下,政治家族}{
+\pgfmathsetmacro{\ang}{90-360*\i/7}
+\draw[hair,line width=.2mm] (0,0)--(\ang:25.6mm);
+\node[inner sep=0pt,font=\hei\fs{12}{14}] at (\ang:31mm) {\topic};}
+\radarpath{cSenior,fill=cSenior!27,line width=.95mm}{10}{45}{34.3}{59.3}{100}{0}{10.7}
+\radarpath{ink!75,line width=.45mm,dash pattern=on 1.3mm off 1mm}{25.1}{60.9}{38.6}{63.6}{24.6}{23.4}{27.8}
+\end{scope}
+\captionat{26}{685}{圖 2}{年輕曾參選群平均 37 歲，五群最年輕。首次參選群平均 41 歲，比年輕曾參選群大 4 歲。女性政治家族群有 83\% 來自政治家族。50 多歲曾參選群男性占 78\%，五群最高。60 歲以上群人數最多，其中一成是首次參選。}
+\textat{26}{712}{379}{\fs{17}{20}\hei 首次參選指首次競選任何民選公職。色塊為群內比例，虛線為該公職全體比例，每圈相差 25 個百分點。}
+\panel{16}{732}{441}{選舉公報的議題與用語}
+\input{policy-profiles-a1.tex}
+\panel{425}{155}{481}{選前的 IG 與 Facebook 發文頻率}
+\captionat{435}{185}{IG 或 FB 帳號涵蓋率}{縣市長 70／80 人（88\%），IG 69\%、FB 85\%。六都議員 476／594 人（80\%），IG 72\%、FB 41\%。帳號已核對或有歸名貼文即計入，跨平台只算一次。}
+\textat{435}{207}{379}{\fs{19}{23}\hei 8/28 至 11/26 共 13 週。各平台以期間有貼文紀錄者為固定分母，未收錄貼文的週次計零。}
+\subtitleat{435}{225}{縣市長三群：藍綠群在 IG 與 FB 的每週人均發文量都最高}
+\legenditem{462}{242}{groupBlue}{主要政黨}
+\legenditem{562}{242}{groupOrange}{非藍綠曾參選}
+\legenditem{692}{242}{groupTeal}{非藍綠首次參選}
+\begin{scope}[shift={(450,271)}]
+\weeklyaxes{Instagram}{55}{0,5,10,15,20}{4.5}{%
+  \series{groupBlue}{(0,8.21) (1,8.11) (2,8.29) (3,9.13) (4,9.26) (5,9.63) (6,10.84) (7,11.68) (8,11.66) (9,14.82) (10,14.71) (11,15.71) (12,20.45)}
+  \series{groupOrange}{(0,5.4) (1,5.6) (2,4.8) (3,6.6) (4,6.9) (5,6.1) (6,8.9) (7,9.9) (8,7.8) (9,7.8) (10,8.9) (11,10.6) (12,12.1)}
+  \series{groupTeal}{(0,1.29) (1,3) (2,2.71) (3,4) (4,2.86) (5,3.71) (6,3.57) (7,3.14) (8,5) (9,3.86) (10,2.86) (11,5.43) (12,4.29)}
+}
+\end{scope}
+\begin{scope}[shift={(643,271)}]
+\weeklyaxes{Facebook}{68}{0,5,10,15,20}{4.5}{%
+  \series{groupBlue}{(0,6.55) (1,6.58) (2,6.55) (3,7.45) (4,8.05) (5,8) (6,8.76) (7,10.71) (8,9.47) (9,12.45) (10,13.13) (11,13.39) (12,20.74)}
+  \series{groupOrange}{(0,3.61) (1,4.17) (2,3.78) (3,4.22) (4,3.89) (5,3.83) (6,4.72) (7,5.17) (8,4.72) (9,4.83) (10,6.22) (11,7.33) (12,11.39)}
+  \series{groupTeal}{(0,1) (1,0.83) (2,1.33) (3,0.5) (4,0.67) (5,1.75) (6,2.83) (7,1.67) (8,3.17) (9,2.83) (10,3.25) (11,3.67) (12,3.75)}
+}
+\end{scope}
+\captionat{435}{390}{圖 5　縣市長候選人}{最後一週，藍綠群在 IG 與 FB 每人平均分別有 \accentdata{groupBlue}{20.45 篇}、\accentdata{groupBlue}{20.74 篇}。非藍綠曾參選群為 12.10 篇及 11.39 篇，首次參選群為 4.29 篇及 3.75 篇。藍綠群與非藍綠首次參選群的差距在 IG 為 16.16 篇，在 FB 為 16.99 篇。}
+\divider{435}{419}
+\subtitleat{435}{433}{六都議員五群：兩平台的發文高峰都落在選前最後一週}
+\legenditem{438}{450}{cYoung}{年輕曾參選}
+\legenditem{513}{450}{cFirst}{首次參選}
+\legenditem{579}{450}{cFamily}{女性政治家族}
+\legenditem{667}{450}{cFifties}{50 多歲曾參選}
+\legenditem{760}{450}{cSenior}{60 歲以上}
+\begin{scope}[shift={(450,479)}]
+\weeklyaxes{Instagram}{410}{0,3,6,9,12}{8}{%
+  \series{cYoung}{(0,4.26) (1,3.89) (2,4.46) (3,4.61) (4,4.30) (5,5.07) (6,4.74) (7,5.07) (8,5.47) (9,5.96) (10,6.20) (11,7.66) (12,9.97)}
+  \series{cFirst}{(0,3.71) (1,3.34) (2,3.14) (3,3.82) (4,3.47) (5,4.01) (6,4.49) (7,4.78) (8,5.43) (9,5.55) (10,6.22) (11,6.34) (12,9.65)}
+  \series{cFamily}{(0,3.46) (1,3.60) (2,3.61) (3,4.35) (4,3.77) (5,4.33) (6,4.28) (7,5.20) (8,4.87) (9,5.89) (10,6.48) (11,7.71) (12,10.40)}
+  \series{cFifties}{(0,2.84) (1,3.06) (2,3.02) (3,3.52) (4,3.26) (5,3.53) (6,4.26) (7,4.31) (8,5.13) (9,5.07) (10,5.26) (11,6.35) (12,7.73)}
+  \series{cSenior}{(0,2.25) (1,1.81) (2,2.31) (3,2.87) (4,2.21) (5,2.57) (6,2.76) (7,3.43) (8,3.58) (9,4.03) (10,4.45) (11,5.00) (12,6.94)}
+}
+\end{scope}
+\begin{scope}[shift={(643,479)}]
+\weeklyaxes{Facebook}{185}{0,2,4,6,8}{12}{%
+  \series{cYoung}{(0,0.74) (1,0.41) (2,0.41) (3,0.21) (4,0.35) (5,0.41) (6,0.62) (7,0.68) (8,1.03) (9,1.35) (10,1.62) (11,1.82) (12,2.88)}
+  \series{cFirst}{(0,0.55) (1,0.48) (2,0.58) (3,0.45) (4,0.48) (5,0.76) (6,1.00) (7,1.03) (8,1.18) (9,1.73) (10,2.12) (11,1.79) (12,3.94)}
+  \series{cFamily}{(0,0.48) (1,0.30) (2,0.26) (3,0.26) (4,0.35) (5,0.54) (6,0.43) (7,0.67) (8,1.28) (9,1.17) (10,1.57) (11,2.46) (12,3.52)}
+  \series{cFifties}{(0,0.59) (1,0.46) (2,0.46) (3,0.27) (4,0.70) (5,0.68) (6,0.95) (7,1.03) (8,1.41) (9,1.43) (10,2.16) (11,2.41) (12,3.11)}
+  \series{cSenior}{(0,0.63) (1,0.51) (2,0.63) (3,0.51) (4,0.57) (5,1.11) (6,1.17) (7,1.51) (8,2.17) (9,2.11) (10,2.29) (11,2.66) (12,5.71)}
+}
+\end{scope}
+\captionat{435}{598}{圖 6　六都議員候選人}{五群在兩平台的發文高峰都落在最後一週（11/20 至 11/26）。IG 以女性政治家族群每人 \accentdata{cFamily}{10.40 篇} 最高，FB 以 60 歲以上群每人 \accentdata{cSenior}{5.71 篇} 最高。若將收錄篇數除以全體 594 人，該週 IG 每人 6.24 篇，FB 每人 1.19 篇。}
+\panel{425}{645}{353}{社群貼文的內容組成}
+\textat{435}{674}{379}{\hei\fs{21}{27}\textbf{\color{navy}曾發政策貼文的候選人}\quad 縣市長 \accentdata{policy}{66／69 人（96\%）}，六都議員 \accentdata{policy}{378／447 人（85\%）}，跨平台不重複計人。}
+\textat{435}{689}{379}{\hei\fs{19}{26}\textbf{\color{navy}分類方式}\quad 各群以 8/28 至 11/27 可判讀的 IG 與 FB 貼文總篇數為分母，每篇只歸一類。原屬「其他」的貼文若含催票、背書、選情或競選宣傳、號召支持者參與等內容，改列「選舉動員」。其餘三類維持原分類。}
+\definecolor{appeal}{HTML}{AD5900}
+\subtitleat{435}{719}{縣市長三群：非藍綠曾參選群的選舉動員貼文占比最高}
+\subtitleat{435}{847}{六都議員五群：首次參選者更常分享個人生活}
+\input{mobilization-a1.tex}
+\textat{435}{805}{379}{\hei\fs{19}{26}\textbf{\color{navy}圖 7　縣市長候選人}\quad 13,883 篇中有 \accentdata{appeal}{1,959 篇（14.1\%）}歸為選舉動員。非藍綠曾參選群占 14.9\%，藍綠群占 14.3\%，非藍綠首次參選群占 7.4\%。非藍綠首次參選群的政策貼文占比最高（56\%）。}
+\divider{435}{834}
+\textat{435}{971}{379}{\hei\fs{19}{26}\textbf{\color{navy}圖 8　六都議員候選人（27,234 篇）}\quad 首次參選群的個人生活貼文占 \accentdata{red}{13.9\%}，高於 50 多歲曾參選群（9.2\%）與 60 歲以上群（8.4\%）。每位候選人等權計算後，五類中僅個人生活的群間差異經 Holm 校正後達顯著（\(p=0.0028\)）。}
+
+\panel{425}{1007}{166}{結論與研究限制}
+\para{435}{1038}{\textbf{發文最頻繁的群體，政策貼文占比未必最高。}藍綠縣市長候選人在 IG 與 FB 的發文量均居首，非藍綠首次參選群的政策貼文占比最高。六都議員候選人中，選前最後一週的發文量排名因平台而異。女性政治家族群在 IG 領先，60 歲以上群在 Facebook 領先。公報也顯示經驗上的差異，年輕曾參選群使用政績用語的比例比首次參選群高 13 個百分點。}
+\captionat{435}{1090}{解讀範圍}{六都 594 位議員候選人均納入比對，不限當選者。平台未收錄貼文，可能是蒐集不完整，無法據此認定候選人沒有發文。議員貼文以 IG 為主（24,740 篇），FB 有 2,494 篇，合併後的比例主要反映 IG 的內容。隨機抽取八成議員候選人重做分群 50 次，平均調整蘭德指數（ARI）為 0.666，部分候選人的歸群會隨樣本改變。選舉動員依貼文全文與 AI 摘要的關鍵字判定，可能誤判或漏計。上述差異反映樣本中的關聯，無法推論因果。}
+\divider{435}{1134}
+\captionat{435}{1140}{資料來源}{候選人背景與政見取自中選會名冊、歷屆選舉資料與 2026 年選舉公報。社群資料取自候選人公開帳號。看板分析記錄同框人物與政黨用色，各批次的影像與日期核對方式不同。}
+\end{scope}
+\end{tikzpicture}
+\end{document}
+
