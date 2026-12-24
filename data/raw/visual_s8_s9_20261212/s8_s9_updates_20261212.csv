@@ -1,0 +1,63 @@
+﻿candidate_key,candidate_name,status,S8,S9,主色,其他顏色,S8_evidence_add,color_note_add,sources_add,review_flag,decision_ref
+2026-C1-007,蘇巧慧,已編碼,0,0,紅,粉紅、橘,12/12：圖卡同框男性未印名，不算光環,,,,data/raw/student_decisions_20261212/s8_s9_mayor_review_20261212.csv
+2026-C2-027,陳品安,已編碼,0,0,紫,粉紅,12/12：圖卡同框男性未印名，不算光環,,,,data/raw/student_decisions_20261212/s8_s9_mayor_review_20261212.csv
+2026-C2-057,陳振中,已編碼,0,1,藍,白、黃,12/12：AI說法未獲原文或圖片支持，不算,,,,data/raw/student_decisions_20261212/s8_s9_mayor_review_20261212.csv
+2026-C2-037,劉建國,已編碼,0,1,綠,白,12/12：行程圖卡不算看板,,,,data/raw/student_decisions_20261212/s8_s9_mayor_review_20261212.csv
+2026-C1-018,陳亭妃,已編碼,0,1,綠,粉紅,12/12：2025初選看板在時間窗外；黨部所掛看板不算本人看板,,,,data/raw/student_decisions_20261212/s8_s9_mayor_review_20261212.csv
+2026-C2-052,陳瑩,已編碼,0,0,粉紅,藍、綠,,12/12：綠底圖卡不算,,,data/raw/student_decisions_20261212/s8_s9_mayor_review_20261212.csv
+2026-C2-071,謝國樑,已編碼,0,0,粉紅,藍、白,,12/12：白色中性，主色粉紅,,,data/raw/student_decisions_20261212/s8_s9_mayor_review_20261212.csv
+2026|直轄市議員|臺北市第1選舉區|張斯綱,張斯綱,已編碼,0,1,藍,白,12/12圖卡不算：光環人物只出現在圖卡；已看過本人看板且無光環人物,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|臺北市第2選舉區|闕枚莎,闕枚莎,已編碼,0,0,粉紅,,12/12圖卡不算：光環人物只出現在圖卡；已看過本人看板且無光環人物,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|臺北市第6選舉區|陳聖文,陳聖文,已編碼,0,1,綠,,12/12圖卡不算：光環人物只出現在圖卡；已看過本人看板且無光環人物,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|臺北市第6選舉區|徐弘庭,徐弘庭,已編碼,0,1,藍,,12/12圖卡不算：光環人物只出現在圖卡；已看過本人看板且無光環人物,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|高雄市第2選舉區|黃明太,黃明太,已編碼,0,1,綠,,12/12圖卡不算：光環人物只出現在圖卡；已看過本人看板且無光環人物,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|高雄市第2選舉區|李亞築,李亞築,已編碼,0,1,藍,白,12/12圖卡不算：光環人物只出現在圖卡；已看過本人看板且無光環人物,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|高雄市第3選舉區|林志誠,林志誠,已編碼,0,1,綠,,12/12圖卡不算：光環人物只出現在圖卡；已看過本人看板且無光環人物,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|高雄市第3選舉區|黃韻涵,黃韻涵,已編碼,0,,橘,黃、藍,12/12圖卡不算：光環人物只出現在圖卡；已看過本人看板且無光環人物,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|高雄市第4選舉區|李雅慧,李雅慧,已編碼,0,0,粉紅,綠,12/12圖卡不算：光環人物只出現在圖卡；已看過本人看板且無光環人物,12/12：看板粉紅；綠底只在圖卡,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv；data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|高雄市第5選舉區|邱俊憲,邱俊憲,已編碼,0,1,綠,粉紅,12/12圖卡不算：光環人物只出現在圖卡；已看過本人看板且無光環人物,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|高雄市第6選舉區|陳美雅,陳美雅,已編碼,0,0,粉紅,,12/12圖卡不算：光環人物只出現在圖卡；已看過本人看板且無光環人物,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|高雄市第9選舉區|劉德林,劉德林,已編碼,0,1,藍,,12/12圖卡不算：光環人物只出現在圖卡；已看過本人看板且無光環人物,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|高雄市第11選舉區|邱于軒,邱于軒,已編碼,0,0,粉紅,紅,12/12圖卡不算：光環人物只出現在圖卡；已看過本人看板且無光環人物,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|高雄市第15選舉區|陳奕蓁,陳奕蓁,已編碼,0,0,藍,粉紅,12/12圖卡不算：光環人物只出現在圖卡；已看過本人看板且無光環人物,12/12：個人看板粉紅；藍色只在聯名圖卡,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv；data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026-C2-079,張啓楷,已編碼,0,0,藍,白、青綠,,12/12：看板藍白，白色中性、藍非民眾黨青綠；青綠只在圖卡；白色中性規則同時適用,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|臺北市第2選舉區|游淑慧,游淑慧,已編碼,0,0,粉紅,藍,,12/12：看板粉紅；藍色只在圖卡,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|高雄市第6選舉區|蔡金晏,蔡金晏,已編碼,1,0,黃,藍,,12/12：看板主色黃（黃藍）；藍色漸層只在圖卡,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026-C2-025,朱定瑀,未取得,,NA,,,12/12圖卡不算：原依據只有圖卡；12/12補查：只見競總舞台背板或手舉旗牌，依12/12決定不算，維持未取得,,LINE TODAY（自由時報）「不畏藍綠夾殺！無黨籍朱定瑀競總成立拋「土地改革」等6大政見」https://today.line.me/tw/v3/article/j7p1eKY（2026-10-11）,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv；data/raw/visual_s8_s9_20261212/research_followup_16_20261212.csv
+2026-C2-043,陳宏毅,未取得,,NA,,,12/12圖卡不算：原依據只有圖卡,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026-C2-054,李吳穎智,已編碼,0,NA,淺藍,白、深藍、紅（國旗）,12/12圖卡不算：原依據只有圖卡；12/12補查：街頭建物大型看板「李吳穎智 乾淨政治 安居樂業」，只有本人,淺藍白底、藍字，左側國旗,台東電子報「台東縣長選舉生波瀾 李吳發言表示受對方恐嚇」https://taitung.news/archives/93128（2026-11-18）,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv；data/raw/visual_s8_s9_20261212/research_followup_16_20261212.csv
+2026|直轄市議員|臺北市第1選舉區|陳彥廷,陳彥廷,未取得,,NA,,,12/12圖卡不算：原依據只有圖卡,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|臺北市第1選舉區|陳重文,陳重文,未取得,,NA,,,12/12圖卡不算：原依據只有圖卡,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|臺北市第1選舉區|林聖峰,林聖峰,未取得,,NA,,,12/12圖卡不算：原依據只有圖卡,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|臺北市第3選舉區|林柏勛,林柏勛,未取得,,NA,,,12/12圖卡不算：原依據只有圖卡,,,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv
+2026|直轄市議員|臺北市第7選舉區|林筱薇IcyangTamana,林筱薇IcyangTamana,已編碼,0,NA,紅,白、黑,12/12圖卡不算：原依據只有圖卡；12/12補查：FB粉專封面主視覺「台北市平地原住民議員參選人 林筱薇Icyang 筱薇進議會 都原有地位」，只有本人；另有「1 台北原民薇一選擇」同系列主視覺,紅底、白黑字,Google圖片：Facebook「林筱薇Icyang Tamana updated her cover photo」；Facebook「最近好幾位族人告訴我，家裡門鈴突然響了…」,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv；data/raw/visual_s8_s9_20261212/research_followup_16_20261212.csv
+2026|直轄市議員|高雄市第7選舉區|黃香菽,黃香菽,未取得,,,,,12/12圖卡不算：原依據只有圖卡；12/12補查：只見競總舞台背板或手舉旗牌，依12/12決定不算，維持未取得,,Yahoo新聞「黃香菽競總成立3千人到場力挺」https://tw.news.yahoo.com/黃香菽競總成立-3千人到場力挺-142452248.html；聯合新聞網「獨／連勝文、連勝武「文武兄弟」合體高雄陪議員黃香菽市場拜票」https://udn.com/news/story/124652/9893040,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv；data/raw/visual_s8_s9_20261212/research_followup_16_20261212.csv
+2026|直轄市議員|高雄市第12選舉區|巫振興,巫振興,已編碼,0,0,黃,,12/12圖卡不算：原依據只有圖卡；12/12補查：聯合競總舞台背板「巫振興×賴瑞隆」依12/12決定不算；街頭建物看板只有本人,街頭看板黃底深色字,Google圖片：Facebook「恭喜我服務處執行長巫振興…」（街頭看板）；Instagram「Nga'ay ho！今天在前鎮草衙，我和溫暖的巨人巫振興正式成立聯合…」（約2026-11）,街頭看板日期未從原文確認,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv；data/raw/visual_s8_s9_20261212/research_followup_16_20261212.csv
+2026|直轄市議員|高雄市第12選舉區|宋紹銘,宋紹銘,已編碼,,,藍,白,12/12圖卡不算：原依據只有圖卡；12/12補查：只見與柯志恩聯名數位主視覺「有志一同 翻轉高雄」（2026-06新聞稿圖）,聯名主視覺藍白,Google圖片：港都新聞THE CITY NEWS「有志一同、翻轉高雄！柯志恩攜手原民戰將宋紹銘…」；Facebook song.shao.ming.2025；kjafcl.com（2026-06-11）,待確認：聯名主視覺為2026-06，提名日期未確認是否在時間窗內；若在窗內S8=1、S9=1,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv；data/raw/visual_s8_s9_20261212/research_followup_16_20261212.csv
+2026|直轄市議員|高雄市第14選舉區|高忠德Takiludun．Anu,高忠德Takiludun．Anu,未取得,,NA,,,12/12圖卡不算：原依據只有圖卡；12/12補查：只見競總舞台背板或手舉旗牌，依12/12決定不算，維持未取得,,Google圖片：Facebook「我是高雄市#第十四選區山地原住民…」（影片截圖）；漾新聞「搶救優質桃源區議員 3高忠德拚連任」,,data/raw/student_decisions_20261212/s8_s9_card_rule_recode_20261212.csv；data/raw/visual_s8_s9_20261212/research_followup_16_20261212.csv
+2026-C2-048,游淑貞,已編碼,0,1,白,藍、紅、粉紅,,12/12重看：「美好花蓮 加You加游！」看板白底；非白色中藍色（箭頭、角飾、標語）略多於紅／粉紅（姓名字、角飾）,台灣新聞雲「縣市長選舉系列報導】魏嘉賢「花蓮加油」Vs游淑貞「花蓮加YOU」」；聯合新聞網「魏嘉賢表態選花蓮縣長藍營游淑貞…」（建物直式看板同設計）,藍紅面積接近，藍略多，請確認；國民黨製KMT圖卡不計,data/raw/visual_s8_s9_20261212/research_followup_16_20261212.csv；data/raw/student_decisions_20261212/s8_s9_mayor_review_20261212.csv
+2026-C2-046,林國漳,已編碼,0,0,紫,白、綠、紅、橘,,12/12重看：「65歲長者智慧敬老卡 每年1萬2千／中央0-18歲成長津貼 每年6萬」看板白底，左側紅色姓名欄與紅字為主，綠色只見兩條色帶；首面看板紫色,葛瑪蘭新聞網「陳琬惠轟「看板樹海」遍地開花～林國漳：多數鄉親無償借地力挺並反問吳宗憲弱勢預算爭議」,,data/raw/visual_s8_s9_20261212/research_followup_16_20261212.csv；data/raw/student_decisions_20261212/s8_s9_mayor_review_20261212.csv
+2026-C2-056,吳淑瑾,已編碼,0,0,紅,黃、橘、綠,,12/12重看：綠底直式看板署名「陳光復 吳淑瑾 支持者」，為支持者所掛，不計；本人看板與沈伯洋同框款為橘紅黃；其餘綠底為圖卡,自由時報「吳淑瑾「代夫出征」？ 馬公出現支持看板」https://news.ltn.com.tw/news/politics/paper/1752088；Facebook「洋流外溢到澎湖？中華路小郵局對…」,支持者看板若改算本人看板則S9=1,data/raw/visual_s8_s9_20261212/research_followup_16_20261212.csv
+2026|直轄市議員|高雄市第8選舉區|湯詠瑜,湯詠瑜,已編碼,1,0,綠,白、紅,,12/12重看：2026聯名看板「5 賴瑞隆 4 湯詠瑜」粉紅為主、綠字；白底綠字街頭旗幟為2022年選舉（三星傳媒2022-09-21），時間窗外不計,三星傳媒「湯詠瑜選舉宣傳旗幟遭割破 警方獲報迅速逮嫌疑人」https://www.tristarnews.com.tw/news_ii.html?ID=10056（2022-09-21）；Instagram「懇請支持！5號高雄市長賴瑞隆4號…」,聯名款所見為IG圖；實體聯名看板顏色沿用同設計推定，請確認,data/raw/visual_s8_s9_20261212/research_followup_16_20261212.csv
+2026-C1-001,郭璽,未取得,,NA,,,12/12重查：僅見2026-05-05「創黨人 郭璽」政黨圖卡（早於8/31登記，依時間窗不計）及2023年高雄立委選舉站牌看板（不同選舉）,,Google圖片：ETtoday「比沈伯洋快！「郭璽」6日遷戶籍正式參選台北市長挑戰蔣萬安」https://www.ettoday.net/news/20260505/3160637.htm；Yahoo新聞「台灣麻將最大黨主席郭璽異軍突起參選高雄左楠立委…」,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C1-003,蕭文乾,未取得,,NA,,,12/12重查：本人IG競選圖卡「臺北市長候選人④號蕭文乾 今年給市長 後年給中央」（2026-11-14政見會圖卡）及「2026台北市長候選人 蕭文乾」圖卡，未見總統或黨主席姓名（只見圖卡，依12/12規則不算）,,Google圖片：Instagram「把SoR腦科學教學法引進台灣的，是蕭文乾博士…」；YouTube「「競選」？其實是「拜託」｜臺北市長準落選人4號蕭文乾」；Instagram「身邊奇人特別多：台北市市長候選人4號蕭文乾…」,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C1-004,唐新民,未取得,,NA,,,12/12重查：仍只有手舉海報、新聞圖卡與公報,,Google圖片：聯合新聞網、自由時報、HK01、Yahoo新聞,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C1-006,林志成,未取得,,NA,,,12/12重查：只有媒體整理圖卡與政見會照片，非本人文宣,,Google圖片：Instagram媒體整理圖卡「2026地方選舉｜台北市長參選人」、中央社、CNMA,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C1-009,蘇輝湟,未取得,,NA,,,12/12重查：只有政見會照片與媒體圖卡,,Google圖片：Instagram、鏡週刊、聯合新聞網、台灣中評網,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C1-016,蕭燐洪,未取得,,NA,,,12/12重查：只有公報、政見會與第三方影片縮圖,,Google圖片：聯合新聞網、Instagram、Facebook（Uno Camera影片縮圖）,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C1-017,葉人文,未取得,,NA,,,12/12重查：本人「臺南市長候選人 葉人文 競選總部成立大會 誠摯邀請」海報（115年9月18日），只有本人；海報自述「無聲競選 不貼任何帆布」（只見圖卡，依12/12規則不算）,,Google圖片：Instagram「叫我市長這位市長候選人就是長達…」,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C1-019,張靜,已編碼,0,NA,藍黃漸層,紅,12/12重查：本人主視覺「伸張靜正義 心為民 2026高雄市長候選人 司法改革黨主席｜執業律師」，只有本人（本人即黨主席，不算借光環）；另見司法改革黨「捍衛名譽，力挺張靜」活動圖卡（11/11），亦僅本人,藍黃漸層底、紅字與紅色條；依固定官方主視覺計入，活動圖卡不計,Google圖片：出風頭傳媒「46年法界資歷投入高雄市長選戰！…」；Facebook「捍衛名譽，力挺張靜！】司法改革黨…」,主視覺日期未從原文確認,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C1-023,洪方隆,未取得,,NA,,,12/12重查：只有政見會照片與媒體圖卡,,Google圖片：漾新聞Young News、台灣華報、Instagram（高雄學生民主聯盟「政見知多少」）,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C2-029,陳重嘉,未取得,,NA,,,12/12重查：本人FB圖卡「④ 你的聲音應該被聽見 縣長候選人 陳重嘉 做事交給我 投票就對了」，只有本人（只見圖卡，依12/12規則不算）,,Google圖片：Facebook「這下子可非常糟糕了，我剛聽到沈…」,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C2-038,林佳瑜,未取得,,NA,,,12/12重查：只有公報與政見會照片,,Google圖片：國家文化記憶庫、中央社、Yahoo新聞,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C2-045,劉燦輝,未取得,,NA,,,12/12重查：只有登記、抽籤照片與新聞合成圖,,Google圖片：葛瑪蘭新聞網、自由時報、民間版選舉公報,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C2-047,楊鉯婷,未取得,,NA,,,12/12重查：只有政見會照片,,Google圖片：Yahoo新聞、自由時報、LINE TODAY,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C2-051,羅佩秦,已編碼,,NA,,,12/12重查：數位文宣不算；ENN「競選總部白底看板」未確認是競總外牆看板或成立大會舞台背板,白底、綠色色帶與綠字，本人黃衣,Google圖片：NEWS全民視頻「羅佩秦競選總部與台灣工黨花蓮縣黨部合併開幕為光復災民權益與公平正義發聲】」；ENN台灣電報「台灣工黨花蓮縣長候選人羅佩秦競…」,待確認：ENN照片是外牆看板還是舞台背板；若外牆看板則S8=0,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C2-055,王志偉,未取得,,NA,,,12/12重查：只有公報與政見會照片,,Google圖片：民間版選舉公報（台灣前進）、公視新聞網、中央社,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C2-060,陳盡川,未取得,,NA,,,12/12重查：只有公報與活動照片；民間版公報載無黨籍,,Google圖片：民間版選舉公報（台灣前進，載「無黨籍」）、中央社、Yahoo新聞,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C2-062,洪和成,未取得,,NA,,,12/12重查：只有登記、抽籤照片,,Google圖片：金門日報、金門GO資訊網、自由時報,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C2-068,張火木,已編碼,0,NA,金／橘,深色底；藍；紅,12/12重查：本人FB粉專〔燊愛金門．金門有望〕主視覺「張火木 金門縣第九屆縣長候選人」，另有「小額捐款 挺火木」及選後「銘謝賜票」圖卡，皆只有本人,金橘色字與光暈、深色底；捐款圖卡藍白紅；依固定官方主視覺計入，活動圖卡不計,Google圖片：Facebook「張火木〔燊愛金門．金門有望〕」（三張）,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C2-070,曹爾元,已編碼,0,NA,白／淺黃,藍,12/12重查：實體旗幟看板「連江縣長候選人 曹爾元」，只有本人照片；中央社2026-10-02報導照片,白底帶淺黃、藍字,中央社「曹爾元拋連江縣立醫院改制部立 王忠銘盼新設」https://www.cna.com.tw/news/aloc/202610020294.aspx（2026/10/2，內文「無黨籍連江縣長參選人曹爾元」）,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C2-072,魏造文,未取得,,NA,,,12/12重查：只有媒體整理圖卡與登記照片,,Google圖片：Instagram媒體整理圖卡「2026基隆市長候選人 魏造文」、ETtoday、中央社,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C2-077,黃宏成台灣阿成世界偉人財神總統,未取得,,NA,,,12/12重查：仍只有手舉標語（與12/08判定一致，不算看板）,,Google圖片：中央社、自由時報、Yahoo新聞、知新聞,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
+2026-C2-081,王義成,未取得,,NA,,,12/12重查：結果中的看板為王美惠、張啓楷，本人只有公報與照片,,Google圖片：民間版選舉公報（台灣前進）、Facebook、台灣華報,,data/raw/visual_s8_s9_20261212/research_mayors_22_20261212.csv
