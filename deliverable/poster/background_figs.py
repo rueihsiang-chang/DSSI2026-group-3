@@ -1,0 +1,104 @@
+"""女性候選人故事線海報（A0 v3）左欄用圖：v3_fig2c_ladder3、v3_fig3c_age_curve。
+
+從 deliverable/poster 執行：python background_figs.py
+沿用 female_story_figs.py 的字型、配色與尺寸慣例（以實際 mm 輸出，300 dpi）。
+- v3_fig2c_ladder3：取 female_story_figs.py 產生的 asset/v3_fig2b_ladder.csv 中三列
+  （未控制、控制同選區與現任、再控制政黨與年齡並排除保障名額當選），標籤寫明各列控制的變數。
+- v3_fig3c_age_curve：與 finding/female_council_hypotheses_20261222.ipynb 圖 2 相同的模型與畫法
+  （2022＋2026 全國議員候選人；女性 × 年齡交互作用；控制現任、政黨、年齡組與選區×屆別；
+  以選區×屆別為叢集），只拿掉 notebook 內的標題並以海報解析度輸出。
+"""
+from pathlib import Path
+import hashlib
+import numpy as np
+import pandas as pd
+import matplotlib
+matplotlib.use("Agg")
+import matplotlib.pyplot as plt
+from matplotlib import font_manager as fm
+import statsmodels.formula.api as smf
+
+HERE = Path(__file__).resolve().parent
+ROOT = HERE.parents[1]
+DATA = ROOT / "data" / "processed"
+OUT = HERE / "asset"
+PANEL, PANEL_SHA = DATA / "council_votes_panel_2018_2026_20261222.csv", "6e8cf4f548f998af2bccaebc2caac6172738aedc5e70744d9f5ad73c68f4c5a1"
+assert hashlib.sha256(PANEL.read_bytes()).hexdigest() == PANEL_SHA, "三屆合併表與登記的 SHA-256 不同"
+
+for f in ["C:/Windows/Fonts/msjh.ttc", "C:/Windows/Fonts/msjhbd.ttc"]:
+    if Path(f).exists():
+        fm.fontManager.addfont(f)
+_have = {f.name for f in fm.fontManager.ttflist}
+CJK = next((n for n in ["Microsoft JhengHei", "Heiti TC", "PingFang TC", "Noto Sans CJK TC"] if n in _have), "sans-serif")
+plt.rcParams.update({
+    "font.family": CJK,
+    "font.size": 20, "axes.titlesize": 22, "axes.labelsize": 20,
+    "xtick.labelsize": 18, "ytick.labelsize": 18, "legend.fontsize": 18,
+    "axes.spines.top": False, "axes.spines.right": False,
+    "axes.edgecolor": "#5D7795", "axes.linewidth": 1.2,
+    "axes.grid": True, "grid.color": "#D5DEE8", "grid.linewidth": 0.9,
+    "axes.axisbelow": True, "savefig.dpi": 300, "axes.unicode_minus": False,
+})
+INK, FEM, GREY = "#142131", "#AC2367", "#5D7795"
+MM = 1 / 25.4
+
+
+def save(f, name):
+    f.savefig(OUT / f"{name}.png", bbox_inches="tight", pad_inches=0.05, facecolor="white")
+    plt.close(f)
+    print("saved", name)
+
+
+# ---------- v3_fig2c_ladder3 ----------
+lad = pd.read_csv(OUT / "v3_fig2b_ladder.csv").set_index("label")
+rows = [("原始差距", "未控制任何變數"),
+        ("＋是否現任", "控制：同選區比較、現任"),
+        ("＋排除保障名額當選", "控制：同選區比較、現任、政黨、年齡\n（並排除靠保障名額當選者）")]
+f, ax = plt.subplots(figsize=(379 * MM, 72 * MM))
+y = np.arange(len(rows))[::-1]
+for yi, (key, lab) in zip(y, rows):
+    r = lad.loc[key]
+    col = GREY if key == "原始差距" else FEM
+    ax.plot([r.b - 1.96 * r.se, r.b + 1.96 * r.se], [yi, yi], color=col, lw=4, solid_capstyle="round")
+    ax.scatter(r.b, yi, s=230, color=col, zorder=3)
+    star = "***" if r.p < .01 else "**" if r.p < .05 else "*" if r.p < .1 else ""
+    ax.text(r.b + 1.96 * r.se + 0.6, yi, f"{r.b:+.1f}{star}", va="center", fontsize=18, color=col, fontweight="bold")
+ax.axvline(0, color=INK, lw=1.4)
+ax.set_yticks(y, [lab for _, lab in rows], fontsize=17)
+ax.set_xlabel("當選率差距：女性－男性（百分點，95% 信賴區間；全國 1,493 人）")
+ax.set_xlim(-2, 22); ax.set_ylim(-0.6, len(rows) - 0.4); ax.grid(axis="y", visible=False)
+save(f, "v3_fig2c_ladder3")
+
+# ---------- v3_fig3c_age_curve ----------
+p = pd.read_csv(PANEL, keep_default_na=False, na_values=[""], dtype={"cec_victor_flag": str, "education": str})
+MAJOR = {"中國國民黨": "國民黨", "民主進步黨": "民進黨", "台灣民眾黨": "民眾黨", "無黨籍及未經政黨推薦": "無黨籍"}
+p["female"] = p["sex"].eq("女").astype(int); p["incumbent"] = p["is_incumbent"].astype(int); p["elected_01"] = p["elected"].astype(int)
+p["party5"] = p["party_name"].map(MAJOR).fillna("其他政黨")
+p["age_group"] = pd.cut(p["age"], [0, 39, 49, 59, 200], labels=["未滿40歲", "40–49歲", "50–59歲", "60歲以上"])
+p["district_year"] = p["year"].astype(str) + "|" + p["council_type"] + "|" + p["constituency_type"] + "|" + p["county_city"] + "|" + p["district_no"].astype(str)
+p["age10c"] = (p["age"] - 45) / 10
+q = p[p["year"].isin([2022, 2026])].copy()
+CTRL_P = 'incumbent + C(party5, Treatment("無黨籍")) + C(age_group, Treatment("40–49歲")) + C(district_year)'
+m = smf.ols(f"elected_01 ~ female + female:age10c + {CTRL_P}", q).fit(cov_type="cluster", cov_kwds={"groups": pd.factorize(q["district_year"])[0]})
+ages = np.arange(25, 71)
+eff, lo, hi = [], [], []
+for a in ages:
+    t = m.t_test(f"female + {(a - 45) / 10}*female:age10c = 0")
+    eff.append(float(np.squeeze(t.effect))); c = np.asarray(t.conf_int()).ravel(); lo.append(c[0]); hi.append(c[1])
+f, ax = plt.subplots(figsize=(379 * MM, 92 * MM))
+pp = lambda v: np.array(v) * 100   # 轉成百分點
+ax.plot(ages, pp(eff), color=FEM, lw=3)
+ax.fill_between(ages, pp(lo), pp(hi), color=FEM, alpha=.2, label="95% 信賴區間")
+ax.axhline(0, color="grey", ls="--", lw=1.4)
+ax.axvspan(25, 39.5, color=FEM, alpha=.07, lw=0)
+ax.text(32.25, max(hi) * 0.98, "優勢最大：未滿 40 歲", ha="center", va="top", fontsize=19, color=FEM, fontweight="bold")
+cross = ages[np.argmax(np.array(lo) < 0)]
+ax.annotate(f"約 {cross} 歲以後不再顯著", xy=(cross, 0), xytext=(cross + 2.5, min(lo) * 0.75), fontsize=17, color=INK,
+            arrowprops=dict(arrowstyle="->", color=INK, lw=1.5))
+for a_ in (25, 45):
+    v = pp(eff)[list(ages).index(a_)]
+    ax.scatter(a_, v, s=90, color=FEM, zorder=3); ax.text(a_ + 0.6, v + 1.2, f"{v:+.1f}", fontsize=18, color=FEM, fontweight="bold")
+ax.set_xlabel("候選人年齡"); ax.set_ylabel("當選機率差距\n女－男（百分點）", fontsize=16, labelpad=8); ax.legend(frameon=False)
+save(f, "v3_fig3c_age_curve")
+print({"N": int(m.nobs), "女性（45 歲）": round(m.params["female"], 4), "女性×年齡（每 10 歲）": round(m.params["female:age10c"], 4),
+       "p": round(m.pvalues["female:age10c"], 4), "顯著消失年齡": int(ages[np.argmax(np.array(lo) < 0)])})
