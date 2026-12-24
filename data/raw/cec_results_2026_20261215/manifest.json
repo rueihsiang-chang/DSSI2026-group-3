@@ -1,0 +1,68 @@
+{
+  "cec_list_ELC_C1.json": {
+    "url": "https://db.cec.gov.tw/static/elections/list/ELC_C1.json",
+    "downloaded_at_utc": "2026-12-15T09:34:55+00:00",
+    "bytes": 5839,
+    "sha256": "2841312f4e1516a7e3bcd755dcfe69c68d003fe560c52bd0c73cc11ee5ed6d82"
+  },
+  "cec_list_ELC_C2.json": {
+    "url": "https://db.cec.gov.tw/static/elections/list/ELC_C2.json",
+    "downloaded_at_utc": "2026-12-15T09:34:56+00:00",
+    "bytes": 5808,
+    "sha256": "35412d37a13c9b6155fbfa20012849d7fcf3f91b13f1dfe6bc3b1a972da6d131"
+  },
+  "cec_list_ELC_T1.json": {
+    "url": "https://db.cec.gov.tw/static/elections/list/ELC_T1.json",
+    "downloaded_at_utc": "2026-12-15T09:34:58+00:00",
+    "bytes": 15175,
+    "sha256": "f09d404de8ba727b85496770af9fde7938495a58bd0596db4ebc10419d15e764"
+  },
+  "cec_2026_C1_mayor_metro.json": {
+    "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C1/00/30c6d409ffd4adbb8c006ce93b1527a1/C/00_000_00_000_0000.json",
+    "downloaded_at_utc": "2026-12-15T09:34:59+00:00",
+    "bytes": 11857,
+    "sha256": "3035d19d998dfdbccfac846e091cfa50d2466874de05a968cc990a89e767806b"
+  },
+  "cec_2026_C2_mayor_county.json": {
+    "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/C2/00/a6c6cd25c412b6f615fd67cf86a33ca1/C/00_000_00_000_0000.json",
+    "downloaded_at_utc": "2026-12-15T09:35:00+00:00",
+    "bytes": 30056,
+    "sha256": "518a08b8223a3605cc31073d6b8d595f73c30db43c07bf6de9a5db13df0c36e6"
+  },
+  "cec_2026_T1_council_63_Taipei.json": {
+    "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T1/T1/7b2f866651534cb46df965eb46833293/A/63_000_00_000_0000.json",
+    "downloaded_at_utc": "2026-12-15T09:35:02+00:00",
+    "bytes": 47550,
+    "sha256": "138c4c59aff9241694d8dfb905102855864b62675fe413bc1a91acb61c58d566"
+  },
+  "cec_2026_T1_council_64_Kaohsiung.json": {
+    "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T1/T1/7b2f866651534cb46df965eb46833293/A/64_000_00_000_0000.json",
+    "downloaded_at_utc": "2026-12-15T09:35:03+00:00",
+    "bytes": 47164,
+    "sha256": "c484bc0529aa45e58d0380d505f53eeb00c7c0218f254ded5517e40046c69c9d"
+  },
+  "cec_2026_T1_council_65_NewTaipei.json": {
+    "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T1/T1/7b2f866651534cb46df965eb46833293/A/65_000_00_000_0000.json",
+    "downloaded_at_utc": "2026-12-15T09:35:04+00:00",
+    "bytes": 50621,
+    "sha256": "6ae73ce58d0a14fad5f92ac86d449595f55697cb6036d25a0dcc30e50bd418bc"
+  },
+  "cec_2026_T1_council_66_Taichung.json": {
+    "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T1/T1/7b2f866651534cb46df965eb46833293/A/66_000_00_000_0000.json",
+    "downloaded_at_utc": "2026-12-15T09:35:06+00:00",
+    "bytes": 48169,
+    "sha256": "b44930a568bbbacd0ad07c2218ee2936dcc19408188bc2f98e04e38d6712d3e5"
+  },
+  "cec_2026_T1_council_67_Tainan.json": {
+    "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T1/T1/7b2f866651534cb46df965eb46833293/A/67_000_00_000_0000.json",
+    "downloaded_at_utc": "2026-12-15T09:35:07+00:00",
+    "bytes": 43090,
+    "sha256": "1c2ec858a91c634a433abed8dd1b1a7e9b6267c51a177bbb6a1c76eac551cf02"
+  },
+  "cec_2026_T1_council_68_Taoyuan.json": {
+    "url": "https://db.cec.gov.tw/static/elections/data/tickets/ELC/T1/T1/7b2f866651534cb46df965eb46833293/A/68_000_00_000_0000.json",
+    "downloaded_at_utc": "2026-12-15T09:35:08+00:00",
+    "bytes": 48833,
+    "sha256": "d4b897703716917606966bd54414b25bf48e4a86b18f550c7f18863a61b84190"
+  }
+}
