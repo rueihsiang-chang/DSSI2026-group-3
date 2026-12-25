@@ -117,6 +117,12 @@ AI 只整理學生提供或明確確認的姓名與工作，不自行指派 PM�
 
 ## Data Artifacts
 
+2026-12-25 非六都 G6 [888 人整合表](data/processed/nonmetro_council_g5_g6_final_20261225.csv)｜[最後 16 人判定](data/raw/nonmetro_g6_review_16_20261225.csv)｜[處理程式](data/code/nonmetro_g6_review_16_20261225.ipynb)。199 筆有證據、689 筆搜尋未見，含初篩碼。
+
+2026-12-25 非六都 G6 第二輪 [整合表](data/processed/nonmetro_council_g5_g6_reviewed_20261225.csv)｜[704 人搜尋及判讀](data/raw/nonmetro_g6_review_704_20261225.csv)｜[處理說明](data/code/nonmetro_g6_review_704_20261225.ipynb)。0 為指定搜尋未見的初篩碼，詳見複核欄。
+
+2026-12-25 非六都議員 888 人 [G5／G6 補查表](data/processed/nonmetro_council_g5_g6_20261225.csv)｜[搜尋紀錄](data/raw/nonmetro_g5_g6_search_20261225.csv)｜[處理及欄位說明](data/code/nonmetro_council_g5_g6_20261225.ipynb)。G5 含推定，G6 新增 85 筆摘要初判，704 筆未定。
+
 兩市210人背景來源：[資料](data/processed/tk_g5_g6_characteristics_20261110.csv)、[文件](data/processed/tk_g5_g6_characteristics_20261110_documentation.ipynb)。作G1–G6及S1之上游來源，舊P碼僅為歷史欄；相依的兩欄finding及描述報告已移除，現行分析見[G1–G6](finding/taipei_kaohsiung_g1_g6_model_comparison_20261111.ipynb)。
 
 最新資料補查入口：[11/09結果與剩餘缺口](report/national_gap_restoration_20261109.md)、[新研究母表](data/processed/national_gap_restore_all_20261109.csv)、[1223人進度](data/processed/national_gap_restore_candidate_progress_20261109.csv)。完整值500代表資料進度；原全國兩欄分群finding已移除，非已執行500人分群。
