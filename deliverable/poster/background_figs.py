@@ -90,15 +90,18 @@ pp = lambda v: np.array(v) * 100   # 轉成百分點
 ax.plot(ages, pp(eff), color=FEM, lw=3)
 ax.fill_between(ages, pp(lo), pp(hi), color=FEM, alpha=.2, label="95% 信賴區間")
 ax.axhline(0, color="grey", ls="--", lw=1.4)
-ax.axvspan(25, 39.5, color=FEM, alpha=.07, lw=0)
-ax.text(32.25, max(hi) * 0.98, "優勢最大：未滿 40 歲", ha="center", va="top", fontsize=19, color=FEM, fontweight="bold")
 cross = ages[np.argmax(np.array(lo) < 0)]
-ax.annotate(f"約 {cross} 歲以後不再顯著", xy=(cross, 0), xytext=(cross + 2.5, min(lo) * 0.75), fontsize=17, color=INK,
-            arrowprops=dict(arrowstyle="->", color=INK, lw=1.5))
+top = max(pp(hi)) * 1.12
+ax.axvspan(25, 39.5, color=FEM, alpha=.10, lw=0)
+ax.axvspan(cross, 70, color="#8A9BB0", alpha=.14, lw=0)
+ax.axvline(cross, color=INK, ls=":", lw=1.6)
+ax.text(32.25, top * 0.97, "未滿 40 歲\n優勢最大", ha="center", va="top", fontsize=20, color=FEM, fontweight="bold", linespacing=1.1)
+ax.text((cross + 70) / 2, top * 0.97, f"{cross} 歲以後\n不再顯著", ha="center", va="top", fontsize=20, color=INK, fontweight="bold", linespacing=1.1)
 for a_ in (25, 45):
     v = pp(eff)[list(ages).index(a_)]
     ax.scatter(a_, v, s=90, color=FEM, zorder=3); ax.text(a_ + 0.6, v + 1.2, f"{v:+.1f}", fontsize=18, color=FEM, fontweight="bold")
-ax.set_xlabel("候選人年齡"); ax.set_ylabel("當選機率差距\n女－男（百分點）", fontsize=16, labelpad=8); ax.legend(frameon=False)
+ax.set_ylim(min(pp(lo)) * 1.15, top); ax.set_xlim(25, 70)
+ax.set_xlabel("候選人年齡"); ax.set_ylabel("當選機率差距\n女－男（百分點）", fontsize=16, labelpad=8); ax.legend(frameon=False, loc="lower left")
 save(f, "v3_fig3c_age_curve")
 print({"N": int(m.nobs), "女性（45 歲）": round(m.params["female"], 4), "女性×年齡（每 10 歲）": round(m.params["female:age10c"], 4),
        "p": round(m.pvalues["female:age10c"], 4), "顯著消失年齡": int(ages[np.argmax(np.array(lo) < 0)])})

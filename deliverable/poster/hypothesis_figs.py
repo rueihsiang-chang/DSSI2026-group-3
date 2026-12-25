@@ -99,15 +99,17 @@ bars = [("該黨首次在此區\n派女性", nm[nm["party_hist"].eq("male_only")
 
 f, axs = plt.subplots(1, 2, figsize=(379 * MM, 90 * MM), gridspec_kw={"width_ratios": [1.25, 1]})
 ax = axs[0]
-ax.plot(xs * 100, ef, color=FEM, lw=3)
-ax.fill_between(xs * 100, lo, hi, color=FEM, alpha=.18)
-ax.axhline(0, color=INK, lw=1.2, ls="--")
-for x in (0, 20, 40, 60):
-    i = int(round(x / 1)); ax.scatter(x, ef[i], s=80, color=FEM, zorder=3)
-    ax.text(x, ef[i] + 2.2, f"{ef[i]:+.1f}", ha="center", fontsize=15, color=FEM, fontweight="bold")
+TEAL = "#00755F"
+pts_ = [0, 20, 40, 60]
+for x in pts_:
+    i = int(round(x)); e_, l_, h_ = ef[i], lo[i], hi[i]
+    ax.bar(x, e_, width=11, color=TEAL if l_ > 0 else "#9CC9BE", zorder=2)
+    ax.errorbar(x, e_, yerr=[[e_ - l_], [h_ - e_]], color=INK, capsize=5, lw=1.5, zorder=3)
+    ax.text(x + 6.5, e_, f"{e_:+.1f}", va="center", fontsize=16, color=TEAL, fontweight="bold")
+ax.axhline(0, color=INK, lw=1.2)
 ax.set_xlabel("同選區其他候選人中的女性比例（%）"); ax.set_ylabel("當選機率差距：女－男（百分點）", fontsize=14, labelpad=6)
 ax.set_title("(a) 同區女性越多，女性優勢越小", color=NAVY, fontweight="bold", loc="left")
-ax.set_xticks([0, 20, 40, 60]); ax.grid(axis="x", visible=False)
+ax.set_xticks(pts_, ["0%", "20%", "40%", "60%"]); ax.set_xlim(-10, 72); ax.grid(axis="x", visible=False)
 ax = axs[1]
 cols = [FEM, "#D98AB1", MALE]
 for i, ((lab, s), c) in enumerate(zip(bars, cols)):
@@ -115,7 +117,8 @@ for i, ((lab, s), c) in enumerate(zip(bars, cols)):
     ax.bar(i, v, width=0.62, color=c)
     ax.text(i, v + 2, f"{v:.0f}%", ha="center", fontsize=18, color=c, fontweight="bold")
     ax.text(i, 4, f"{len(s)} 人", ha="center", fontsize=13, color="white")
-ax.set_xticks(range(3), [b[0] for b in bars], fontsize=13); ax.set_ylim(0, 100); ax.set_ylabel("當選率（%）＝當選人數 ÷ 提名人數", fontsize=13, labelpad=6)
+ax.set_xticks(range(3), [b[0] for b in bars], fontsize=13); ax.set_ylim(0, 100); ax.set_ylabel("當選率（%）", fontsize=15, labelpad=6)
+ax.text(2.45, 97, "當選率＝當選人數 ÷ 提名人數", ha="right", va="top", fontsize=13, color=INK)
 ax.set_title("(b) 國民黨、民進黨新人的當選率，依提名類型", color=NAVY, fontweight="bold", loc="left", fontsize=16); ax.grid(axis="x", visible=False)
 f.tight_layout(w_pad=2.5)
 save(f, "v4_h2_distinct")
