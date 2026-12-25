@@ -1,0 +1,889 @@
+﻿cand_id,county_city,electoral_district,candidate_name,is_incumbent,G5_old,G5_first_time_any_elected_office,G5_basis,G5_history,G5_alias,G5_old_source,G6_old,G6_old_basis,G6_old_source,G5_inferred,G6_political_family,G6_basis,G6_relation,G6_reference,G6_search_only,G6_needs_review,G6_url_count
+214810,南投縣,南投縣第1選舉區,賴燕雪,False,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:342|061_elcand.csv:215|072_elcand.csv:211|086_elcand.csv:234|101_elcand.csv:186,,https://zh.wikipedia.org/w/index.php?oldid=93341940,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214806,南投縣,南投縣第1選舉區,林儒暘,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:343,,data/raw/cec_all_offices/106_elcand.csv:343,1,祖父林洋港曾任臺灣省政府主席，二親等；不以堂哥或同姓推斷。,https://www.cna.com.tw/news/aloc/202209020265.aspx; data/raw/taiwan_completion_20261108/supplement_article_00.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,0,1,沿用舊表親屬公職紀錄,,,1,0,7
+214801,南投縣,南投縣第1選舉區,張婉慈,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:331,,data/raw/cec_all_offices/106_elcand.csv:331,1,母親于秀英為原縣議員，全文明載交棒女兒，直系一親等。,https://www.cna.com.tw/news/aloc/202209020265.aspx; data/raw/taiwan_completion_20261108/supplement_article_00.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,0,1,沿用舊表親屬公職紀錄,,,1,0,9
+214798,南投縣,南投縣第1選舉區,張秀枝,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:999|106_elcand.csv:342,,data/raw/cec_all_offices/106_elcand.csv:342,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://elections.olc.tw/candidates/name/%E5%BC%B5%E7%A7%80%E6%9E%9D; data/raw/national_gap_restore_20261108/source_bodies.jsonl#90006de46574749c8001,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+214805,南投縣,南投縣第1選舉區,簡千翔,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:335,,data/raw/cec_all_offices/106_elcand.csv:335,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,11
+214803,南投縣,南投縣第1選舉區,陳聰鑑,False,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:204|078_elcand.csv:147|093_elcand.csv:181,,https://udn.com/news/story/7325/9735623; data/raw/national_gap_restore_20261108/source_bodies.jsonl#b84278706729b32cef83,0,完整當屆報導及兩輪搜尋未發現符合親屬，宗親或本人履歷不算家族公職。,https://udn.com/news/story/7325/9735623; data/raw/national_gap_restore_20261108/source_bodies.jsonl#b84278706729b32cef83,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,1
+214797,南投縣,南投縣第1選舉區,吳棋楠,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:338,,data/raw/cec_all_offices/106_elcand.csv:338,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214800,南投縣,南投縣第1選舉區,洪明科,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:202|086_elcand.csv:226|106_elcand.csv:321,,data/raw/cec_all_offices/106_elcand.csv:321,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214813,南投縣,南投縣第1選舉區,林憶如,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:338|072_elcand.csv:204|106_elcand.csv:323,,data/raw/cec_all_offices/106_elcand.csv:323,0,兩輪查詢未發現符合親屬；許淑華前助理是僱用關係，不算親屬。,https://www.idn.com.tw/news/news_content.aspx?artid=20141006ah002&catdid=0&catid=5&catsid=4; data/raw/taiwan_completion_20261108/supplement_article_01.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214799,南投縣,南投縣第1選舉區,宋懷琳,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:334|078_elcand.csv:136|093_elcand.csv:164|106_elcand.csv:339,,data/raw/cec_all_offices/106_elcand.csv:339,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214802,南投縣,南投縣第1選舉區,廖詒綉,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,1
+214808,南投縣,南投縣第1選舉區,張錫淵,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:340,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214809,南投縣,南投縣第1選舉區,陳志斌,False,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1086|091_elcand.csv:1182|103_elcand.csv:1376,,https://udn.com/news/story/7325/9735623; data/raw/national_gap_restore_20261108/source_bodies.jsonl#b84278706729b32cef83,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214812,南投縣,南投縣第1選舉區,吳淳祐,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,1
+214807,南投縣,南投縣第1選舉區,史雪燕,False,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:227|106_elcand.csv:332,,data/raw/cec_all_offices/106_elcand.csv:332,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,15
+214811,南投縣,南投縣第1選舉區,洪志杰,False,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:209|106_elcand.csv:346,,https://yushan-news.com/%E6%8B%92%E8%B5%B0%E8%80%81%E8%B7%AF%E3%80%81%E4%B8%8D%E8%B2%B7%E7%A5%A8%EF%BC%81%E5%8F%B0%E5%A4%A7%E6%B3%95%E5%BE%8B%E4%BA%BA%E6%B4%AA%E5%BF%97%E6%9D%B0%E6%8A%B1%E3%80%8C%E5%BF%85%E5%8B%9D%E6%B1%BA/; data/raw/national_gap_restore_20261108/source_bodies.jsonl#cf91f0d26c8be1355234,0,完整當屆人物報導及兩輪搜尋未發現符合親屬；本人助理職不是親屬證據。,https://yushan-news.com/%E6%8B%92%E8%B5%B0%E8%80%81%E8%B7%AF%E3%80%81%E4%B8%8D%E8%B2%B7%E7%A5%A8%EF%BC%81%E5%8F%B0%E5%A4%A7%E6%B3%95%E5%BE%8B%E4%BA%BA%E6%B4%AA%E5%BF%97%E6%9D%B0%E6%8A%B1%E3%80%8C%E5%BF%85%E5%8B%9D%E6%B1%BA/; data/raw/national_gap_restore_20261108/source_bodies.jsonl#cf91f0d26c8be1355234,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,3
+214804,南投縣,南投縣第1選舉區,許纘融,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,7
+214820,南投縣,南投縣第2選舉區,林昆熠,False,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:345,,https://udn.com/news/story/124652/9740220; data/raw/national_gap_restore_20261108/source_bodies.jsonl#456a02b2d3415a29600f,1,配偶唐曉棻為現任縣議員。,https://udn.com/news/story/124652/9740220; data/raw/national_gap_restore_20261108/source_bodies.jsonl#456a02b2d3415a29600f,0,1,沿用舊表親屬公職紀錄,,,1,0,7
+214822,南投縣,南投縣第2選舉區,蔡銘軒,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1178|086_elcand.csv:241|106_elcand.csv:355|114_elcand.csv:178,,data/raw/cec_all_offices/106_elcand.csv:355,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,11
+214819,南投縣,南投縣第2選舉區,簡峻庭,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:227|086_elcand.csv:250|106_elcand.csv:357,,data/raw/cec_all_offices/106_elcand.csv:357,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214826,南投縣,南投縣第2選舉區,李洲忠,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:230|086_elcand.csv:240|106_elcand.csv:348,,data/raw/cec_all_offices/106_elcand.csv:348,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214815,南投縣,南投縣第2選舉區,林友友,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:351,,data/raw/cec_all_offices/106_elcand.csv:351,1,父親林永鴻為前縣議員。,https://udn.com/news/story/124652/9740220; data/raw/national_gap_restore_20261108/source_bodies.jsonl#456a02b2d3415a29600f,0,1,沿用舊表親屬公職紀錄,,,1,0,9
+214825,南投縣,南投縣第2選舉區,洪巧娟,False,,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:239,,,1,母親黃秀女為前議員。,https://udn.com/news/story/124652/9740220; data/raw/national_gap_restore_20261108/source_bodies.jsonl#456a02b2d3415a29600f,0,1,沿用舊表親屬公職紀錄,,,1,0,7
+214816,南投縣,南投縣第2選舉區,洪宗呈,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,父親洪國浩為前草屯鎮長。,https://udn.com/news/story/124652/9740220; data/raw/national_gap_restore_20261108/source_bodies.jsonl#456a02b2d3415a29600f,1,1,沿用舊表親屬公職紀錄,,,1,0,6
+214818,南投縣,南投縣第2選舉區,張至順,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214823,南投縣,南投縣第2選舉區,廖梓佑,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:353|072_elcand.csv:226|086_elcand.csv:247|106_elcand.csv:347,,data/raw/cec_all_offices/106_elcand.csv:347,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,13
+214821,南投縣,南投縣第2選舉區,林佳穎,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,2
+214817,南投縣,南投縣第2選舉區,莊士傑,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1099|086_elcand.csv:242|106_elcand.csv:350,,data/raw/cec_all_offices/106_elcand.csv:350,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214814,南投縣,南投縣第2選舉區,李帛璋,False,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:353,,https://udn.com/news/story/124652/9740220; data/raw/national_gap_restore_20261108/source_bodies.jsonl#456a02b2d3415a29600f,0,全文黃秀女之女為洪巧娟，不是李帛璋，兩輪搜尋未發現符合親屬。,https://udn.com/news/story/124652/9740220; data/raw/national_gap_restore_20261108/source_bodies.jsonl#456a02b2d3415a29600f,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214824,南投縣,南投縣第2選舉區,簡百聰,False,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:1278|103_elcand.csv:1433,,https://udn.com/news/story/124652/9740220; data/raw/national_gap_restore_20261108/source_bodies.jsonl#456a02b2d3415a29600f,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://ipdb.tw/candidates/cmu3ox4bl00czhvcn3hz1tj5b; data/raw/national_gap_restore_20261108/source_bodies.jsonl#bc80241759c4043fa57e,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214830,南投縣,南投縣第3選舉區,蕭志全,False,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:233|086_elcand.csv:255|101_elcand.csv:209,,https://zh.wikipedia.org/w/index.php?oldid=93925701,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214827,南投縣,南投縣第3選舉區,王秋淑,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:251|106_elcand.csv:362,,data/raw/cec_all_offices/106_elcand.csv:362,,,,0,1,本輪公開資料支持，待全文複核,配偶任魚池鄉長,https://election.ltn.com.tw/2018/m/news/NantouOverview/breakingnews/2607074,1,1,7
+214829,南投縣,南投縣第3選舉區,黃春麟,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:361,,data/raw/cec_all_offices/106_elcand.csv:361,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214831,南投縣,南投縣第3選舉區,陳淑惠,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:357|072_elcand.csv:234|086_elcand.csv:256|106_elcand.csv:364,,data/raw/cec_all_offices/106_elcand.csv:364,,,,0,1,本輪公開資料支持，待全文複核,配偶曾任水里鄉長,https://tw.news.yahoo.com/%E6%9D%8E%E6%98%8E%E5%B2%B3%E6%8E%A5%E8%A8%88%E7%95%AB%E8%99%95-%E9%99%B3%E6%B7%91%E6%83%A0%E6%8E%8C%E8%BE%B2%E6%A5%AD%E8%99%95-201000946.html,1,1,12
+214832,南投縣,南投縣第3選舉區,謝明謀,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:359|072_elcand.csv:235|086_elcand.csv:253|106_elcand.csv:363,,data/raw/cec_all_offices/106_elcand.csv:363,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214828,南投縣,南投縣第3選舉區,黃馨瑩,False,,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:190|101_elcand.csv:205,,,,,,0,1,本輪公開資料支持，待全文複核,父親曾任魚池鄉長,https://ctinews.com/news/items/ogxw5GoWGl,1,1,3
+214836,南投縣,南投縣第4選舉區,劉子維,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,2
+214837,南投縣,南投縣第4選舉區,陳玉鈴,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1019|086_elcand.csv:262|106_elcand.csv:371,,data/raw/cec_all_offices/106_elcand.csv:371,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214839,南投縣,南投縣第4選舉區,何勝豐,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:366|072_elcand.csv:244|086_elcand.csv:259|106_elcand.csv:372,,data/raw/cec_all_offices/106_elcand.csv:372,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214833,南投縣,南投縣第4選舉區,蔡易呈,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1017|086_elcand.csv:265,,,0,父親蔡承威於其他搜尋中為立委服務處主任，非獨立公職；全文政治家族段屬林哲生。兩輪搜尋未發現符合親屬。,https://udn.com/vote2026/story/124652/9744944; data/raw/national_gap_restore_20261108/source_bodies.jsonl#bdac1ac49d31270d67ca,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214838,南投縣,南投縣第4選舉區,林哲生,False,,1,同名同性者出生年均不同，推定首次,,,,1,父母為前縣議員，親子關係直接見當屆報導。,https://udn.com/vote2026/story/124652/9744944; data/raw/national_gap_restore_20261108/source_bodies.jsonl#bdac1ac49d31270d67ca,1,1,沿用舊表親屬公職紀錄,,,1,0,7
+214835,南投縣,南投縣第4選舉區,許耿禎,False,,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:238,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,1
+214841,南投縣,南投縣第4選舉區,邱如平,False,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1042|093_elcand.csv:183|101_elcand.csv:201,,https://udn.com/vote2026/story/124652/9744944; data/raw/national_gap_restore_20261108/source_bodies.jsonl#bdac1ac49d31270d67ca,0,全文政治家族段屬林哲生，不是邱如平；兩輪搜尋未發現符合親屬。,https://udn.com/vote2026/story/124652/9744944; data/raw/national_gap_restore_20261108/source_bodies.jsonl#bdac1ac49d31270d67ca,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214840,南投縣,南投縣第4選舉區,李廣演,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:366,,,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214834,南投縣,南投縣第4選舉區,黃丹怡,False,0,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:143|093_elcand.csv:174|101_elcand.csv:195,,https://udn.com/vote2026/story/124652/9744944; data/raw/national_gap_restore_20261108/source_bodies.jsonl#bdac1ac49d31270d67ca,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214843,南投縣,南投縣第5選舉區,羅俞欣,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,配偶曾任副議長,https://udn.com/news/amp/story/124652/9754567?from=udnamp-referralnews_ch2artbottom,1,1,9
+214851,南投縣,南投縣第5選舉區,林奕辰,False,,1,同名同性者出生年均不同，推定首次,,,,,,,1,1,本輪公開資料支持，待全文複核,父親任埔里鎮代會主席,https://org-today.line-apps.com/tw/v3/article/l2LBXXW,1,1,3
+214850,南投縣,南投縣第5選舉區,黃國裕,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,母親曾任縣議員,https://org-today.line-apps.com/tw/v3/article/l2LBXXW,1,1,5
+214842,南投縣,南投縣第5選舉區,陳宜君,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:269|106_elcand.csv:374,,data/raw/cec_all_offices/106_elcand.csv:374,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214848,南投縣,南投縣第5選舉區,戴世詮,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:376|078_elcand.csv:155|086_elcand.csv:267|106_elcand.csv:376,,data/raw/cec_all_offices/106_elcand.csv:376,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214844,南投縣,南投縣第5選舉區,林芳伃,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:374|072_elcand.csv:248|086_elcand.csv:271|106_elcand.csv:377,,data/raw/cec_all_offices/106_elcand.csv:377,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+214845,南投縣,南投縣第5選舉區,廖崑堯,False,1,1,首次參選任何民選公職,,,https://www.2241626.com/20260227/13402.html,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214847,南投縣,南投縣第5選舉區,吳維倫,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親任縣議員,https://udn.com/news/amp/story/124652/9754567,1,1,5
+214846,南投縣,南投縣第5選舉區,蘇昱誠,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:382,,data/raw/cec_all_offices/106_elcand.csv:382,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214849,南投縣,南投縣第5選舉區,許文忠,False,,0,歷屆同姓名、性別、出生年月日,114_elcand.csv:94,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+215238,嘉義市,嘉義市第1選舉區,黃露慧,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:772|072_elcand.csv:730|086_elcand.csv:787|106_elcand.csv:812,,data/raw/cec_all_offices/106_elcand.csv:812,,,,0,1,本輪公開資料支持，待全文複核,父親任市議員,https://www.merit-times.com.tw/NewsPage.aspx?unid=158030,1,1,12
+215244,嘉義市,嘉義市第1選舉區,凌子楚,False,0,0,歷屆同姓名、性別、出生年月日,045_elcand.csv:267|086_elcand.csv:797|095_elcand.csv:102|106_elcand.csv:809,,https://zh.wikipedia.org/w/index.php?oldid=95306147,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215246,嘉義市,嘉義市第1選舉區,梁樹綸,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:810,,,0,完整當屆報導與兩輪搜尋未發現符合親屬；前次專訪自述非政二代，不將站台者視為親屬。,https://news.m.pchome.com.tw/society/tristarmedia/20260902/index-78836451444843310002.html; data/raw/national_gap_restore_20261108/source_bodies.jsonl#e0a2bca791b15ecf378e,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,1
+215237,嘉義市,嘉義市第1選舉區,傅大偉,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:767|072_elcand.csv:724|086_elcand.csv:790|095_elcand.csv:311|106_elcand.csv:806,,data/raw/cec_all_offices/106_elcand.csv:806,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215240,嘉義市,嘉義市第1選舉區,洪斐昭,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215241,嘉義市,嘉義市第1選舉區,黃盈智,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:773|072_elcand.csv:721|086_elcand.csv:793|106_elcand.csv:807,,data/raw/cec_all_offices/106_elcand.csv:807,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215248,嘉義市,嘉義市第1選舉區,陳家平,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:788|106_elcand.csv:805,,data/raw/cec_all_offices/106_elcand.csv:805,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215242,嘉義市,嘉義市第1選舉區,郭定緯,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:811,,data/raw/cec_all_offices/106_elcand.csv:811,,,,0,1,本輪公開資料支持，待全文複核,父親曾任市議會副議長,https://newtalk.tw/news/view/2022-11-12/842754,1,1,5
+215239,嘉義市,嘉義市第1選舉區,張敏琪,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:777|072_elcand.csv:719|086_elcand.csv:799|106_elcand.csv:814,,data/raw/cec_all_offices/106_elcand.csv:814,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215236,嘉義市,嘉義市第1選舉區,顏翎熹,True,0,0,中選會現任議員,,,https://zh.wikipedia.org/w/index.php?oldid=95316650,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+215251,嘉義市,嘉義市第1選舉區,林昱孜,False,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:813,,https://www.crntt.tw/touch/detail.jsp?coluid=192&docid=160246384&kindid=0; data/raw/national_gap_restore_20261108/source_bodies.jsonl#37365053c52e45f2469c,0,完整當屆專訪及兩輪搜尋未發現符合親屬；黃政融姑姑為別人親屬，不錯置。,https://www.crntt.tw/touch/detail.jsp?coluid=192&docid=160246384&kindid=0; data/raw/national_gap_restore_20261108/source_bodies.jsonl#37365053c52e45f2469c,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215249,嘉義市,嘉義市第1選舉區,郭文居,False,,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:725|106_elcand.csv:808,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215245,嘉義市,嘉義市第1選舉區,柯莉絲汀,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215243,嘉義市,嘉義市第1選舉區,陳玥妗,False,0,0,歷屆同姓名、性別、出生年月日,114_elcand.csv:167,,https://udn.com/news/amp/story/7326/9413057; data/raw/national_gap_restore_20261108/source_bodies.jsonl#cbd1c8d3516ddb5f2e32,0,完整當屆人物報導及兩輪搜尋未發現符合親屬；同黨單親媽媽／召集人不等於家族。,https://udn.com/news/amp/story/7326/9413057; data/raw/national_gap_restore_20261108/source_bodies.jsonl#cbd1c8d3516ddb5f2e32,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215250,嘉義市,嘉義市第1選舉區,何苡睿,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+215247,嘉義市,嘉義市第1選舉區,吳宗泓,False,1,1,首次參選任何民選公職（素人報導推定）,,,https://www.kingtop.com.tw/detail.php?id=50403&type=lastest; data/raw/identity_recheck_20261108/edu_681b86a381c9.html,,,,1,,本輪未辨識出明確證據,,,0,1,1
+215255,嘉義市,嘉義市第2選舉區,林煒軒,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:830,,data/raw/cec_all_offices/106_elcand.csv:830,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215266,嘉義市,嘉義市第2選舉區,曾奕豪,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,1
+215256,嘉義市,嘉義市第2選舉區,張秀華,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:794|072_elcand.csv:738|086_elcand.csv:812|106_elcand.csv:832|114_elcand.csv:272,,data/raw/cec_all_offices/106_elcand.csv:832,,,,0,1,本輪公開資料支持，待全文複核,父親曾任市議員,https://tw.news.yahoo.com/%E5%9C%8B%E6%B0%91%E9%BB%A8%E5%98%89%E7%BE%A9%E5%B8%82%E9%95%B7-%E4%B8%89%E5%BC%B7%E9%BC%8E%E7%AB%8B%E6%8B%9A%E6%B0%91%E8%AA%BF-030021439.html,1,1,8
+215259,嘉義市,嘉義市第2選舉區,王浩,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:827,,data/raw/cec_all_offices/106_elcand.csv:827,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215254,嘉義市,嘉義市第2選舉區,鄭光宏,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:752|086_elcand.csv:827|106_elcand.csv:839,,data/raw/cec_all_offices/106_elcand.csv:839,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215258,嘉義市,嘉義市第2選舉區,黃思婷,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:806|106_elcand.csv:837,,data/raw/cec_all_offices/106_elcand.csv:837,,,,0,,本輪未辨識出明確證據,,,0,1,3
+215269,嘉義市,嘉義市第2選舉區,黃大祐,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:739|086_elcand.csv:818|106_elcand.csv:821,,data/raw/cec_all_offices/106_elcand.csv:821,,,,0,1,本輪公開資料支持，待全文複核,姊姊任市議員,https://newtalk.tw/news/view/2017-12-09/106509,1,1,9
+215252,嘉義市,嘉義市第2選舉區,黃政融,False,1,1,首次參選任何民選公職,,,https://tw.news.yahoo.com/%E5%98%89%E5%B8%82%E8%A5%BF%E5%8D%80%E8%AD%B0%E5%93%A121%E6%90%B613-%E9%81%B8%E6%88%B0%E7%99%BD%E7%86%B1%E5%8C%96-201000383.html,1,黃敏惠（姑姑）：嘉義市長,https://tw.news.yahoo.com/%E5%98%89%E5%B8%82%E8%A5%BF%E5%8D%80%E8%AD%B0%E5%93%A121%E6%90%B613-%E9%81%B8%E6%88%B0%E7%99%BD%E7%86%B1%E5%8C%96-201000383.html,0,1,沿用舊表親屬公職紀錄,,,1,0,2
+215263,嘉義市,嘉義市第2選舉區,陳姿妏,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:735|086_elcand.csv:820|106_elcand.csv:835,,data/raw/cec_all_offices/106_elcand.csv:835,,,,0,1,本輪公開資料支持，待全文複核,配偶曾任議長,https://www.youtube.com/watch?v=O9TQTSNBBnA,1,1,4
+215265,嘉義市,嘉義市第2選舉區,黃敏修,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:822,,data/raw/cec_all_offices/106_elcand.csv:822,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215260,嘉義市,嘉義市第2選舉區,李忠曆,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:788|072_elcand.csv:741|086_elcand.csv:807|106_elcand.csv:820,,data/raw/cec_all_offices/106_elcand.csv:820,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,12
+215271,嘉義市,嘉義市第2選舉區,林子淨,False,1,1,首次參選任何民選公職,,,https://tw.news.yahoo.com/%E5%98%89%E5%B8%82%E8%A5%BF%E5%8D%80%E8%AD%B0%E5%93%A121%E6%90%B613-%E9%81%B8%E6%88%B0%E7%99%BD%E7%86%B1%E5%8C%96-201000383.html,1,蘇澤峰（丈夫）：嘉義市議員,https://tw.news.yahoo.com/%E5%98%89%E5%B8%82%E8%A5%BF%E5%8D%80%E8%AD%B0%E5%93%A121%E6%90%B613-%E9%81%B8%E6%88%B0%E7%99%BD%E7%86%B1%E5%8C%96-201000383.html,0,1,沿用舊表親屬公職紀錄,,,1,0,5
+215264,嘉義市,嘉義市第2選舉區,蔡坤叡,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:841,,data/raw/cec_all_offices/106_elcand.csv:841,,,,0,1,本輪公開資料支持，待全文複核,父親曾任議員,https://tw.news.yahoo.com/%E5%98%89%E5%B8%82-%E9%A6%96%E4%BB%BB%E8%AD%B0%E5%93%A1%E6%8B%9A%E9%80%A3%E4%BB%BB-%E5%BC%B7%E5%8C%96%E6%8E%A5%E5%9C%B0%E6%B0%A3-201000159.html,1,1,7
+215272,嘉義市,嘉義市第2選舉區,陳品蓁,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:831,,,,,,0,,本輪未辨識出明確證據,,,0,1,5
+215267,嘉義市,嘉義市第2選舉區,孫貫志,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:826|106_elcand.csv:833,,data/raw/cec_all_offices/106_elcand.csv:833,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215270,嘉義市,嘉義市第2選舉區,林詩涵,False,,0,歷屆同姓名、性別、出生年月日,074_elcand.csv:52,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+215268,嘉義市,嘉義市第2選舉區,蔡坤達,False,,0,歷屆同姓名、性別、出生年月日,090_elcand.csv:6849|112_elcand.csv:6589,,,0,已知堂弟蔡坤叡為議員，但堂兄弟是四親等、超出三親等範圍；全文與兩輪搜尋未發現範圍內其他親屬。,https://udn.com/news/story/124652/9713988?from=udn-catelistnews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#ed60b08d883dd09a011b,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,3
+215261,嘉義市,嘉義市第2選舉區,陳致愷,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+215262,嘉義市,嘉義市第2選舉區,魏志軒,False,,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:13986|090_elcand.csv:6805,,,,,,0,,本輪未辨識出明確證據,,,0,1,3
+215253,嘉義市,嘉義市第2選舉區,陳嘉弘,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,2
+215257,嘉義市,嘉義市第2選舉區,李明燦,False,,1,同名同性者出生年均不同，推定首次,,,,0,完整本人競選頁與兩輪搜尋未發現符合親屬；同一頁其他嘉義政治家族不能錯置。,https://www.chiayi2026.com/; data/raw/national_gap_restore_20261108/source_bodies.jsonl#1c5ad754b21eb3eeae74,1,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,3
+214919,嘉義縣,嘉義縣第1選舉區,戴光宗,False,,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:335|086_elcand.csv:359|101_elcand.csv:273,,,,,,0,1,本輪公開資料支持，待全文複核,父親曾任議員,https://tw.news.yahoo.com/%E6%88%B4%E5%85%89%E5%AE%97%E5%9B%9E%E6%AD%B8-%E5%98%89%E7%B8%A3%E8%AD%B0%E5%93%A1%E7%AC%AC-%E9%81%B8%E5%8D%80%E9%99%B7%E6%BF%80%E6%88%B0-201000852.html,1,1,4
+214925,嘉義縣,嘉義縣第1選舉區,詹琬蓁,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:333|086_elcand.csv:355|106_elcand.csv:454|114_elcand.csv:40,,data/raw/cec_all_offices/106_elcand.csv:454,,,,0,1,本輪公開資料支持，待全文複核,妹妹任縣議員,https://tw.news.yahoo.com/%E8%A9%B9%E5%AE%B6%E7%94%84%E8%83%9E%E5%A7%8A%E5%87%BA%E9%A6%AC-%E6%9B%BE%E4%BA%AE%E5%93%B2%E5%85%84%E4%BB%A3%E7%99%BB%E8%A8%98-215106392.html,1,1,7
+214920,嘉義縣,嘉義縣第1選舉區,江佩曄,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:458,,data/raw/cec_all_offices/106_elcand.csv:458,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214922,嘉義縣,嘉義縣第1選舉區,王啓澧,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:330|086_elcand.csv:357|095_elcand.csv:115|106_elcand.csv:457,,data/raw/cec_all_offices/106_elcand.csv:457,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214923,嘉義縣,嘉義縣第1選舉區,黃惠汝,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:455,,data/raw/cec_all_offices/106_elcand.csv:455,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214918,嘉義縣,嘉義縣第1選舉區,黃榮利,True,0,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:212|093_elcand.csv:256|106_elcand.csv:452,,data/raw/cec_all_offices/106_elcand.csv:452,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214917,嘉義縣,嘉義縣第1選舉區,黃榮俊,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:354|106_elcand.csv:460,,data/raw/cec_all_offices/106_elcand.csv:460,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214924,嘉義縣,嘉義縣第1選舉區,賴瓊如,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:452|078_elcand.csv:213|086_elcand.csv:358|106_elcand.csv:456,,data/raw/cec_all_offices/106_elcand.csv:456,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214921,嘉義縣,嘉義縣第1選舉區,楊秀琴,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:352|106_elcand.csv:453,,data/raw/cec_all_offices/106_elcand.csv:453,,,,0,1,本輪公開資料支持，待全文複核,配偶任議員,https://election.ltn.com.tw/2018/news/ChiayiCountyOverview/paper/1242918,1,1,4
+214934,嘉義縣,嘉義縣第2選舉區,黃啟豪,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:466,,data/raw/cec_all_offices/106_elcand.csv:466,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214927,嘉義縣,嘉義縣第2選舉區,簡嘉億,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1613|091_elcand.csv:1733|106_elcand.csv:463,,data/raw/cec_all_offices/106_elcand.csv:463,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214935,嘉義縣,嘉義縣第2選舉區,林岱杰,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:470,,data/raw/cec_all_offices/106_elcand.csv:470,,,,0,1,本輪公開資料支持，待全文複核,父親任新港鄉長,https://tw.news.yahoo.com/%E5%98%89%E7%B8%A3%E7%AC%AC2%E9%81%B8%E5%8D%8012%E6%90%B67-%E9%80%BE%E5%8D%8A%E6%96%B0%E4%BA%BA%E5%8F%83%E6%88%B0-201000889.html,1,1,4
+214937,嘉義縣,嘉義縣第2選舉區,何文華,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:462,,,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214930,嘉義縣,嘉義縣第2選舉區,陳慶桐,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親任縣議員,https://udn.com/news/story/7321/9961642,1,1,8
+214939,嘉義縣,嘉義縣第2選舉區,林淑完,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1617|086_elcand.csv:365|106_elcand.csv:471,,data/raw/cec_all_offices/106_elcand.csv:471,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,11
+214932,嘉義縣,嘉義縣第2選舉區,何秀英,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:1863|103_elcand.csv:2094,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214931,嘉義縣,嘉義縣第2選舉區,林秀琴,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:463|072_elcand.csv:348|086_elcand.csv:366|106_elcand.csv:472,,data/raw/cec_all_offices/106_elcand.csv:472,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214933,嘉義縣,嘉義縣第2選舉區,陳文忠,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:273|072_elcand.csv:339|086_elcand.csv:367|106_elcand.csv:469,,data/raw/cec_all_offices/106_elcand.csv:469,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214936,嘉義縣,嘉義縣第2選舉區,廖昱婧,False,,0,歷屆同姓名、性別、出生年月日,114_elcand.csv:27,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214926,嘉義縣,嘉義縣第2選舉區,劉明宗,False,,1,同名同性者出生年均不同，推定首次,,,,,,,1,,本輪未辨識出明確證據,,,0,1,3
+214929,嘉義縣,嘉義縣第2選舉區,陳育勝,False,,1,同名同性者出生年均不同，推定首次,,,,,,,1,,本輪未辨識出明確證據,,,0,1,5
+214938,嘉義縣,嘉義縣第2選舉區,許韶珍,False,,0,歷屆同姓名、性別、出生年月日,095_elcand.csv:96,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214928,嘉義縣,嘉義縣第2選舉區,魏彰儀,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,3
+214943,嘉義縣,嘉義縣第3選舉區,孫維聰,False,0,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:269|101_elcand.csv:285,,https://money.udn.com/money/amp/story/7307/9477732; data/raw/national_gap_restore_20261108/source_bodies.jsonl#5c2abd65f36fc2975306,,,,0,1,本輪公開資料支持，待全文複核,姑丈曾任鄉長,https://reader.turnnewsapp.com/ctl/20181125/b31aa21/q1rmxziwmtgxmti1x0eymv8z0/share,1,1,8
+214942,嘉義縣,嘉義縣第3選舉區,江志明,True,0,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:10856|090_elcand.csv:3451|106_elcand.csv:475,,data/raw/cec_all_offices/106_elcand.csv:475,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214945,嘉義縣,嘉義縣第3選舉區,陳靖雅,False,,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:2216,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214946,嘉義縣,嘉義縣第3選舉區,莊信宗,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:474,,data/raw/cec_all_offices/106_elcand.csv:474,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214941,嘉義縣,嘉義縣第3選舉區,吳思蓉,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:473|072_elcand.csv:353|086_elcand.csv:371|106_elcand.csv:478,,data/raw/cec_all_offices/106_elcand.csv:478,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214940,嘉義縣,嘉義縣第3選舉區,江明赫,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:1729|103_elcand.csv:2031,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214944,嘉義縣,嘉義縣第3選舉區,簡志偉,False,,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:222|093_elcand.csv:262|101_elcand.csv:279,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214950,嘉義縣,嘉義縣第4選舉區,呂文正,False,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:379|106_elcand.csv:490,,https://tw.news.yahoo.com/%E5%98%89%E7%B8%A3-%E8%AD%B0%E5%93%A1%E5%9B%9B%E9%81%B8%E5%8D%80-%E9%BB%83%E9%88%BA%E6%83%A0%E6%8B%9A%E5%A9%A6%E5%A5%B3%E5%90%8D%E9%A1%8D-201000710.html; data/raw/national_gap_restore_20261108/source_bodies.jsonl#351d3e3980324dbb6a04,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214948,嘉義縣,嘉義縣第4選舉區,黃鈺惠,False,1,1,首次參選任何民選公職,,,https://tw.news.yahoo.com/%E5%98%89%E7%B8%A3-%E8%AD%B0%E5%93%A1%E5%9B%9B%E9%81%B8%E5%8D%80-%E9%BB%83%E9%88%BA%E6%83%A0%E6%8B%9A%E5%A9%A6%E5%A5%B3%E5%90%8D%E9%A1%8D-201000710.html; data/raw/national_gap_restore_20261108/source_bodies.jsonl#351d3e3980324dbb6a04,1,黃鉦凱（弟弟）：六腳鄉長,https://tw.news.yahoo.com/%E5%A4%9A%E4%BA%BA%E4%BA%A4%E6%A3%92-%E5%98%89%E7%B8%A3%E7%AC%AC%E5%9B%9B%E9%81%B8%E5%8D%80%E5%A4%A7%E6%8F%9B%E8%A1%80-201000310.html,0,1,沿用舊表親屬公職紀錄,,,1,0,6
+214952,嘉義縣,嘉義縣第4選舉區,陳怡岳,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:476|072_elcand.csv:362|086_elcand.csv:380|106_elcand.csv:484,,data/raw/cec_all_offices/106_elcand.csv:484,,,,0,1,本輪公開資料支持，待全文複核,舅舅曾任縣長,https://ws.cyscc.gov.tw/001/Upload/ebook/70e4f86caec342739858cf40532fc8ea/pdf/full.pdf#page=31,1,1,7
+214954,嘉義縣,嘉義縣第4選舉區,李佳豪,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,父親李國勝為現任議員。,https://udn.com/news/amp/story/124652/9730432; data/raw/national_gap_restore_20261108/source_bodies.jsonl#e040d32c629a25f3644c,1,1,沿用舊表親屬公職紀錄,,,1,0,8
+214951,嘉義縣,嘉義縣第4選舉區,蔡政宜,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:482,,data/raw/cec_all_offices/106_elcand.csv:482,1,蔡慶源（叔叔）：高雄市議員,https://zh.wikipedia.org/w/index.php?oldid=92523412,0,1,沿用舊表親屬公職紀錄,,,1,0,11
+214947,嘉義縣,嘉義縣第4選舉區,潘麗惠,False,1,1,首次參選任何民選公職,,,https://tw.news.yahoo.com/%E5%A4%9A%E4%BA%BA%E4%BA%A4%E6%A3%92-%E5%98%89%E7%B8%A3%E7%AC%AC%E5%9B%9B%E9%81%B8%E5%8D%80%E5%A4%A7%E6%8F%9B%E8%A1%80-201000310.html,1,蔡奇璋（丈夫）：嘉義縣議員,https://tw.news.yahoo.com/%E5%A4%9A%E4%BA%BA%E4%BA%A4%E6%A3%92-%E5%98%89%E7%B8%A3%E7%AC%AC%E5%9B%9B%E9%81%B8%E5%8D%80%E5%A4%A7%E6%8F%9B%E8%A1%80-201000310.html,0,1,沿用舊表親屬公職紀錄,,,1,0,4
+214949,嘉義縣,嘉義縣第4選舉區,姜鈞翔,False,1,1,首次參選任何民選公職,,,https://www.kingtop.com.tw/detail.php?id=53405&keyword=2026&type=search,1,姜梅紅（母親）：嘉義縣議員,https://www.kingtop.com.tw/detail.php?id=53405&keyword=2026&type=search,0,1,沿用舊表親屬公職紀錄,,,1,0,8
+214953,嘉義縣,嘉義縣第4選舉區,萬家甫,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://udn.com/news/story/7326/9477829; data/raw/national_gap_restore_20261108/source_bodies.jsonl#da7d537f46427da61f1f,1,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,2
+214958,嘉義縣,嘉義縣第5選舉區,陳鳳梅,False,,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:484|106_elcand.csv:495,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214957,嘉義縣,嘉義縣第5選舉區,黃金茂,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:292|072_elcand.csv:365|086_elcand.csv:390|106_elcand.csv:494,,data/raw/cec_all_offices/106_elcand.csv:494,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214956,嘉義縣,嘉義縣第5選舉區,蔡信典,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:368|086_elcand.csv:394|106_elcand.csv:492,,data/raw/cec_all_offices/106_elcand.csv:492,,,,0,,本輪未辨識出明確證據,,,0,1,1
+214955,嘉義縣,嘉義縣第5選舉區,翁聰賢,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:486|072_elcand.csv:367|086_elcand.csv:393|106_elcand.csv:493,,data/raw/cec_all_offices/106_elcand.csv:493,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,1
+214961,嘉義縣,嘉義縣第6選舉區,張明達,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:488|072_elcand.csv:371|086_elcand.csv:396|106_elcand.csv:504,,data/raw/cec_all_offices/106_elcand.csv:504,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214967,嘉義縣,嘉義縣第6選舉區,曾亮哲,False,,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:491|072_elcand.csv:373|093_elcand.csv:283|101_elcand.csv:301,,,,,,0,1,本輪公開資料支持，待全文複核,母親曾任縣長,https://www.bobomg.com/a/jia-xian-jia-yi-xian-yi-yuan-ying-xuan-37xi-min-jin-dang-na-18xi.html,1,1,10
+214960,嘉義縣,嘉義縣第6選舉區,陳柏麟,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:494|072_elcand.csv:374|086_elcand.csv:401|106_elcand.csv:498,,data/raw/cec_all_offices/106_elcand.csv:498,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214959,嘉義縣,嘉義縣第6選舉區,詹黃素蓮,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:489|072_elcand.csv:370|086_elcand.csv:404|106_elcand.csv:506,,data/raw/cec_all_offices/106_elcand.csv:506,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214965,嘉義縣,嘉義縣第6選舉區,莊竣傑,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:403|106_elcand.csv:502,,data/raw/cec_all_offices/106_elcand.csv:502,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214966,嘉義縣,嘉義縣第6選舉區,江季珍,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:496,,data/raw/cec_all_offices/106_elcand.csv:496,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214963,嘉義縣,嘉義縣第6選舉區,羅士洋,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:493|072_elcand.csv:369|086_elcand.csv:405|106_elcand.csv:497,,data/raw/cec_all_offices/106_elcand.csv:497,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214962,嘉義縣,嘉義縣第6選舉區,詹志暉,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:505,,,,,,0,,本輪未辨識出明確證據,,,0,1,6
+214964,嘉義縣,嘉義縣第6選舉區,張倖鈺,False,,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:2205,,,,,,0,1,本輪公開資料支持，待全文複核,父親任縣議員,https://www.youtube.com/watch?v=F15RHr1mY-I,1,1,2
+215140,基隆市,基隆市第1選舉區,藍敏煌,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:665|072_elcand.csv:600|086_elcand.csv:663|106_elcand.csv:691,,data/raw/cec_all_offices/106_elcand.csv:691,0,完整議會官方人物頁及兩輪搜尋未發現符合親屬；其他政治家族記事不可錯置。,https://www.kmc.gov.tw/index.php/mac/mi/klzz/272-klzz-01; data/raw/national_gap_restore_20261108/source_bodies.jsonl#5a880e508b5be202cfe8,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215134,基隆市,基隆市第1選舉區,黃紀仁,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215136,基隆市,基隆市第1選舉區,江清容,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,女兒許睿慈已任市議員，逆向接棒亦符合親子公職。,https://tw.news.yahoo.com/%E6%AF%8D%E5%A5%B3%E9%80%86%E5%90%91%E6%8E%A5%E6%A3%92-%E6%B1%9F%E6%B8%85%E5%AE%B9%E5%AE%8C%E6%88%90%E5%9F%BA%E9%9A%86%E5%B8%82%E8%AD%B0%E5%93%A1%E5%8F%83%E9%81%B8%E7%99%BB%E8%A8%98-094125680.html; data/raw/national_gap_restore_20261108/source_bodies.jsonl#b56d231567232b483d1d,1,1,沿用舊表親屬公職紀錄,,,1,0,6
+215137,基隆市,基隆市第1選舉區,呂美玲,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:660|072_elcand.csv:597|086_elcand.csv:662|106_elcand.csv:689,,data/raw/cec_all_offices/106_elcand.csv:689,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215135,基隆市,基隆市第1選舉區,林廷翰,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215141,基隆市,基隆市第1選舉區,張文彬,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,6
+215138,基隆市,基隆市第1選舉區,林孟泓,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親曾任立委,https://udn.com/news/amp/story/124652/9407574?from=udnamp-relatednews_ch2artbottom,1,1,3
+215139,基隆市,基隆市第1選舉區,王珍玨,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,8
+215142,基隆市,基隆市第2選舉區,韓世昱,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:671|106_elcand.csv:698,,data/raw/cec_all_offices/106_elcand.csv:698,1,父親韓良圻曾任議員。,https://tw.news.yahoo.com/%E7%AC%AC-%E9%AB%98%E7%A5%A8%E9%80%A3%E4%BB%BB-%E9%9F%93%E4%B8%96%E6%98%B1%E7%8D%B2%E8%82%AF%E5%AE%9A-130058729.html; data/raw/national_gap_restore_20261108/source_bodies.jsonl#d9f23b86d0c897f85843,0,1,沿用舊表親屬公職紀錄,,,1,0,16
+215144,基隆市,基隆市第2選舉區,陳宜,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:604|086_elcand.csv:669|106_elcand.csv:699,,data/raw/cec_all_offices/106_elcand.csv:699,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,11
+215146,基隆市,基隆市第2選舉區,何淑萍,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:671|072_elcand.csv:606|086_elcand.csv:670|106_elcand.csv:700,,data/raw/cec_all_offices/106_elcand.csv:700,0,已讀完整當事人報導；搜尋指公公為競選總幹事未載符合獨立公職，其他報導林沛祥家族不是何淑萍親屬，兩輪未發現。,https://tw.news.yahoo.com/%E5%9F%BA%E9%9A%86-%E8%97%8D%E7%87%9F%E4%BD%95%E6%B7%91%E8%90%8D-%E8%A1%A8%E6%85%8B%E5%8F%83%E9%81%B8-%E5%B0%8D%E4%B8%8A%E6%9E%97%E6%B2%9B%E7%A5%A5-%E6%81%90%E9%9B%A3%E5%8D%94%E8%AA%BF-201000250.html; data/raw/national_gap_restore_20261108/source_bodies.jsonl#d4dc43ed17322d7ebdc8,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215145,基隆市,基隆市第2選舉區,陳軍佐,True,0,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:13461|090_elcand.csv:6480|106_elcand.csv:694,,data/raw/cec_all_offices/106_elcand.csv:694,0,完整議會人物頁與兩輪搜尋未發現符合親屬，曾任議員助理不等於該議員的血親。,https://www.kmc.gov.tw/index.php/mac/mi/klsy/278-klsy-02; data/raw/national_gap_restore_20261108/source_bodies.jsonl#e62464c56ec0bdaf909f,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215148,基隆市,基隆市第2選舉區,黃申棟,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215149,基隆市,基隆市第2選舉區,李嘉濠,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:696,,,,,,0,,本輪未辨識出明確證據,,,0,1,8
+215150,基隆市,基隆市第2選舉區,鄭素禎,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,6
+215143,基隆市,基隆市第2選舉區,李程祥,False,,0,歷屆同姓名、性別、出生年月日,112_elcand.csv:6211,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215147,基隆市,基隆市第2選舉區,林廷奕,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,14
+215154,基隆市,基隆市第3選舉區,鄭文婷,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:674|106_elcand.csv:703|114_elcand.csv:293,,data/raw/cec_all_offices/106_elcand.csv:703,0,已讀全文，公職父母與胞兄都是競爭對手林沛祥的家屬，不能錯置。兩輪指定搜尋未發現。,https://www.cna.com.tw/news/aipl/202401020188.aspx; data/raw/national_gap_restore_20261108/source_bodies.jsonl#aa133ae96392a20b4b7d,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,11
+215153,基隆市,基隆市第3選舉區,曾維祥,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,父親曾紀嚴為議員。,https://newtalk.tw/news/view/2026-09-30/1062732; data/raw/national_gap_restore_20261108/source_bodies.jsonl#79c5335031f31a71fc46,1,1,沿用舊表親屬公職紀錄,,,1,0,3
+215151,基隆市,基隆市第3選舉區,林杏潔,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215152,基隆市,基隆市第3選舉區,莊傑宇,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,父親莊榮欽曾任多屆市議員；本人原軍職不作依據。,https://www.cdnspg.com/articles/63508; data/raw/national_gap_restore_20261108/source_bodies.jsonl#18ae30a7926e8da0af82,1,1,沿用舊表親屬公職紀錄,,,1,0,4
+215162,基隆市,基隆市第4選舉區,施偉政,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:688|106_elcand.csv:713,,data/raw/cec_all_offices/106_elcand.csv:713,1,施世明（父母）：基隆市議會第14-18屆議員；就任 1994年,https://zh.wikipedia.org/w/index.php?oldid=93330864,0,1,沿用舊表親屬公職紀錄,,,1,0,6
+215156,基隆市,基隆市第4選舉區,宋瑋莉,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:679|072_elcand.csv:626|086_elcand.csv:687|095_elcand.csv:127|106_elcand.csv:708,,data/raw/cec_all_offices/106_elcand.csv:708,1,林文龍（公公）：基隆市議員；林家輝（丈夫）：基隆市議員,https://zh.wikipedia.org/w/index.php?oldid=95176452,0,1,沿用舊表親屬公職紀錄,,,1,0,12
+215158,基隆市,基隆市第4選舉區,吳巧瀅,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,0,完整報導述本人單親背景，公職配偶屬朱書昕而非吳巧瀅；兩輪指定搜尋未發現。,https://udn.com/news/story/124652/9296071; data/raw/national_gap_restore_20261108/source_bodies.jsonl#0aaac42fc4d6a6ec18c3,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215159,基隆市,基隆市第4選舉區,林祐德,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,0,完整當屆報導自述平凡家庭、無政治背景；兩輪指定搜尋未發現。,https://news.tvbs.com.tw/politics/3036188; data/raw/national_gap_restore_20261108/source_bodies.jsonl#6ca1fd725498d91d1345,1,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,2
+215157,基隆市,基隆市第4選舉區,郭美秀,True,0,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:13526|090_elcand.csv:6361|106_elcand.csv:711,,data/raw/cec_all_offices/106_elcand.csv:711,,,,0,1,本輪公開資料支持，待全文複核,配偶曾任市議員,https://video.udn.com/news/1269016,1,1,10
+215155,基隆市,基隆市第4選舉區,莊敬聖,False,,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:629|086_elcand.csv:685|106_elcand.csv:715,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215160,基隆市,基隆市第4選舉區,李昀靜,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,配偶與公公曾任市議員，全文職務已核。,https://www.cna.com.tw/news/asoc/202610290390.aspx; data/raw/national_gap_restore_20261108/source_bodies.jsonl#6303816062d0e73c11db,1,1,沿用舊表親屬公職紀錄,,,1,0,4
+215163,基隆市,基隆市第4選舉區,呂承祐,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,2
+215161,基隆市,基隆市第4選舉區,許孟修,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,1
+215175,基隆市,基隆市第5選舉區,鄭愷玲,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:694|106_elcand.csv:726,,data/raw/cec_all_offices/106_elcand.csv:726,,,,0,1,本輪公開資料支持，待全文複核,母親曾任議員,https://tw.news.yahoo.com/%E7%AB%B6%E9%80%90%E8%AD%B0%E5%93%A1-%E5%9F%BA%E9%9A%86%E5%AE%89%E6%A8%82%E5%8D%804%E5%A5%B3%E6%BF%80%E6%88%B0-215008430.html/,1,1,10
+215169,基隆市,基隆市第5選舉區,張之豪,True,0,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:13589|086_elcand.csv:698|106_elcand.csv:724,,data/raw/cec_all_offices/106_elcand.csv:724,1,游祥耀（三等旁系親屬）：{{Flagicon|Keelung}} 基隆市議會第14－18屆議員；就任 1998年3月1日,https://zh.wikipedia.org/w/index.php?oldid=94374746,0,1,沿用舊表親屬公職紀錄,,,1,0,10
+215172,基隆市,基隆市第5選舉區,吳驊珈,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:723,,data/raw/cec_all_offices/106_elcand.csv:723,0,完整人物頁與兩輪指定搜尋未發現符合公職親屬；本人服務立委或參與宗親會不等於公職血親。,https://zh.wikipedia.org/wiki/%E5%90%B3%E9%A9%8A%E7%8F%88; data/raw/national_gap_restore_20261108/source_bodies.jsonl#74336a9f590455f44975,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,3
+215174,基隆市,基隆市第5選舉區,俞叁發,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:688|072_elcand.csv:639|086_elcand.csv:695|106_elcand.csv:721,,data/raw/cec_all_offices/106_elcand.csv:721,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215171,基隆市,基隆市第5選舉區,張家馨,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215167,基隆市,基隆市第5選舉區,秦鉦,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:686|072_elcand.csv:633|086_elcand.csv:693|106_elcand.csv:718,,data/raw/cec_all_offices/106_elcand.csv:718,,,,0,,本輪未辨識出明確證據,,,0,1,1
+215170,基隆市,基隆市第5選舉區,李文耀,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,11
+215168,基隆市,基隆市第5選舉區,劉韋巡,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:729,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215173,基隆市,基隆市第5選舉區,黃永翔,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:730,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215164,基隆市,基隆市第5選舉區,黃忠賢,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,4
+215165,基隆市,基隆市第5選舉區,黃舒琳,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215166,基隆市,基隆市第5選舉區,吳程澤,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,0,完整政黨當屆候選人文章自述非世家、無背景；兩輪指定搜尋未發現符合親屬。,https://statebuilding.tw/news/16933/; data/raw/national_gap_restore_20261108/source_bodies.jsonl#891e0a235e20daacdd03,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+215176,基隆市,基隆市第6選舉區,連恩典,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:640|086_elcand.csv:705|106_elcand.csv:733,,data/raw/cec_all_offices/106_elcand.csv:733,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215180,基隆市,基隆市第6選舉區,陳冠羽,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:732,,data/raw/cec_all_offices/106_elcand.csv:732,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215179,基隆市,基隆市第6選舉區,朱書昕,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,林明智；配偶；基隆市前議員,https://video.udn.com/news/1318325; data/raw/identity_recheck_20261108/edu_5c0045a61857.html,1,1,沿用舊表親屬公職紀錄,,,1,0,9
+215178,基隆市,基隆市第6選舉區,蔡長宏,False,,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:707,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215177,基隆市,基隆市第6選舉區,莫璦緁,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:731,,,,,,0,,本輪未辨識出明確證據,,,0,1,1
+215182,基隆市,基隆市第7選舉區,曾怡芳,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:737,,data/raw/cec_all_offices/106_elcand.csv:737,0,完整報導父親游祥耀屬游本明、不是曾怡芳；指定兩輪搜尋未發現符合親屬。,https://finance.ftvnews.com.tw/news/detail/2022108P08M1; data/raw/national_gap_restore_20261108/source_bodies.jsonl#0e9f1a122a2111a06b3c,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215185,基隆市,基隆市第7選舉區,蔡旺璉,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:708|072_elcand.csv:653|086_elcand.csv:711|106_elcand.csv:738,,data/raw/cec_all_offices/106_elcand.csv:738,0,完整本人報導與指定兩輪搜尋未發現符合親屬。,https://www.cna.com.tw/news/aloc/201812140112.aspx; data/raw/national_gap_restore_20261108/source_bodies.jsonl#2c5115109d1caf3947f2,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215183,基隆市,基隆市第7選舉區,張耿輝,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:704|061_elcand.csv:249|072_elcand.csv:655|086_elcand.csv:716|095_elcand.csv:186|106_elcand.csv:739,,data/raw/cec_all_offices/106_elcand.csv:739,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215181,基隆市,基隆市第7選舉區,楊秀玉,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:648|086_elcand.csv:714|106_elcand.csv:735,,data/raw/cec_all_offices/106_elcand.csv:735,1,公公王翔鐘曾任議員，直系姻親。,https://taipeipost.org/400125/; data/raw/national_gap_restore_20261108/source_bodies.jsonl#288522c1d5003c43204f,0,1,沿用舊表親屬公職紀錄,,,1,0,8
+215184,基隆市,基隆市第7選舉區,陳安淇,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215186,基隆市,基隆市第7選舉區,戴璟安,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,0,完整當屆人物報導與兩輪搜尋未發現符合親屬；罷免發起人自身公共參與不等於家族公職。,https://www.nownews.com/news/6862899; data/raw/national_gap_restore_20261108/source_bodies.jsonl#8a80f028866c45058561,1,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,1
+214566,宜蘭縣,宜蘭縣第1選舉區,游國連,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,1
+214560,宜蘭縣,宜蘭縣第1選舉區,林麗,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2391|086_elcand.csv:490|106_elcand.csv:52,,data/raw/cec_all_offices/106_elcand.csv:52,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214567,宜蘭縣,宜蘭縣第1選舉區,林岳賢,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:8|072_elcand.csv:460|086_elcand.csv:494|106_elcand.csv:64,,data/raw/cec_all_offices/106_elcand.csv:64,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,13
+214557,宜蘭縣,宜蘭縣第1選舉區,陳漢澤,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:48,,,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214570,宜蘭縣,宜蘭縣第1選舉區,張勝德,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:50,,data/raw/cec_all_offices/106_elcand.csv:50,1,張建榮（父親）：宜蘭縣議會議長,https://zh.wikipedia.org/w/index.php?oldid=92758263,0,1,沿用舊表親屬公職紀錄,,,1,0,4
+214564,宜蘭縣,宜蘭縣第1選舉區,黃定和,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:2|072_elcand.csv:459|086_elcand.csv:481|095_elcand.csv:46|106_elcand.csv:60,,data/raw/cec_all_offices/106_elcand.csv:60,,,,0,,本輪未辨識出明確證據,,,0,1,5
+214563,宜蘭縣,宜蘭縣第1選舉區,林錫明,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:2|072_elcand.csv:454|086_elcand.csv:483|106_elcand.csv:53,,data/raw/cec_all_offices/106_elcand.csv:53,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214559,宜蘭縣,宜蘭縣第1選舉區,莊淑如,False,,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:5|072_elcand.csv:455|086_elcand.csv:488|106_elcand.csv:57,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214558,宜蘭縣,宜蘭縣第1選舉區,楊易林,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親曾任議員,https://tw.news.yahoo.com/%E6%B6%89%E6%AF%8F%E7%A5%A81000%E5%85%83%E7%82%BA%E5%85%92%E8%B3%84%E9%81%B8-%E5%AE%9C%E8%98%AD%E9%80%A3%E4%BB%BB%E8%AD%B0%E5%93%A1%E6%A5%8A%E9%A0%86%E6%9C%A8%E8%81%B2%E6%8A%BC%E7%8D%B2%E5%87%86-050831282.html,1,1,8
+214571,宜蘭縣,宜蘭縣第1選舉區,林蒼佑,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,4
+214562,宜蘭縣,宜蘭縣第1選舉區,劉仲書,False,1,1,首次參選任何民選公職,,,https://udn.com/vote2026/story/124652/9550834,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214561,宜蘭縣,宜蘭縣第1選舉區,黃奎翰,False,0,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:190,,https://udn.com/news/story/124652/9540968; data/raw/national_gap_restore_20261108/source_bodies.jsonl#2bb1824aba20b63e78cb,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214568,宜蘭縣,宜蘭縣第1選舉區,何加忻,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,1
+214569,宜蘭縣,宜蘭縣第1選舉區,項秀蘭,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,6
+214565,宜蘭縣,宜蘭縣第1選舉區,黃光佑,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,4
+214574,宜蘭縣,宜蘭縣第2選舉區,林詩穎,True,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:2519|106_elcand.csv:68,,data/raw/cec_all_offices/106_elcand.csv:68,,,,0,,本輪未辨識出明確證據,,,0,1,11
+214573,宜蘭縣,宜蘭縣第2選舉區,賴良洲,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2511|086_elcand.csv:502|106_elcand.csv:67,,data/raw/cec_all_offices/106_elcand.csv:67,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214572,宜蘭縣,宜蘭縣第2選舉區,林瑞文,False,,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:498|101_elcand.csv:30,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214577,宜蘭縣,宜蘭縣第3選舉區,李淑芬,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214576,宜蘭縣,宜蘭縣第3選舉區,林聰池,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:69,,data/raw/cec_all_offices/106_elcand.csv:69,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214579,宜蘭縣,宜蘭縣第3選舉區,張永德,False,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2407|093_elcand.csv:389|101_elcand.csv:34,,https://udn.com/news/story/7328/9859101?from=udn-relatednews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#6e33ce6ce10194c74588,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,1
+214578,宜蘭縣,宜蘭縣第3選舉區,吳秋玟,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2559|093_elcand.csv:392,,,,,,0,,本輪未辨識出明確證據,,,0,1,1
+214575,宜蘭縣,宜蘭縣第3選舉區,游順評,False,1,1,首次參選任何民選公職,,,https://n.yam.com/Article/20260903250763,,,,0,1,本輪公開資料支持，待全文複核,父親曾任縣議員,https://tw.news.yahoo.com/%E7%84%A1%E9%BB%A8%E7%B1%8D%E5%AE%9C%E8%98%AD%E8%AD%B0%E5%93%A1%E5%8F%83%E9%81%B8%E4%BA%BA%E6%B8%B8%E9%A0%86%E8%A9%95%E6%8B%9C%E6%9C%83%E5%90%B3%E5%AE%97%E6%86%B2%E5%BE%8C%E6%8F%B4%E6%9C%83-%E5%85%81%E8%AB%BE%E5%85%A8%E5%8A%9B%E7%9B%B8%E6%8C%BA-131718305.html,1,1,9
+214582,宜蘭縣,宜蘭縣第4選舉區,李姿婷,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214580,宜蘭縣,宜蘭縣第4選舉區,黃浴沂,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:19|072_elcand.csv:471|086_elcand.csv:508|106_elcand.csv:73,,data/raw/cec_all_offices/106_elcand.csv:73,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214581,宜蘭縣,宜蘭縣第4選舉區,陳玉麟,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214586,宜蘭縣,宜蘭縣第5選舉區,黃建勇,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:475|086_elcand.csv:509|106_elcand.csv:74,,data/raw/cec_all_offices/106_elcand.csv:74,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214584,宜蘭縣,宜蘭縣第5選舉區,陳福山,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:20|072_elcand.csv:474|086_elcand.csv:510|106_elcand.csv:75,,data/raw/cec_all_offices/106_elcand.csv:75,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214583,宜蘭縣,宜蘭縣第5選舉區,沈清山,False,0,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:393|101_elcand.csv:36,,https://udn.com/news/story/124652/9523011; data/raw/national_gap_restore_20261108/source_bodies.jsonl#839a81486345ac47a528,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214585,宜蘭縣,宜蘭縣第5選舉區,江子言,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,6
+214592,宜蘭縣,宜蘭縣第6選舉區,薛呈懿,False,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:489|093_elcand.csv:382,,https://zh.wikipedia.org/w/index.php?oldid=92624637,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,12
+214589,宜蘭縣,宜蘭縣第6選舉區,謝家倫,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2495|086_elcand.csv:517|106_elcand.csv:83,,data/raw/cec_all_offices/106_elcand.csv:83,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214591,宜蘭縣,宜蘭縣第6選舉區,黃琤婷,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:513|106_elcand.csv:76|114_elcand.csv:295,,data/raw/cec_all_offices/106_elcand.csv:76,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214590,宜蘭縣,宜蘭縣第6選舉區,呂惠卿,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2496|086_elcand.csv:520|106_elcand.csv:82,,data/raw/cec_all_offices/106_elcand.csv:82,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214593,宜蘭縣,宜蘭縣第6選舉區,林宜弘,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,母親曾任縣長,https://news.pts.org.tw/article/841226,1,1,4
+214588,宜蘭縣,宜蘭縣第6選舉區,陳漢鍾,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:28|072_elcand.csv:477|086_elcand.csv:518|106_elcand.csv:78,,data/raw/cec_all_offices/106_elcand.csv:78,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214594,宜蘭縣,宜蘭縣第6選舉區,王乾明,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://xn--2lw665d.tw/politician/d75708d7-b87a-4dbf-aa93-18a1d741a62a; data/raw/national_gap_restore_20261108/source_bodies.jsonl#d5dfa9a87c5976bf49b8,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214587,宜蘭縣,宜蘭縣第6選舉區,李中,False,,0,歷屆同姓名、性別、出生年月日,095_elcand.csv:93,,,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214595,宜蘭縣,宜蘭縣第7選舉區,張明華,False,,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:483|093_elcand.csv:402|106_elcand.csv:86,,,,,,0,,本輪未辨識出明確證據,,,0,1,8
+214597,宜蘭縣,宜蘭縣第7選舉區,林義剛,True,0,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:356|086_elcand.csv:528|106_elcand.csv:88,,data/raw/cec_all_offices/106_elcand.csv:88,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214598,宜蘭縣,宜蘭縣第7選舉區,黃子堯,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:2714|103_elcand.csv:273,,,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214596,宜蘭縣,宜蘭縣第7選舉區,沈信雄,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2429|086_elcand.csv:523|106_elcand.csv:85,,data/raw/cec_all_offices/106_elcand.csv:85,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214602,宜蘭縣,宜蘭縣第8選舉區,林峻輔,False,,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:398|101_elcand.csv:40,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214599,宜蘭縣,宜蘭縣第8選舉區,楊弘旻,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2474|086_elcand.csv:530|106_elcand.csv:94,,data/raw/cec_all_offices/106_elcand.csv:94,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214600,宜蘭縣,宜蘭縣第8選舉區,林佩螢,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:90,,data/raw/cec_all_offices/106_elcand.csv:90,,,,0,1,本輪公開資料支持，待全文複核,母親曾任冬山鄉民代表,https://www.watchmedia01.com/archives/292433,1,1,8
+214601,宜蘭縣,宜蘭縣第8選舉區,邱素梅,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:36|072_elcand.csv:487|086_elcand.csv:533|106_elcand.csv:91,,data/raw/cec_all_offices/106_elcand.csv:91,,,,0,,本輪未辨識出明確證據,,,0,1,6
+214603,宜蘭縣,宜蘭縣第9選舉區,游雅絢,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:2596,,,,,,0,,本輪未辨識出明確證據,,,0,1,1
+214605,宜蘭縣,宜蘭縣第9選舉區,曾茂照,False,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:41|076_elcand.csv:2531|091_elcand.csv:2658|103_elcand.csv:291,,data/raw/cec_all_offices/103_elcand.csv; CSV row 291,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214604,宜蘭縣,宜蘭縣第9選舉區,江信賢,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:97,,,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214607,宜蘭縣,宜蘭縣第9選舉區,郭嘉呈,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:2550,,,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214606,宜蘭縣,宜蘭縣第9選舉區,黃賢能,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,4
+214608,宜蘭縣,宜蘭縣第10選舉區,李明哲,False,,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:6|093_elcand.csv:385|101_elcand.csv:27,,,,,,0,1,本輪公開資料支持，待全文複核,父親曾任蘇澳鎮長,https://www.bignews.tw/%E6%9D%8E%E6%98%8E%E5%93%B2%E5%B0%B1%E8%81%B73%E5%91%A8%E5%B9%B4%E5%B1%95%E6%94%BF%E7%B8%BE%E6%8F%90%E8%9B%BB%E8%AE%8A%E8%98%87%E6%BE%B3%E9%A1%98%E6%99%AF-69148.html,1,1,11
+214610,宜蘭縣,宜蘭縣第10選舉區,黃士駿,False,0,0,歷屆同姓名、性別、出生年月日,090_elcand.csv:4971|103_elcand.csv:157,,data/raw/cec_all_offices/103_elcand.csv; CSV row 157,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214609,宜蘭縣,宜蘭縣第10選舉區,陳玉萍,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:544|106_elcand.csv:101,,data/raw/cec_all_offices/106_elcand.csv:101,,,,0,1,本輪公開資料支持，待全文複核,父親曾任縣議員,https://www.youtube.com/watch?v=R9hvF5bhd-A,1,1,3
+214977,屏東縣,屏東縣第1選舉區,李世斌,True,0,0,歷屆同姓名、性別、出生年月日,045_elcand.csv:231|048_elcand.csv:517|061_elcand.csv:230|072_elcand.csv:385|086_elcand.csv:411|106_elcand.csv:531,,data/raw/cec_all_offices/106_elcand.csv:531,1,邱連輝（配偶父母）：{{ROC}}第1－2屆立法委員；就任 1987年2月1日 / {{PIN}}第6任縣長；就任 1981年12月20日,https://zh.wikipedia.org/w/index.php?oldid=92804609,0,1,沿用舊表親屬公職紀錄,,,1,0,7
+214976,屏東縣,屏東縣第1選舉區,黃明賢,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:412|106_elcand.csv:513|114_elcand.csv:296,,data/raw/cec_all_offices/106_elcand.csv:513,1,黃國安（父親）：屏東縣議員,https://zh.wikipedia.org/w/index.php?oldid=92306416,0,1,沿用舊表親屬公職紀錄,,,1,0,6
+214968,屏東縣,屏東縣第1選舉區,李清聖,False,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:504|093_elcand.csv:292|101_elcand.csv:310,,https://zh.wikipedia.org/w/index.php?oldid=92624651,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214983,屏東縣,屏東縣第1選舉區,方一祥,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2207|086_elcand.csv:420|106_elcand.csv:526,,data/raw/cec_all_offices/106_elcand.csv:526,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214979,屏東縣,屏東縣第1選舉區,蔣家煌,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:509|072_elcand.csv:382|086_elcand.csv:423|106_elcand.csv:517,,data/raw/cec_all_offices/106_elcand.csv:517,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214986,屏東縣,屏東縣第1選舉區,陳揚,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:418|106_elcand.csv:522,,data/raw/cec_all_offices/106_elcand.csv:522,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214973,屏東縣,屏東縣第1選舉區,蔡侑庭,False,1,1,首次參選任何民選公職,,,https://udn.com/news/story/7327/9565466,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214974,屏東縣,屏東縣第1選舉區,陳哲蕙,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2304|086_elcand.csv:422|106_elcand.csv:525,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214970,屏東縣,屏東縣第1選舉區,龔書翩,False,0,0,歷屆同姓名、性別、出生年月日,112_elcand.csv:4333,,https://udn.com/news/story/124652/9730599?from=udn-relatednews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#e66a6bb0ac2de7d00a40,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://udn.com/news/story/124652/9730599?from=udn-relatednews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#e66a6bb0ac2de7d00a40,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214982,屏東縣,屏東縣第1選舉區,方華雄,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2206|091_elcand.csv:2317|106_elcand.csv:527,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214984,屏東縣,屏東縣第1選舉區,饒怡君,False,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2057|091_elcand.csv:2173|103_elcand.csv:2267,,https://udn.com/news/story/124652/9699926?from=udn-relatednews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#de941d540f2907aea55a,,,,0,,本輪未辨識出明確證據,,,0,1,1
+214969,屏東縣,屏東縣第1選舉區,蔣月惠,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:498|072_elcand.csv:376|086_elcand.csv:408|095_elcand.csv:257|106_elcand.csv:514|114_elcand.csv:175,,data/raw/cec_all_offices/106_elcand.csv:514,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214975,屏東縣,屏東縣第1選舉區,任峻賢,False,0,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:11384|091_elcand.csv:2420|103_elcand.csv:2290,,https://udn.com/news/story/7327/9812436?from=udn-catehotnews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#b762b9002f19a23de178,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214972,屏東縣,屏東縣第1選舉區,林明順,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:515|072_elcand.csv:384|086_elcand.csv:424|106_elcand.csv:532,,data/raw/cec_all_offices/106_elcand.csv:532,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214978,屏東縣,屏東縣第1選舉區,蘇資婷,True,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:2416|106_elcand.csv:516,,data/raw/cec_all_offices/106_elcand.csv:516,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214980,屏東縣,屏東縣第1選舉區,張平原,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:379|086_elcand.csv:426|106_elcand.csv:530,,data/raw/cec_all_offices/106_elcand.csv:530,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214987,屏東縣,屏東縣第1選舉區,林育先,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214985,屏東縣,屏東縣第1選舉區,陳韋強,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:511,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214981,屏東縣,屏東縣第1選舉區,林建志,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:510,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214971,屏東縣,屏東縣第1選舉區,劉振隆,False,,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:415,,,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214995,屏東縣,屏東縣第2選舉區,徐國銘,False,0,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:314|101_elcand.csv:332,,https://udn.com/vote2026/story/124652/9704596; data/raw/national_gap_restore_20261108/source_bodies.jsonl#56d4547f426b3499926b,0,完整當屆報導及兩輪搜尋未發現符合親屬；黨內新人加權通則不當作本人家族證據。,https://udn.com/vote2026/story/124652/9704596; data/raw/national_gap_restore_20261108/source_bodies.jsonl#56d4547f426b3499926b,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214998,屏東縣,屏東縣第2選舉區,盧文瑞,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:320|072_elcand.csv:402|086_elcand.csv:436|106_elcand.csv:544,,data/raw/cec_all_offices/106_elcand.csv:544,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214990,屏東縣,屏東縣第2選舉區,鍾慶平,False,0,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:310|101_elcand.csv:324,,https://udn.com/vote2026/story/124652/9704596; data/raw/national_gap_restore_20261108/source_bodies.jsonl#56d4547f426b3499926b,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,1
+214989,屏東縣,屏東縣第2選舉區,王景山,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:519|072_elcand.csv:398|086_elcand.csv:439|106_elcand.csv:536,,https://udn.com/vote2026/story/124652/9704596; data/raw/national_gap_restore_20261108/source_bodies.jsonl#56d4547f426b3499926b,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214994,屏東縣,屏東縣第2選舉區,宋麗華,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:528|072_elcand.csv:403|086_elcand.csv:435|106_elcand.csv:540,,data/raw/cec_all_offices/106_elcand.csv:540,,,,0,1,本輪公開資料支持，待全文複核,配偶曾任立委,https://news.tvbs.com.tw/politics/153028,1,1,15
+214988,屏東縣,屏東縣第2選舉區,葉明博,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:523|078_elcand.csv:275|093_elcand.csv:315|106_elcand.csv:537,,data/raw/cec_all_offices/106_elcand.csv:537,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214996,屏東縣,屏東縣第2選舉區,莊瓊如,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214993,屏東縣,屏東縣第2選舉區,蘇孟淳,False,,0,歷屆同姓名、性別、出生年月日,114_elcand.csv:242,,,1,父親蘇震清前立委、胞妹蘇孟婕議員。,https://udn.com/vote2026/story/124652/9704596; data/raw/national_gap_restore_20261108/source_bodies.jsonl#56d4547f426b3499926b,0,1,沿用舊表親屬公職紀錄,,,1,0,13
+214992,屏東縣,屏東縣第2選舉區,何春美,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:520|072_elcand.csv:401|086_elcand.csv:429|106_elcand.csv:539,,data/raw/cec_all_offices/106_elcand.csv:539,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214991,屏東縣,屏東縣第2選舉區,陳秋豪,False,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:515,,https://udn.com/vote2026/story/124652/9704596; data/raw/national_gap_restore_20261108/source_bodies.jsonl#56d4547f426b3499926b,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214997,屏東縣,屏東縣第2選舉區,鍾詔元,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:535,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+215007,屏東縣,屏東縣第3選舉區,潘筱潔,False,1,1,首次參選任何民選公職,,,https://money.udn.com/money/story/5635/9306964,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215006,屏東縣,屏東縣第3選舉區,潘炩禕,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親曾任議員,https://tw.news.yahoo.com/%E5%B1%8F%E7%B8%A3%E8%AD%B0%E5%93%A1%E7%AC%AC%E4%B8%89%E9%81%B8%E5%8D%80-%E5%A5%B3%E5%8A%9B%E5%8F%83%E6%88%B0%E4%BA%AE%E9%BB%9E%E5%A4%9A-201000538.html/,1,1,7
+215005,屏東縣,屏東縣第3選舉區,陳宗廷,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:552,,data/raw/cec_all_offices/106_elcand.csv:552,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215003,屏東縣,屏東縣第3選舉區,黃建溢,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:417|086_elcand.csv:441|106_elcand.csv:549,,data/raw/cec_all_offices/106_elcand.csv:549,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214999,屏東縣,屏東縣第3選舉區,吳慈慧,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:558,,data/raw/cec_all_offices/106_elcand.csv:558,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+215000,屏東縣,屏東縣第3選舉區,許馨勻,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:536|072_elcand.csv:419|086_elcand.csv:454|106_elcand.csv:551,,data/raw/cec_all_offices/106_elcand.csv:551,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+215012,屏東縣,屏東縣第3選舉區,徐榮耀,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:531|072_elcand.csv:412|086_elcand.csv:448|106_elcand.csv:550,,data/raw/cec_all_offices/106_elcand.csv:550,,,,0,,本輪未辨識出明確證據,,,0,1,5
+215008,屏東縣,屏東縣第3選舉區,李世淦,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:539|072_elcand.csv:421|086_elcand.csv:443|106_elcand.csv:554,,data/raw/cec_all_offices/106_elcand.csv:554,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+215002,屏東縣,屏東縣第3選舉區,林國順,False,,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:11759|093_elcand.csv:322|101_elcand.csv:342,,,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://elections.olc.tw/candidates/name/%E6%9E%97%E5%9C%8B%E9%A0%86; data/raw/national_gap_restore_20261108/source_bodies.jsonl#8dbfde4ce96141f715be,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215011,屏東縣,屏東縣第3選舉區,陳志成,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:409|086_elcand.csv:453|106_elcand.csv:555,,data/raw/cec_all_offices/106_elcand.csv:555,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215009,屏東縣,屏東縣第3選舉區,潘連周,True,,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:541|078_elcand.csv:249|086_elcand.csv:447|106_elcand.csv:545,,,,,,0,,本輪未辨識出明確證據,,,0,1,5
+215004,屏東縣,屏東縣第3選舉區,利八魁,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:328|078_elcand.csv:281|086_elcand.csv:444|106_elcand.csv:546,,data/raw/cec_all_offices/106_elcand.csv:546,,,,0,,本輪未辨識出明確證據,,,0,1,3
+215001,屏東縣,屏東縣第3選舉區,林郁虹,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:543|072_elcand.csv:418|086_elcand.csv:450|106_elcand.csv:557,,data/raw/cec_all_offices/106_elcand.csv:557,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215010,屏東縣,屏東縣第3選舉區,魏楓淩,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,7
+215014,屏東縣,屏東縣第4選舉區,林宇澤,False,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:570,,https://udn.com/news/story/124652/9711658?from=udn-relatednews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#a4656b5e85afce96134b,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215013,屏東縣,屏東縣第4選舉區,周芸均,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,周典論；父親；屏東縣議員／議長,https://udn.com/news/amp/story/124652/9730425; data/raw/identity_recheck_20261108/edu_904051aa975f.html,1,1,沿用舊表親屬公職紀錄,,,1,0,10
+215015,屏東縣,屏東縣第4選舉區,許展維,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:424|086_elcand.csv:460|106_elcand.csv:567,,data/raw/cec_all_offices/106_elcand.csv:567,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,11
+215016,屏東縣,屏東縣第4選舉區,呂少麒,False,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:564,,https://udn.com/news/story/124652/9711658?from=udn-relatednews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#a4656b5e85afce96134b,,,,0,,本輪未辨識出明確證據,,,0,1,3
+215021,屏東縣,屏東縣第4選舉區,胡嘉玲,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,配偶洪宗麒為縣議員。,https://udn.com/news/amp/story/124652/9472751; data/raw/national_gap_restore_20261108/source_bodies.jsonl#6af3055feb79f7ddd8f7,1,1,沿用舊表親屬公職紀錄,,,1,0,2
+215019,屏東縣,屏東縣第4選舉區,林蔡鳯梅,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:425|086_elcand.csv:464|106_elcand.csv:565,,data/raw/cec_all_offices/106_elcand.csv:565,,,,0,,本輪未辨識出明確證據,,,0,1,1
+215022,屏東縣,屏東縣第4選舉區,鄭喬云,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,母親鄭張常敏為現任議員。,https://udn.com/news/story/7327/9812436?from=udn-catehotnews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#b762b9002f19a23de178,1,1,沿用舊表親屬公職紀錄,,,1,0,2
+215018,屏東縣,屏東縣第4選舉區,劉孟君,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:458|106_elcand.csv:568,,data/raw/cec_all_offices/106_elcand.csv:568,,,,0,1,本輪公開資料支持，待全文複核,父親曾任議員及副議長,https://newtalk.tw/news/view/2022-05-18/756487,1,1,10
+215020,屏東縣,屏東縣第4選舉區,方文正,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1874|086_elcand.csv:456|106_elcand.csv:566,,data/raw/cec_all_offices/106_elcand.csv:566,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215017,屏東縣,屏東縣第4選舉區,方冠丁,False,0,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:332|101_elcand.csv:356,,https://udn.com/news/story/124652/9711658?from=udn-relatednews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#a4656b5e85afce96134b,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215026,屏東縣,屏東縣第5選舉區,周碧雲,True,0,0,歷屆同姓名、性別、出生年月日,045_elcand.csv:235|048_elcand.csv:560|072_elcand.csv:439|086_elcand.csv:469|106_elcand.csv:574,,data/raw/cec_all_offices/106_elcand.csv:574,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215025,屏東縣,屏東縣第5選舉區,羅平道,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:437|086_elcand.csv:470|106_elcand.csv:578,,data/raw/cec_all_offices/106_elcand.csv:578,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215023,屏東縣,屏東縣第5選舉區,陳靜芳,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,公婆曾任民選鄉長／鄉代，直系姻親。,https://udn.com/news/amp/story/124652/9472751; data/raw/national_gap_restore_20261108/source_bodies.jsonl#6af3055feb79f7ddd8f7,1,1,沿用舊表親屬公職紀錄,,,1,0,2
+215027,屏東縣,屏東縣第5選舉區,張榮傑,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:575,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+215024,屏東縣,屏東縣第5選舉區,黃盈裕,True,0,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:301|093_elcand.csv:342|106_elcand.csv:577,,data/raw/cec_all_offices/106_elcand.csv:577,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215029,屏東縣,屏東縣第6選舉區,李建華,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2072|091_elcand.csv:2188|106_elcand.csv:584,,,,,,0,,本輪未辨識出明確證據,,,0,1,6
+215030,屏東縣,屏東縣第6選舉區,張榮志,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:562|072_elcand.csv:442|093_elcand.csv:302|106_elcand.csv:579,,data/raw/cec_all_offices/106_elcand.csv:579,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215031,屏東縣,屏東縣第6選舉區,潘芳泉,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:583,,data/raw/cec_all_offices/106_elcand.csv:583,,,,0,1,本輪公開資料支持，待全文複核,弟弟曾任屏東縣長,https://election.ltn.com.tw/2022/news/breakingnews/4087323,1,1,10
+215028,屏東縣,屏東縣第6選舉區,盧邑宸,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://xn--2lw665d.tw/politician/9d5bd143-d826-4218-83a0-65fcf7cd50ce; data/raw/national_gap_restore_20261108/source_bodies.jsonl#afbe309fcbd8e17c056c,1,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,3
+215032,屏東縣,屏東縣第7選舉區,陳國在,False,,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:345|101_elcand.csv:371,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215033,屏東縣,屏東縣第7選舉區,陳建興,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:588,,,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214731,彰化縣,彰化縣第1選舉區,林世賢,False,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:115|093_elcand.csv:83|101_elcand.csv:124,,https://zh.wikipedia.org/w/index.php?oldid=94197702,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+214734,彰化縣,彰化縣第1選舉區,楊子賢,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:257,,data/raw/cec_all_offices/106_elcand.csv:257,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214732,彰化縣,彰化縣第1選舉區,林世明,False,0,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:106|101_elcand.csv:145,,https://udn.com/news/story/7325/9257467; data/raw/national_gap_restore_20261108/source_bodies.jsonl#159325bf4c902ce7a3e7,1,胞姊林淑芬為立委。,https://udn.com/news/story/124652/9792888; data/raw/national_gap_restore_20261108/source_bodies.jsonl#7745260f41d20c08e46f,0,1,沿用舊表親屬公職紀錄,,,1,0,2
+214721,彰化縣,彰化縣第1選舉區,許雅琳,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:246,,data/raw/cec_all_offices/106_elcand.csv:246,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214722,彰化縣,彰化縣第1選舉區,許原龍,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:253|072_elcand.csv:116|086_elcand.csv:144|106_elcand.csv:241,,data/raw/cec_all_offices/106_elcand.csv:241,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214724,彰化縣,彰化縣第1選舉區,温芝樺,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:526|086_elcand.csv:154|106_elcand.csv:250,,data/raw/cec_all_offices/106_elcand.csv:250,1,温國銘（父母）：25px 彰化縣彰化市第14－15屆市長；就任 2002年3月1日；陳杰（三等旁系親屬）：{{ROC}}第5－7屆立法委員；就任 2002年2月1日 / 25px 彰化縣彰化市第13屆市長；就任 1998年3月1日,https://zh.wikipedia.org/w/index.php?oldid=95335858,0,1,沿用舊表親屬公職紀錄,,,1,0,9
+214733,彰化縣,彰化縣第1選舉區,吳韋達,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:148|106_elcand.csv:252,,data/raw/cec_all_offices/106_elcand.csv:252,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214730,彰化縣,彰化縣第1選舉區,李成濟,True,0,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:69|086_elcand.csv:158|106_elcand.csv:242,,data/raw/cec_all_offices/106_elcand.csv:242,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214728,彰化縣,彰化縣第1選舉區,顧勝敏,False,0,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:101|101_elcand.csv:142,,https://udn.com/news/story/7325/9257467; data/raw/national_gap_restore_20261108/source_bodies.jsonl#159325bf4c902ce7a3e7,1,父母曾任鄉長及縣議員。當屆159325bf4c902ce7a3e7花壇鄉長轉選議員相連。,https://election.ltn.com.tw/2022/news/breakingnews/4045229; data/raw/national_gap_restore_20261108/source_bodies.jsonl#6211120c23aad224ccbb,0,1,沿用舊表親屬公職紀錄,,,1,0,4
+214735,彰化縣,彰化縣第1選舉區,謝宗樺,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,1
+214729,彰化縣,彰化縣第1選舉區,白玉如,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:258|072_elcand.csv:118|086_elcand.csv:139|106_elcand.csv:240,,data/raw/cec_all_offices/106_elcand.csv:240,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214727,彰化縣,彰化縣第1選舉區,黃千宴,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:259|072_elcand.csv:129|086_elcand.csv:149|106_elcand.csv:251,,data/raw/cec_all_offices/106_elcand.csv:251,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214726,彰化縣,彰化縣第1選舉區,黃玉如,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214725,彰化縣,彰化縣第1選舉區,莊陞漢,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:529|086_elcand.csv:152|106_elcand.csv:244,,data/raw/cec_all_offices/106_elcand.csv:244,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214723,彰化縣,彰化縣第1選舉區,陳銌銌,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:677|086_elcand.csv:156|106_elcand.csv:243,,data/raw/cec_all_offices/106_elcand.csv:243,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214739,彰化縣,彰化縣第2選舉區,藍駿宇,True,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:621|106_elcand.csv:262,,data/raw/cec_all_offices/106_elcand.csv:262,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214742,彰化縣,彰化縣第2選舉區,許志宏,False,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:694|093_elcand.csv:88|101_elcand.csv:127,,https://zh.wikipedia.org/w/index.php?oldid=92320020,,,,0,,本輪未辨識出明確證據,,,0,1,5
+214744,彰化縣,彰化縣第2選舉區,郭燕陵,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:166|106_elcand.csv:266,,data/raw/cec_all_offices/106_elcand.csv:266,,,,0,1,本輪公開資料支持，待全文複核,父親曾任彰化縣議員,https://www.youtube.com/watch?v=l8-grBqatW8,1,1,7
+214737,彰化縣,彰化縣第2選舉區,凃淑媚,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:275|072_elcand.csv:146|086_elcand.csv:169|106_elcand.csv:264,,data/raw/cec_all_offices/106_elcand.csv:264,,,,0,,本輪未辨識出明確證據,,,0,1,1
+214740,彰化縣,彰化縣第2選舉區,林英嘉,False,0,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:100|101_elcand.csv:141,,https://udn.com/news/story/7325/9257467; data/raw/national_gap_restore_20261108/source_bodies.jsonl#159325bf4c902ce7a3e7,0,完整當屆報導及兩輪搜尋未發現符合親屬。,https://udn.com/news/story/7325/9257467; data/raw/national_gap_restore_20261108/source_bodies.jsonl#159325bf4c902ce7a3e7,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,1
+214743,彰化縣,彰化縣第2選舉區,王信筌,False,1,1,首次參選任何民選公職,,,https://news.tvbs.com.tw/politics/4035464,1,王惠美（姑姑）：彰化縣長,https://news.tvbs.com.tw/politics/4035464,0,1,沿用舊表親屬公職紀錄,,,1,0,3
+214738,彰化縣,彰化縣第2選舉區,蔣煙燈,False,0,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:96|101_elcand.csv:140,,https://zh.wikipedia.org/w/index.php?oldid=93142850,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214736,彰化縣,彰化縣第2選舉區,楊竣程,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:276|072_elcand.csv:138|086_elcand.csv:162|106_elcand.csv:261,,data/raw/cec_all_offices/106_elcand.csv:261,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214741,彰化縣,彰化縣第2選舉區,蔡匡威,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,2
+214745,彰化縣,彰化縣第3選舉區,蘇智弦,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214749,彰化縣,彰化縣第3選舉區,周君綾,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:561|091_elcand.csv:593|106_elcand.csv:275,,data/raw/cec_all_offices/106_elcand.csv:275,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214754,彰化縣,彰化縣第3選舉區,林小琪,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:277,,data/raw/cec_all_offices/106_elcand.csv:277,,,,0,1,本輪公開資料支持，待全文複核,配偶曾任鎮長及議員,https://www.mirrormedia.mg/story/20240108soc003?from=story_updown,1,1,5
+214750,彰化縣,彰化縣第3選舉區,林明鴻,False,0,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:981,,https://reader.turnnewsapp.com/ctl/20260725/b21aa9/q1rmxziwmjywnzi1x0e5xzi1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#914ee18478b7bc920a95,,,,0,,本輪未辨識出明確證據,,,0,1,1
+214751,彰化縣,彰化縣第3選舉區,鍾雅茹,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214752,彰化縣,彰化縣第3選舉區,林宗翰,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:150|086_elcand.csv:178|106_elcand.csv:272,,data/raw/cec_all_offices/106_elcand.csv:272,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://ipdb.tw/candidates/cmtprr4q6000ux9cnwe98rtds; data/raw/national_gap_restore_20261108/source_bodies.jsonl#f48caa6354a6fa15aa71,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,5
+214747,彰化縣,彰化縣第3選舉區,柯振杯,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:155|086_elcand.csv:173|106_elcand.csv:273,,data/raw/cec_all_offices/106_elcand.csv:273,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,11
+214748,彰化縣,彰化縣第3選舉區,曾煥燁,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,母親賴清美為縣議員。,https://reader.turnnewsapp.com/ctl/20260725/b21aa9/q1rmxziwmjywnzi1x0e5xzi1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#914ee18478b7bc920a95,1,1,沿用舊表親屬公職紀錄,,,1,0,7
+214746,彰化縣,彰化縣第3選舉區,蕭文雄,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:149|086_elcand.csv:177|106_elcand.csv:271,,data/raw/cec_all_offices/106_elcand.csv:271,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214753,彰化縣,彰化縣第3選舉區,王國忠,False,,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:283|072_elcand.csv:151|086_elcand.csv:174|106_elcand.csv:274,,,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214755,彰化縣,彰化縣第4選舉區,游筑凱,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,父親游振雄曾任員林市長。,https://reader.turnnewsapp.com/ctl/20260725/b21aa9/q1rmxziwmjywnzi1x0e5xzi1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#914ee18478b7bc920a95,1,1,沿用舊表親屬公職紀錄,,,1,0,4
+214757,彰化縣,彰化縣第4選舉區,陳秋蓉,False,,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:168|093_elcand.csv:111|101_elcand.csv:148,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214758,彰化縣,彰化縣第4選舉區,張愉婕,False,1,1,首次參選任何民選公職,,,https://www.mirrormedia.mg/story/amp/20260903edi057,1,張錦昆（父親）：彰化縣議員,https://www.mirrormedia.mg/story/amp/20260903edi057,0,1,沿用舊表親屬公職紀錄,,,1,0,12
+214762,彰化縣,彰化縣第4選舉區,張欣倩,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:189|106_elcand.csv:285,,data/raw/cec_all_offices/106_elcand.csv:285,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214760,彰化縣,彰化縣第4選舉區,賴澤民,False,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:170|086_elcand.csv:188|106_elcand.csv:289,,https://reader.turnnewsapp.com/ctl/20260725/b21aa9/q1rmxziwmjywnzi1x0e5xzi1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#914ee18478b7bc920a95,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214767,彰化縣,彰化縣第4選舉區,詹雅婷,False,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:830|101_elcand.csv:161,,https://reader.turnnewsapp.com/ctl/20260725/b21aa9/q1rmxziwmjywnzi1x0e5xzi1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#914ee18478b7bc920a95,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214759,彰化縣,彰化縣第4選舉區,曹嘉豪,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:166|086_elcand.csv:179|106_elcand.csv:281,,data/raw/cec_all_offices/106_elcand.csv:281,1,曹明正（父母）：彰化縣議會第14－17屆議員；就任 1998年3月1日,https://zh.wikipedia.org/w/index.php?oldid=94370360,0,1,沿用舊表親屬公職紀錄,,,1,0,9
+214756,彰化縣,彰化縣第4選舉區,張雪如,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:295|072_elcand.csv:165|086_elcand.csv:180|106_elcand.csv:279,,data/raw/cec_all_offices/106_elcand.csv:279,1,張順昌（父親）：彰化縣議員,https://zh.wikipedia.org/w/index.php?oldid=94749781,0,1,沿用舊表親屬公職紀錄,,,1,0,7
+214766,彰化縣,彰化縣第4選舉區,張詠勝,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:946|103_elcand.csv:1077,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214763,彰化縣,彰化縣第4選舉區,黃正盛,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:290|072_elcand.csv:157|086_elcand.csv:187|106_elcand.csv:284,,data/raw/cec_all_offices/106_elcand.csv:284,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214764,彰化縣,彰化縣第4選舉區,劉惠娟,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:163|086_elcand.csv:183|106_elcand.csv:287,,data/raw/cec_all_offices/106_elcand.csv:287,,,,0,,本輪未辨識出明確證據,,,0,1,6
+214761,彰化縣,彰化縣第4選舉區,張詩怡,False,0,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:1076,,https://reader.turnnewsapp.com/ctl/20260725/b21aa9/q1rmxziwmjywnzi1x0e5xzi1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#914ee18478b7bc920a95,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214765,彰化縣,彰化縣第4選舉區,林俊毅,False,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:278,,https://reader.turnnewsapp.com/ctl/20260725/b21aa9/q1rmxziwmjywnzi1x0e5xzi1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#914ee18478b7bc920a95,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214772,彰化縣,彰化縣第5選舉區,劉珊伶,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:292,,data/raw/cec_all_offices/106_elcand.csv:292,1,張乘瑜（公公）：埔心鄉長,https://zh.wikipedia.org/w/index.php?oldid=94207317,0,1,沿用舊表親屬公職紀錄,,,1,0,8
+214768,彰化縣,彰化縣第5選舉區,許文萍,False,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:738|093_elcand.csv:121|101_elcand.csv:157,,https://udn.com/news/amp/story/124652/9724853; data/raw/national_gap_restore_20261108/source_bodies.jsonl#6e6ca8cc9b3787b8faba,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214771,彰化縣,彰化縣第5選舉區,陳玉姫,True,0,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:100|106_elcand.csv:295,,data/raw/cec_all_offices/106_elcand.csv:295,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214769,彰化縣,彰化縣第5選舉區,黃佳惠,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:598|091_elcand.csv:639|103_elcand.csv:1092,,,1,配偶洪本成為前議員。,https://udn.com/news/amp/story/124652/9724853; data/raw/national_gap_restore_20261108/source_bodies.jsonl#6e6ca8cc9b3787b8faba,0,1,沿用舊表親屬公職紀錄,,,1,0,5
+214773,彰化縣,彰化縣第5選舉區,張春洋,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:175|086_elcand.csv:197|106_elcand.csv:296,,data/raw/cec_all_offices/106_elcand.csv:296,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214770,彰化縣,彰化縣第5選舉區,楊仁彬,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親曾任鄉長,https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E5%BD%B0%E5%8C%96%E7%B8%A3%E8%AD%B0%E6%9C%83%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89,1,1,3
+214774,彰化縣,彰化縣第6選舉區,蕭妤亘,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:303,,data/raw/cec_all_offices/106_elcand.csv:303,,,,0,1,本輪公開資料支持，待全文複核,配偶曾任鄉民代表,https://tw.news.yahoo.com/%E5%BD%B0%E5%8C%96%E8%AD%B0%E5%93%A1%E4%BA%94-%E5%85%AD%E9%81%B8%E5%8D%80-%E8%80%81%E5%B0%87%E6%96%B0%E7%A7%80%E5%B0%8D%E6%B1%BA-201000252.html,1,1,4
+214779,彰化縣,彰化縣第6選舉區,鄭俊雄,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:167|072_elcand.csv:181|086_elcand.csv:200|106_elcand.csv:300|114_elcand.csv:126,,data/raw/cec_all_offices/106_elcand.csv:300,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,12
+214776,彰化縣,彰化縣第6選舉區,詹琬惠,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:304,,data/raw/cec_all_offices/106_elcand.csv:304,1,劉錦昌（配偶）：彰化縣社頭鄉第17-18屆鄉長；就任 2014年12月25日 / 彰化縣議會第15-17屆議員；就任 2002年3月1日,https://zh.wikipedia.org/w/index.php?oldid=94468982,0,1,沿用舊表親屬公職紀錄,,,1,0,6
+214775,彰化縣,彰化縣第6選舉區,彭世和,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:957|103_elcand.csv:1118,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214778,彰化縣,彰化縣第6選舉區,許書維,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:180|086_elcand.csv:202|106_elcand.csv:305,,data/raw/cec_all_offices/106_elcand.csv:305,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://political.tw/people/%E8%A8%B1%E6%9B%B8%E7%B6%AD/; data/raw/national_gap_restore_20261108/source_bodies.jsonl#b9b4de1862e65c213cd6,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214777,彰化縣,彰化縣第6選舉區,蕭岳倫,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,父親蕭如意為前社頭鄉長。,https://news.tvbs.com.tw/politics/4035464; data/raw/national_gap_restore_20261108/source_bodies.jsonl#83791d2524e507c9be8a,1,1,沿用舊表親屬公職紀錄,,,1,0,4
+214787,彰化縣,彰化縣第7選舉區,李俊諭,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:319|072_elcand.csv:188|093_elcand.csv:160|106_elcand.csv:308,,data/raw/cec_all_offices/106_elcand.csv:308,,,,0,,本輪未辨識出明確證據,,,0,1,7
+214782,彰化縣,彰化縣第7選舉區,謝典霖,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:318|072_elcand.csv:186|086_elcand.csv:208,,data/raw/cec_all_offices/106_elcand.csv:307,1,鄭汝芬（父母）：第7－8屆中華民國立法委員；就任 2008年2月1日 / 第15屆彰化縣議員；就任 2002年3月1日；謝言信（祖父母）：第4屆中華民國立法委員；就任 1999年2月1日；謝衣鳯（兄弟姊妹）：第10－11屆中華民國立法委員；就任 2020年2月1日,https://zh.wikipedia.org/w/index.php?oldid=94994629,0,1,沿用舊表親屬公職紀錄,,,1,0,12
+214785,彰化縣,彰化縣第7選舉區,杜懿彩,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:766|093_elcand.csv:149|101_elcand.csv:178,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214783,彰化縣,彰化縣第7選舉區,李浩誠,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:321|072_elcand.csv:190|086_elcand.csv:211|106_elcand.csv:306,,data/raw/cec_all_offices/106_elcand.csv:306,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214784,彰化縣,彰化縣第7選舉區,劉淑芳,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:316|072_elcand.csv:187|086_elcand.csv:213|106_elcand.csv:309,,data/raw/cec_all_offices/106_elcand.csv:309,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214786,彰化縣,彰化縣第7選舉區,陳世凱,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:980|103_elcand.csv:1245,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214781,彰化縣,彰化縣第7選舉區,江熊一楓,False,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:322|072_elcand.csv:191|086_elcand.csv:210|106_elcand.csv:312,,data/raw/cec_all_offices/106_elcand.csv:312,1,江昭儀（配偶）：{{ROC}}第5-6屆立法委員；就任 2002年2月1日,https://zh.wikipedia.org/w/index.php?oldid=94928173,0,1,沿用舊表親屬公職紀錄,,,1,0,11
+214780,彰化縣,彰化縣第7選舉區,鄭朝元,False,,1,同名同性者出生年均不同，推定首次,,,,,,,1,,本輪未辨識出明確證據,,,0,1,5
+214794,彰化縣,彰化縣第8選舉區,曾温泉,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214795,彰化縣,彰化縣第8選舉區,洪子超,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:315,,data/raw/cec_all_offices/106_elcand.csv:315,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+214788,彰化縣,彰化縣第8選舉區,張國棟,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:186|078_elcand.csv:126|086_elcand.csv:216|106_elcand.csv:319,,data/raw/cec_all_offices/106_elcand.csv:319,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214789,彰化縣,彰化縣第8選舉區,洪騰明,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:221|106_elcand.csv:318,,data/raw/cec_all_offices/106_elcand.csv:318,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214793,彰化縣,彰化縣第8選舉區,吳淑娟,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:329|072_elcand.csv:192|086_elcand.csv:220|106_elcand.csv:316,,data/raw/cec_all_offices/106_elcand.csv:316,,,,0,,本輪未辨識出明確證據,,,0,1,5
+214791,彰化縣,彰化縣第8選舉區,黄淑儀,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,1
+214792,彰化縣,彰化縣第8選舉區,洪雅婷,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,13
+214790,彰化縣,彰化縣第8選舉區,謝淑如,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:314,,,,,,0,1,本輪公開資料支持，待全文複核,妹妹曾任議員,https://www.taiwan-news.com.tw/news1_1.php?ID=79308,1,1,5
+214796,彰化縣,彰化縣第8選舉區,洪健興,False,,0,異名比對同出生年月日及性別（見 G5_alias）,114_elcand.csv:25,洪建興,,,,,1,,本輪未辨識出明確證據,,,0,1,4
+215191,新竹市,新竹市第1選舉區,劉彥伶,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:765,,data/raw/cec_all_offices/106_elcand.csv:765,,,,0,1,本輪公開資料支持，待全文複核,父親曾任議員,https://www.cmmedia.com.tw/home/articles/34446,1,1,9
+215193,新竹市,新竹市第1選舉區,宋品瑩,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:749,,data/raw/cec_all_offices/106_elcand.csv:749,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215199,新竹市,新竹市第1選舉區,鄭美娟,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:723|106_elcand.csv:763,,data/raw/cec_all_offices/106_elcand.csv:763,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215200,新竹市,新竹市第1選舉區,張文興,False,,0,歷屆同姓名、性別、出生年月日,090_elcand.csv:6550|106_elcand.csv:755,,,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://elections.olc.tw/candidates/name/%E5%BC%B5%E6%96%87%E8%88%88; data/raw/national_gap_restore_20261108/source_bodies.jsonl#147c5f447d2556024758,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,1
+215188,新竹市,新竹市第1選舉區,曾翰揚,False,,0,歷屆同姓名、性別、出生年月日,112_elcand.csv:6303,,,1,父親曾資程為現任資深議員。,https://udn.com/vote2026/story/124652/9659261; data/raw/national_gap_restore_20261108/source_bodies.jsonl#cc34ccb8d2b78bbcfc4a,0,1,沿用舊表親屬公職紀錄,,,1,0,7
+215203,新竹市,新竹市第1選舉區,林妤芬,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215192,新竹市,新竹市第1選舉區,鍾淑英,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:721|072_elcand.csv:661|086_elcand.csv:730|106_elcand.csv:754,,data/raw/cec_all_offices/106_elcand.csv:754,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215201,新竹市,新竹市第1選舉區,李國璋,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:716|072_elcand.csv:667|086_elcand.csv:727|106_elcand.csv:743,,data/raw/cec_all_offices/106_elcand.csv:743,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215205,新竹市,新竹市第1選舉區,黃文政,True,0,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:13694|086_elcand.csv:733|106_elcand.csv:759,,data/raw/cec_all_offices/106_elcand.csv:759,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215204,新竹市,新竹市第1選舉區,張祖琰,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:726|072_elcand.csv:666|086_elcand.csv:737|106_elcand.csv:750,,data/raw/cec_all_offices/106_elcand.csv:750,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+215202,新竹市,新竹市第1選舉區,蔡惠婷,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:721|106_elcand.csv:761,,data/raw/cec_all_offices/106_elcand.csv:761,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215197,新竹市,新竹市第1選舉區,劉崇顯,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:726|106_elcand.csv:747,,data/raw/cec_all_offices/106_elcand.csv:747,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215189,新竹市,新竹市第1選舉區,鄭宏輝,False,0,0,歷屆同姓名、性別、出生年月日,045_elcand.csv:254|048_elcand.csv:718|072_elcand.csv:677|095_elcand.csv:124,,https://zh.wikipedia.org/w/index.php?oldid=93374900,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,12
+215198,新竹市,新竹市第1選舉區,陳清智,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:741,,,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://elections.olc.tw/candidates/view/c049ba60-3ad8-45e2-b051-9126e228a7e8; data/raw/national_gap_restore_20261108/source_bodies.jsonl#24b2ee2b00c41b54cd77,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,1
+215195,新竹市,新竹市第1選舉區,樊一嶢,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215190,新竹市,新竹市第1選舉區,許登淇,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:774,,,,,,0,1,本輪公開資料支持，待全文複核,父親曾任新竹市長,https://news.cts.com.tw/cts/politics/202205/202205202080640.html,1,1,7
+215196,新竹市,新竹市第1選舉區,陳珍裕,False,,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:719|106_elcand.csv:744,,,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://pridewatch.tw/candidate/%E9%99%B3%E7%8F%8D%E8%A3%95; data/raw/national_gap_restore_20261108/source_bodies.jsonl#9fa90a5dc0a1baa196fc,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,2
+215194,新竹市,新竹市第1選舉區,錢康明,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215187,新竹市,新竹市第1選舉區,劉詳樽,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+215209,新竹市,新竹市第2選舉區,施乃如,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:684|086_elcand.csv:740|106_elcand.csv:770,,data/raw/cec_all_offices/106_elcand.csv:770,,,,0,1,本輪公開資料支持，待全文複核,伯母曾任市議員,https://www.bigmedia.com.tw/article/c7018890-f70a-4010-bd56-be8c084a0a0e,1,1,14
+215208,新竹市,新竹市第2選舉區,李玫,False,1,1,首次參選任何民選公職,,,https://org-today.line-apps.com/tw/v3/article/EXrN3VY,,,,0,,本輪未辨識出明確證據,,,0,1,1
+215207,新竹市,新竹市第2選舉區,許修睿,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:732|072_elcand.csv:683|086_elcand.csv:742|106_elcand.csv:769,,data/raw/cec_all_offices/106_elcand.csv:769,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215206,新竹市,新竹市第2選舉區,徐美惠,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:771,,data/raw/cec_all_offices/106_elcand.csv:771,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215210,新竹市,新竹市第2選舉區,田雅芳,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:736|072_elcand.csv:689|086_elcand.csv:743|106_elcand.csv:768,,data/raw/cec_all_offices/106_elcand.csv:768,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215211,新竹市,新竹市第2選舉區,陳鶴文,False,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:775,,https://udn.com/news/amp/story/124652/9278564; data/raw/national_gap_restore_20261108/source_bodies.jsonl#b7e4c470b4622b817e64,,,,0,,本輪未辨識出明確證據,,,0,1,1
+215212,新竹市,新竹市第3選舉區,陳建名,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:753|106_elcand.csv:776,,data/raw/cec_all_offices/106_elcand.csv:776,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215213,新竹市,新竹市第3選舉區,陳思妤,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,陳治雄；父親；新竹市議員,https://uknownews.com/page/article/show.aspx?num=7877; data/raw/identity_recheck_20261108/edu_50635a884a83.html,1,1,沿用舊表親屬公職紀錄,,,1,0,6
+215214,新竹市,新竹市第3選舉區,施淑婷,False,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:777,,https://www.ftnn.com.tw/news/587673; data/raw/national_gap_restore_20261108/source_bodies.jsonl#5d24da89c05489c9dbc3,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215220,新竹市,新竹市第4選舉區,林士凱,False,1,1,首次參選任何民選公職,,,https://tw.news.yahoo.com/%E5%A4%9C%E5%B8%82%E5%9B%A1%E4%BB%94%E6%9E%97%E5%A3%AB%E5%87%B1%E7%AB%B9%E5%B8%82%E8%AD%B0%E5%93%A1%E7%AB%B6%E7%B8%BD%E6%88%90%E7%AB%8B-%E5%A4%A7%E5%92%96%E9%BD%8A%E5%8A%9B%E6%8C%BA-%E6%9C%80%E6%9C%89%E7%B6%93%E9%A9%97%E7%9A%84%E6%96%B0%E4%BA%BA-074432464.html,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+215227,新竹市,新竹市第4選舉區,吳旭豐,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:792,,data/raw/cec_all_offices/106_elcand.csv:792,,,,0,1,本輪公開資料支持，待全文複核,父親曾任市議員,https://www.uknownews.com/page/article/show.aspx?num=200,1,1,12
+215221,新竹市,新竹市第4選舉區,楊玲宜,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:788,,data/raw/cec_all_offices/106_elcand.csv:788,,,,0,,本輪未辨識出明確證據,,,0,1,4
+215217,新竹市,新竹市第4選舉區,蕭志潔,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:742|072_elcand.csv:697|086_elcand.csv:759|106_elcand.csv:786,,data/raw/cec_all_offices/106_elcand.csv:786,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215218,新竹市,新竹市第4選舉區,曾國維,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215225,新竹市,新竹市第4選舉區,鄭慶欽,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:789,,data/raw/cec_all_offices/106_elcand.csv:789,,,,0,,本輪未辨識出明確證據,,,0,1,7
+215222,新竹市,新竹市第4選舉區,黃美慧,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:700|086_elcand.csv:771|106_elcand.csv:784,,data/raw/cec_all_offices/106_elcand.csv:784,,,,0,,本輪未辨識出明確證據,,,0,1,7
+215215,新竹市,新竹市第4選舉區,林彥甫,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:766|106_elcand.csv:779,,data/raw/cec_all_offices/106_elcand.csv:779,,,,0,,本輪未辨識出明確證據,,,0,1,6
+215226,新竹市,新竹市第4選舉區,蔡文盛,False,,0,歷屆同姓名、性別、出生年月日,090_elcand.csv:6657|106_elcand.csv:781,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+215223,新竹市,新竹市第4選舉區,孫宗孝,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親曾任副議長,https://hbnews.com.tw/Report/News/e010d40e0mc9,1,1,3
+215219,新竹市,新竹市第4選舉區,彭昆耀,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:745|072_elcand.csv:707|086_elcand.csv:758|106_elcand.csv:785,,data/raw/cec_all_offices/106_elcand.csv:785,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215216,新竹市,新竹市第4選舉區,王雲慶,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,1
+215224,新竹市,新竹市第4選舉區,許竹見,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215235,新竹市,新竹市第5選舉區,林盈徹,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:716|086_elcand.csv:783|106_elcand.csv:794,,data/raw/cec_all_offices/106_elcand.csv:794,1,林漢淇（父親）：新竹市議員,https://zh.wikipedia.org/w/index.php?oldid=91809636,0,1,沿用舊表親屬公職紀錄,,,1,0,8
+215232,新竹市,新竹市第5選舉區,陳慶齡,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:775|106_elcand.csv:793,,data/raw/cec_all_offices/106_elcand.csv:793,,,,0,,本輪未辨識出明確證據,,,0,1,6
+215231,新竹市,新竹市第5選舉區,葉國文,False,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:782|106_elcand.csv:795,,data/raw/cec_all_offices/106_elcand.csv:795,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215228,新竹市,新竹市第5選舉區,廖子齊,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:780|106_elcand.csv:796,,data/raw/cec_all_offices/106_elcand.csv:796,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+215233,新竹市,新竹市第5選舉區,吳國寶,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:766|072_elcand.csv:718|086_elcand.csv:776|106_elcand.csv:797,,data/raw/cec_all_offices/106_elcand.csv:797,1,吳國亮（弟弟）：樹下里里長,https://zh.wikipedia.org/w/index.php?oldid=94472815,0,,舊證據僅里長，依新定義排除，其他親屬待核,,,,1,10
+215230,新竹市,新竹市第5選舉區,陳啓源,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:714|086_elcand.csv:781|106_elcand.csv:799,,data/raw/cec_all_offices/106_elcand.csv:799,,,,0,,本輪未辨識出明確證據,,,0,1,1
+215234,新竹市,新竹市第5選舉區,吳若茵,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,6
+215229,新竹市,新竹市第5選舉區,蔡志堅,False,0,0,歷屆同姓名、性別、出生年月日,112_elcand.csv:6425,,data/raw/cec_all_offices/112_elcand.csv; CSV row 6425,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214616,新竹縣,新竹縣第1選舉區,張珈源,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:5|106_elcand.csv:107,,data/raw/cec_all_offices/106_elcand.csv:107,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214611,新竹縣,新竹縣第1選舉區,王炳漢,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:13|106_elcand.csv:109,,data/raw/cec_all_offices/106_elcand.csv:109,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214612,新竹縣,新竹縣第1選舉區,陳凱榮,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:140|072_elcand.csv:14|086_elcand.csv:2|106_elcand.csv:119,,data/raw/cec_all_offices/106_elcand.csv:119,0,核對新竹縣現任議員，排除香港同名議員；本輪未發現符合親屬。,https://www.hcc.gov.tw/member-detail?C=341&S=21&program=190; data/raw/taiwan_completion_20261108/supplement_article_04.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214614,新竹縣,新竹縣第1選舉區,李雅芬,False,,1,同名同性者出生年均不同，推定首次,,,,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214615,新竹縣,新竹縣第1選舉區,鄭美琴,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:144|072_elcand.csv:11|086_elcand.csv:24|106_elcand.csv:122,,data/raw/cec_all_offices/106_elcand.csv:122,,,,0,,本輪未辨識出明確證據,,,0,1,5
+214613,新竹縣,新竹縣第1選舉區,陳秀玲,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:11|103_elcand.csv:340,,,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214622,新竹縣,新竹縣第2選舉區,歐陽霆,True,0,0,歷屆同姓名、性別、出生年月日,079_elcand.csv:310|106_elcand.csv:114,,data/raw/cec_all_offices/106_elcand.csv:114,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214617,新竹縣,新竹縣第2選舉區,林禹佑,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:19|106_elcand.csv:102,,data/raw/cec_all_offices/106_elcand.csv:102,1,舅舅鍾東錦現任苗栗縣長，三親等；全文確認親外甥關係。,https://www.mirrormedia.mg/external/setn_1931700; data/raw/taiwan_completion_20261108/article_40.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,0,1,沿用舊表親屬公職紀錄,,,1,0,3
+214621,新竹縣,新竹縣第2選舉區,邱靖雅,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:13|086_elcand.csv:18|095_elcand.csv:378|106_elcand.csv:115,,data/raw/cec_all_offices/106_elcand.csv:115,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214623,新竹縣,新竹縣第2選舉區,游雅婷,False,0,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:348,,https://udn.com/news/story/124652/9446319; data/raw/national_gap_restore_20261108/source_bodies.jsonl#869cd05541acf1418e94,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214626,新竹縣,新竹縣第2選舉區,邵啟月,False,0,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:352,,https://newtalk.tw/news/view/2026-05-02/1032850; data/raw/national_gap_restore_20261108/source_bodies.jsonl#9772611b4f6d54787c44,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214624,新竹縣,新竹縣第2選舉區,朱健銘,True,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:91|106_elcand.csv:116,,data/raw/cec_all_offices/106_elcand.csv:116,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214630,新竹縣,新竹縣第2選舉區,林碩彥,True,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:6|095_elcand.csv:42|106_elcand.csv:113,,data/raw/cec_all_offices/106_elcand.csv:113,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214627,新竹縣,新竹縣第2選舉區,蔡蕥鍹,True,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:15|106_elcand.csv:103,,data/raw/cec_all_offices/106_elcand.csv:103,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214629,新竹縣,新竹縣第2選舉區,張育慈,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://www.pridewatch.tw/candidate/%E5%BC%B5%E8%82%B2%E6%85%88; data/raw/national_gap_restore_20261108/source_bodies.jsonl#a97864df1ab7d106a468,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214625,新竹縣,新竹縣第2選舉區,蔡志環,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:142|072_elcand.csv:10|086_elcand.csv:12|106_elcand.csv:105,,data/raw/cec_all_offices/106_elcand.csv:105,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+214628,新竹縣,新竹縣第2選舉區,范格菱,False,,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:325,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214619,新竹縣,新竹縣第2選舉區,戴佩如,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:1|103_elcand.csv:330,,,,,,0,,本輪未辨識出明確證據,,,0,1,5
+214620,新竹縣,新竹縣第2選舉區,杜文中,False,,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:149|072_elcand.csv:4|086_elcand.csv:17|106_elcand.csv:110,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214618,新竹縣,新竹縣第2選舉區,范揚琪,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,5
+214631,新竹縣,新竹縣第3選舉區,余筱菁,False,0,0,歷屆同姓名、性別、出生年月日,066_elcand.csv:30|086_elcand.csv:60|095_elcand.csv:183|106_elcand.csv:158|114_elcand.csv:234,,https://zh.wikipedia.org/w/index.php?oldid=94422831,0,兩輪搜尋未發現符合親屬；所任議員辦公室主任與黨職不推論親屬。,data/raw/taiwan_completion_20261108/G6_adjudications.json,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214633,新竹縣,新竹縣第3選舉區,陳栢誠,True,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:240|106_elcand.csv:128,,data/raw/cec_all_offices/106_elcand.csv:128,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214632,新竹縣,新竹縣第3選舉區,羅美文,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:28|106_elcand.csv:132,,data/raw/cec_all_offices/106_elcand.csv:132,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214637,新竹縣,新竹縣第3選舉區,吳菊花,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:154|072_elcand.csv:16|086_elcand.csv:26|106_elcand.csv:126,,data/raw/cec_all_offices/106_elcand.csv:126,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214641,新竹縣,新竹縣第3選舉區,甄克堅,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:155|072_elcand.csv:17|086_elcand.csv:27|106_elcand.csv:131,,data/raw/cec_all_offices/106_elcand.csv:131,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,11
+214638,新竹縣,新竹縣第3選舉區,陳岫玫,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,2
+214640,新竹縣,新竹縣第3選舉區,翁紹軒,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:150|091_elcand.csv:185|103_elcand.csv:443,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214639,新竹縣,新竹縣第3選舉區,何建樺,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:32|106_elcand.csv:129,,data/raw/cec_all_offices/106_elcand.csv:129,,,,0,,本輪未辨識出明確證據,,,0,1,6
+214634,新竹縣,新竹縣第3選舉區,賴寶鈺,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214636,新竹縣,新竹縣第3選舉區,楊勝馭,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214635,新竹縣,新竹縣第3選舉區,戴翊如,False,,0,歷屆同姓名、性別、出生年月日,101_elcand.csv:65,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214644,新竹縣,新竹縣第4選舉區,吳傳地,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:27|086_elcand.csv:38|106_elcand.csv:135,,data/raw/cec_all_offices/106_elcand.csv:135,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214642,新竹縣,新竹縣第4選舉區,徐勝凌,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:134,,,,,,0,,本輪未辨識出明確證據,,,0,1,6
+214645,新竹縣,新竹縣第4選舉區,張以聖,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親曾任議長,https://tw.news.yahoo.com/%E9%84%AD%E6%9C%9D%E6%96%B9%E6%94%BB%E4%B8%8B%E6%96%B0%E7%AB%B9%E7%B8%A3-%E8%AD%B0%E6%9C%83%E5%9C%8B%E6%B0%91%E9%BB%A8%E6%8B%BF17%E5%B8%AD-%E6%9C%9D%E5%B0%8F%E9%87%8E%E5%A4%A7-164343498.html,1,1,7
+214643,新竹縣,新竹縣第4選舉區,林茂青,False,,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:7744|091_elcand.csv:191|103_elcand.csv:453,,,,,,0,,本輪未辨識出明確證據,,,0,1,1
+214647,新竹縣,新竹縣第4選舉區,徐源發,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,2
+214646,新竹縣,新竹縣第4選舉區,何昌臨,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214648,新竹縣,新竹縣第5選舉區,徐瑜新,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:138,,data/raw/cec_all_offices/106_elcand.csv:138,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214650,新竹縣,新竹縣第5選舉區,羅仕琦,True,0,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:7674|086_elcand.csv:41|106_elcand.csv:140,,data/raw/cec_all_offices/106_elcand.csv:140,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214649,新竹縣,新竹縣第5選舉區,蔡澄均,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,7
+214651,新竹縣,新竹縣第6選舉區,呂宛庭,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:141,,data/raw/cec_all_offices/106_elcand.csv:141,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214653,新竹縣,新竹縣第6選舉區,陳新源,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:89|086_elcand.csv:50|101_elcand.csv:59,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214652,新竹縣,新竹縣第6選舉區,黃路加,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214654,新竹縣,新竹縣第7選舉區,張良印,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:52|106_elcand.csv:144,,data/raw/cec_all_offices/106_elcand.csv:144,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214655,新竹縣,新竹縣第8選舉區,黃正彪,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:206|093_elcand.csv:19|101_elcand.csv:71,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214658,新竹縣,新竹縣第9選舉區,羅俊傑,False,,1,同名同性者出生年均不同，推定首次,,,,,,,1,1,本輪公開資料支持，待全文複核,父親曾任議員及鎮長,https://udn.com/news/story/7324/9954054?from=udn-catelistnews_ch2,1,1,7
+214656,新竹縣,新竹縣第9選舉區,鍾心渝,False,,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:384,,,,,,0,,本輪未辨識出明確證據,,,0,1,9
+214664,新竹縣,新竹縣第9選舉區,楊昌德,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:56|106_elcand.csv:154,,data/raw/cec_all_offices/106_elcand.csv:154,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214660,新竹縣,新竹縣第9選舉區,黃豪杰,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:139|086_elcand.csv:57|106_elcand.csv:163,,data/raw/cec_all_offices/106_elcand.csv:163,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214662,新竹縣,新竹縣第9選舉區,鄭朝鐘,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:181|106_elcand.csv:152,,data/raw/cec_all_offices/106_elcand.csv:152,,,,0,1,本輪公開資料支持，待全文複核,弟弟任竹北市長,https://www.youtube.com/watch?v=ITEKF__OaHk,1,1,11
+214659,新竹縣,新竹縣第9選舉區,彭余美玲,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:184|072_elcand.csv:43|086_elcand.csv:55|106_elcand.csv:159,,data/raw/cec_all_offices/106_elcand.csv:159,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+214657,新竹縣,新竹縣第9選舉區,林昭錡,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:41|086_elcand.csv:58|106_elcand.csv:150,,data/raw/cec_all_offices/106_elcand.csv:150,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+214661,新竹縣,新竹縣第9選舉區,上官秋燕,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:178|072_elcand.csv:48|086_elcand.csv:59|106_elcand.csv:151,,data/raw/cec_all_offices/106_elcand.csv:151,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214663,新竹縣,新竹縣第9選舉區,林裙靜,False,0,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:385,,data/raw/round3_20261019/8440879f441d5ceebbad.source; .cv-biocard 經歷,,,,0,,本輪未辨識出明確證據,,,0,1,1
+214665,新竹縣,新竹縣第10選舉區,邱坤桶,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:74|078_elcand.csv:19|093_elcand.csv:28|106_elcand.csv:165,,data/raw/cec_all_offices/106_elcand.csv:165,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214666,新竹縣,新竹縣第10選舉區,何時名,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:71|103_elcand.csv:515,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214667,新竹縣,新竹縣第11選舉區,王辰翔,True,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:144|106_elcand.csv:166,,data/raw/cec_all_offices/106_elcand.csv:166,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://elections.olc.tw/candidates/name/%E7%8E%8B%E8%BE%B0%E7%BF%94; data/raw/national_gap_restore_20261108/source_bodies.jsonl#6d4dc52ad739f837ef6d,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214668,新竹縣,新竹縣第11選舉區,范文鴻,False,,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:72|106_elcand.csv:167,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215104,澎湖縣,澎湖縣第1選舉區,蘇育德,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2969|091_elcand.csv:3116|106_elcand.csv:671,,data/raw/cec_all_offices/106_elcand.csv:671,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+215107,澎湖縣,澎湖縣第1選舉區,陳毓仁,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:661,,data/raw/cec_all_offices/106_elcand.csv:661,,,,0,1,本輪公開資料支持，待全文複核,父親曾任副議長,https://www.youtube.com/watch?v=7jW7Cz_fA6I,1,1,11
+215102,澎湖縣,澎湖縣第1選舉區,陳海山,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:637|072_elcand.csv:572|086_elcand.csv:627|106_elcand.csv:660,,data/raw/cec_all_offices/106_elcand.csv:660,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215099,澎湖縣,澎湖縣第1選舉區,藍凱元,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:634|106_elcand.csv:666,,data/raw/cec_all_offices/106_elcand.csv:666,1,藍俊逸（父親）：澎湖縣議會副議長,https://zh.wikipedia.org/w/index.php?oldid=95319534,0,1,沿用舊表親屬公職紀錄,,,1,0,13
+215108,澎湖縣,澎湖縣第1選舉區,許國政,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2970|091_elcand.csv:3119|106_elcand.csv:676,,data/raw/cec_all_offices/106_elcand.csv:676,,,,0,,本輪未辨識出明確證據,,,0,1,2
+215101,澎湖縣,澎湖縣第1選舉區,陳偉澄,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,5
+215100,澎湖縣,澎湖縣第1選舉區,莊光大,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:674,,data/raw/cec_all_offices/106_elcand.csv:674,,,,0,,本輪未辨識出明確證據,,,0,1,7
+215110,澎湖縣,澎湖縣第1選舉區,歐松林,False,1,1,首次參選任何民選公職,,,https://tw.news.yahoo.com/%E5%A4%9A%E4%BD%8D%E6%BE%8E%E6%B9%96%E7%B8%A3%E8%AD%B0%E5%93%A1%E5%8F%83%E9%81%B8%E4%BA%BA%E7%AB%B6%E7%B8%BD%E6%88%90%E7%AB%8B-%E7%B8%A3%E9%95%B7%E5%8F%83%E9%81%B8%E4%BA%BA%E8%B6%95%E5%A0%B4-064713083.html,1,歐中慨（父親）：澎湖縣議員,https://tw.news.yahoo.com/%E5%A4%9A%E4%BD%8D%E6%BE%8E%E6%B9%96%E7%B8%A3%E8%AD%B0%E5%93%A1%E5%8F%83%E9%81%B8%E4%BA%BA%E7%AB%B6%E7%B8%BD%E6%88%90%E7%AB%8B-%E7%B8%A3%E9%95%B7%E5%8F%83%E9%81%B8%E4%BA%BA%E8%B6%95%E5%A0%B4-064713083.html,0,1,沿用舊表親屬公職紀錄,,,1,0,3
+215105,澎湖縣,澎湖縣第1選舉區,蘇陳綉色,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:580|086_elcand.csv:621|106_elcand.csv:675,,data/raw/cec_all_offices/106_elcand.csv:675,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,16
+215109,澎湖縣,澎湖縣第1選舉區,呂黃春金,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:579|086_elcand.csv:637|106_elcand.csv:664,,data/raw/cec_all_offices/106_elcand.csv:664,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,17
+215114,澎湖縣,澎湖縣第1選舉區,顏家康,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215098,澎湖縣,澎湖縣第1選舉區,吳仁祥,False,0,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:437|103_elcand.csv:3148,,data/raw/cec_all_offices/103_elcand.csv; CSV row 3148,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215106,澎湖縣,澎湖縣第1選舉區,張惠雅,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,3
+215115,澎湖縣,澎湖縣第1選舉區,莊國輝,False,0,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:3152,,data/raw/cec_all_offices/103_elcand.csv; CSV row 3152,,,,0,,本輪未辨識出明確證據,,,0,1,7
+215103,澎湖縣,澎湖縣第1選舉區,呂光宇,False,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2991|086_elcand.csv:626|106_elcand.csv:662,,https://zh.wikipedia.org/w/index.php?oldid=94505299,,,,0,,本輪未辨識出明確證據,,,0,1,5
+215111,澎湖縣,澎湖縣第1選舉區,陳慧娟,False,,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:635|114_elcand.csv:160,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215112,澎湖縣,澎湖縣第1選舉區,胡正仁,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親曾任議員,https://tw.news.yahoo.com/%E6%8E%A5%E6%A3%92%E8%87%A5%E7%97%85%E7%88%B6%E8%A6%AA%E8%83%A1%E6%9D%BE%E6%A6%AE-%E8%83%A1%E6%AD%A3%E4%BB%81%E7%AB%B6%E9%81%B8%E7%B8%BD%E9%83%A8%E6%88%90%E7%AB%8B%E5%96%8A-%E5%82%B3%E6%89%BF-101058186.html,1,1,3
+215116,澎湖縣,澎湖縣第1選舉區,鄭清發,False,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:646|088_elcand.csv:41|101_elcand.csv:477,,https://udn.com/news/story/7325/9612165?from=udn-ch1_breaknews-1-cate3-news; data/raw/national_gap_restore_20261108/source_bodies.jsonl#7aaea976c3e4935f5aa1,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://udn.com/news/story/7325/9612165?from=udn-ch1_breaknews-1-cate3-news; data/raw/national_gap_restore_20261108/source_bodies.jsonl#7aaea976c3e4935f5aa1,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215113,澎湖縣,澎湖縣第1選舉區,林柏成,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,8
+215121,澎湖縣,澎湖縣第2選舉區,許育愷,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:646|106_elcand.csv:677,,data/raw/cec_all_offices/106_elcand.csv:677,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+215117,澎湖縣,澎湖縣第2選舉區,吳政杰,True,0,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:443|093_elcand.csv:490|106_elcand.csv:679|114_elcand.csv:102,,data/raw/cec_all_offices/106_elcand.csv:679,,,,0,1,本輪公開資料支持，待全文複核,父親曾任鄉長,https://tw.news.yahoo.com/%E6%B0%91%E9%80%B2%E9%BB%A8%E5%85%84%E5%BC%9F%E9%AC%A9%E7%89%86-%E6%B9%96%E8%A5%BF%E9%84%89%E9%95%B73%E9%9B%84%E7%88%AD%E9%9C%B8-215015376.html,1,1,8
+215118,澎湖縣,澎湖縣第2選舉區,蔡清續,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:583|086_elcand.csv:645|106_elcand.csv:678,,data/raw/cec_all_offices/106_elcand.csv:678,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+215119,澎湖縣,澎湖縣第2選舉區,李麗美,False,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:3097|103_elcand.csv:3167,,data/raw/cec_all_offices/103_elcand.csv; CSV row 3167,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215120,澎湖縣,澎湖縣第2選舉區,廖璟華,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:680,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215125,澎湖縣,澎湖縣第3選舉區,魏睿宏,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:681,,data/raw/cec_all_offices/106_elcand.csv:681,,,,0,1,本輪公開資料支持，待全文複核,父親曾任議員及鄉長,https://www.phcouncil.gov.tw/meet2.php?no=M24090019,1,1,5
+215122,澎湖縣,澎湖縣第3選舉區,宋昀芝,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:682,,data/raw/cec_all_offices/106_elcand.csv:682,1,吳良添（三等旁系親屬）：{{flagicon|Penghu County}} 澎湖縣第22屆白沙鄉民代表會主席；就任 2022年12月25日,https://zh.wikipedia.org/w/index.php?oldid=95242366,0,1,沿用舊表親屬公職紀錄,,,1,0,16
+215123,澎湖縣,澎湖縣第3選舉區,宋萬富,False,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2982|093_elcand.csv:492|101_elcand.csv:481,,data/raw/cec_all_offices/101_elcand.csv; CSV row 481,,,,0,,本輪未辨識出明確證據,,,0,1,5
+215124,澎湖縣,澎湖縣第3選舉區,許皆詳,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,6
+215126,澎湖縣,澎湖縣第4選舉區,許月里,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:655|078_elcand.csv:448|093_elcand.csv:495|106_elcand.csv:684,,data/raw/cec_all_offices/106_elcand.csv:684,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215127,澎湖縣,澎湖縣第4選舉區,許嘉峻,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,4
+215128,澎湖縣,澎湖縣第4選舉區,李家萱,False,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:3165|103_elcand.csv:3202,,data/raw/cec_all_offices/103_elcand.csv; CSV row 3202,,,,0,,本輪未辨識出明確證據,,,0,1,7
+215130,澎湖縣,澎湖縣第5選舉區,陳佩真,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:592|086_elcand.csv:656|106_elcand.csv:685,,data/raw/cec_all_offices/106_elcand.csv:685,1,許龍富（公公）：望安鄉鄉長；許賢德（丈夫的兄長）：望安鄉鄉長,https://zh.wikipedia.org/w/index.php?oldid=95123439,0,1,沿用舊表親屬公職紀錄,,,1,0,15
+215129,澎湖縣,澎湖縣第5選舉區,黃榮焜,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,7
+215133,澎湖縣,澎湖縣第6選舉區,夏晨榮,False,,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:659|072_elcand.csv:595|086_elcand.csv:657|106_elcand.csv:686,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215132,澎湖縣,澎湖縣第6選舉區,張仁和,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2988|086_elcand.csv:658|106_elcand.csv:687,,data/raw/cec_all_offices/106_elcand.csv:687,,,,0,,本輪未辨識出明確證據,,,0,1,2
+215131,澎湖縣,澎湖縣第6選舉區,鄭淑卿,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,8
+215050,臺東縣,臺東縣第1選舉區,饒慶鈺,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,姊姊饒慶鈴為臺東縣長，二親等；全文明載胞妹。,https://udn.com/vote2026/story/124652/9716372; data/raw/taiwan_completion_20261108/supplement_article_06.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,1,1,沿用舊表親屬公職紀錄,,,1,0,8
+215044,臺東縣,臺東縣第1選舉區,張國洲,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:580|078_elcand.csv:398|093_elcand.csv:445|106_elcand.csv:607,,data/raw/cec_all_offices/106_elcand.csv:607,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,12
+215038,臺東縣,臺東縣第1選舉區,陳炫諭,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+215046,臺東縣,臺東縣第1選舉區,簡維國,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:606,,data/raw/cec_all_offices/106_elcand.csv:606,0,完成兩輪姓名＋縣市／家庭與政治家族查詢，未發現可核實符合配偶／三親等及公職條件者；資料能見度有限。,https://udn.com/vote2026/story/124652/9716372; data/raw/taiwan_completion_20261108/supplement_article_07.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,2
+215037,臺東縣,臺東縣第1選舉區,周達三,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:550|086_elcand.csv:601|106_elcand.csv:589,,data/raw/cec_all_offices/106_elcand.csv:589,,,,0,,本輪未辨識出明確證據,,,0,1,2
+215034,臺東縣,臺東縣第1選舉區,吳景槐,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:581|072_elcand.csv:545|086_elcand.csv:592|106_elcand.csv:598,,data/raw/cec_all_offices/106_elcand.csv:598,,,,0,,本輪未辨識出明確證據,,,0,1,4
+215042,臺東縣,臺東縣第1選舉區,李哲,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,父親李建智為現任臺東縣議員，一親等；全文明載承接父親基礎。,https://udn.com/vote2026/story/124652/9716372; data/raw/taiwan_completion_20261108/supplement_article_06.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,1,1,沿用舊表親屬公職紀錄,,,1,0,5
+215035,臺東縣,臺東縣第1選舉區,黃治維,True,0,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:12970|086_elcand.csv:602|106_elcand.csv:597,,data/raw/cec_all_offices/106_elcand.csv:597,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215045,臺東縣,臺東縣第1選舉區,林參天,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:574|072_elcand.csv:549|086_elcand.csv:588|106_elcand.csv:592,,data/raw/cec_all_offices/106_elcand.csv:592,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215048,臺東縣,臺東縣第1選舉區,王文怡,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:606|106_elcand.csv:604,,data/raw/cec_all_offices/106_elcand.csv:604,,,,0,1,本輪公開資料支持，待全文複核,父親曾任議員,https://ctinews.com/news/items/gGaMNRE1xK,1,1,8
+215040,臺東縣,臺東縣第1選舉區,江家榛,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,配偶任縣議員,https://tw.news.yahoo.com/%E5%8F%B0%E6%9D%B1%E6%94%BF%E5%A3%87%E6%8E%A5%E7%8F%AD%E6%BD%AE-%E5%AD%90%E5%A5%B3-%E9%85%8D%E5%81%B6%E5%8F%83%E6%88%B0-201000205.html,1,1,4
+215036,臺東縣,臺東縣第1選舉區,傅文鵬,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:600,,,,,,0,,本輪未辨識出明確證據,,,0,1,2
+215039,臺東縣,臺東縣第1選舉區,王春梅,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,黃仁；配偶；立法委員,https://etaiwan.news/2026/03/06/台東囝仔王春梅｜表態參選縣議員/; data/raw/identity_recheck_20261108/edu_4b6358aa813c.html,1,1,沿用舊表親屬公職紀錄,,,1,0,7
+215041,臺東縣,臺東縣第1選舉區,吳佩珊,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215043,臺東縣,臺東縣第1選舉區,陳允萍,False,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:607|095_elcand.csv:99|106_elcand.csv:595,,data/raw/cec_all_offices/106_elcand.csv:595,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+215047,臺東縣,臺東縣第1選舉區,潘頤頻,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:3010|103_elcand.csv:2819,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+215049,臺東縣,臺東縣第1選舉區,林文隆,False,,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:583|086_elcand.csv:589,,,,,,0,,本輪未辨識出明確證據,,,0,1,2
+215051,臺東縣,臺東縣第2選舉區,張家瑋,False,,0,歷屆同姓名、性別、出生年月日,101_elcand.csv:411,,,,,,0,1,本輪公開資料支持，待全文複核,父親曾任鄉長及議員,https://www.fclnews.com/30102/,1,1,6
+215052,臺東縣,臺東縣第2選舉區,楊招信,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2879|106_elcand.csv:608,,data/raw/cec_all_offices/106_elcand.csv:608,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215053,臺東縣,臺東縣第3選舉區,許進榮,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:586|072_elcand.csv:555|086_elcand.csv:611|106_elcand.csv:611,,data/raw/cec_all_offices/106_elcand.csv:611,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215054,臺東縣,臺東縣第3選舉區,鄭銘顯,False,,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:604,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+215055,臺東縣,臺東縣第3選舉區,林東滿,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:587|072_elcand.csv:556|086_elcand.csv:613|106_elcand.csv:610,,data/raw/cec_all_offices/106_elcand.csv:610,,,,0,,本輪未辨識出明確證據,,,0,1,5
+215057,臺東縣,臺東縣第4選舉區,陳宏宗,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:589|072_elcand.csv:557|086_elcand.csv:614|106_elcand.csv:614,,data/raw/cec_all_offices/106_elcand.csv:614,0,完成兩輪姓名＋縣市／家庭與政治家族查詢，未發現可核實符合配偶／三親等及公職條件者；資料能見度有限。,https://udn.com/vote2026/story/124652/9716372; data/raw/taiwan_completion_20261108/supplement_article_06.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,2
+215056,臺東縣,臺東縣第4選舉區,潘貴蘭,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:613,,data/raw/cec_all_offices/106_elcand.csv:613,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215059,臺東縣,臺東縣第5選舉區,翁麗吟,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:560|086_elcand.csv:618|106_elcand.csv:618,,data/raw/cec_all_offices/106_elcand.csv:618,,,,0,1,本輪公開資料支持，待全文複核,配偶曾任議長,https://scdaily.com/epapers/260408/260408A.pdf#page=7,1,1,6
+215058,臺東縣,臺東縣第5選舉區,廖雙穎,False,,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:2895,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215060,臺東縣,臺東縣第6選舉區,王益凱,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,母親李數奼為前議員／前綠島鄉長。,https://reader.turnnewsapp.com/ctl/20260119/b23aa9/q1rmxziwmjywmte5x0e5xzi1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#82a132d875e840e2201a,1,1,沿用舊表親屬公職紀錄,,,1,0,7
+215061,臺東縣,臺東縣第6選舉區,謝賢裕,False,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:562|093_elcand.csv:464|101_elcand.csv:430,,https://reader.turnnewsapp.com/ctl/20260119/b23aa9/q1rmxziwmjywmte5x0e5xzi1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#82a132d875e840e2201a,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215065,花蓮縣,花蓮縣第1選舉區,林宗昆,False,,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:509|086_elcand.csv:546|106_elcand.csv:627,,,,,,0,1,本輪公開資料支持，待全文複核,父親曾任議長,https://tw.news.yahoo.com/%E8%AD%B0%E5%93%A1%E6%B8%9B5%E5%B8%AD-%E5%9C%8B%E6%B0%91%E9%BB%A8%E8%8A%B1%E8%93%AE%E6%85%98%E6%95%97-215031317.html,1,1,12
+215064,花蓮縣,花蓮縣第1選舉區,胡仁順,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2733|091_elcand.csv:2879|106_elcand.csv:635,,data/raw/cec_all_offices/106_elcand.csv:635,0,全文有「堂舅莊枝財議員」：按母親堂兄弟為五親等，超出三親等；未發現其他符合親屬。因此0不等於沒有政治人物親戚。,https://tw.news.yahoo.com/罷傅-被挖有前科-胡仁順自曝-黑歷史-不要想以此威脅我-024015319.html; data/raw/taiwan_completion_20261108/supplement_article_09.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215068,花蓮縣,花蓮縣第1選舉區,田珍綺,False,,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:2989,,,,,,0,1,本輪公開資料支持，待全文複核,叔伯曾任花蓮市長,https://hualien.fongnews.net/hualien-councilor-election-dpp-six-seats-2026/,1,1,2
+215076,花蓮縣,花蓮縣第1選舉區,蔡翼陽,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:2741|103_elcand.csv:2977,,,,,,0,1,本輪公開資料支持，待全文複核,父親曾任花蓮市長,https://www.bigmedia.com.tw/article/1784165433091,1,1,7
+215069,花蓮縣,花蓮縣第1選舉區,韓林梅,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2767|091_elcand.csv:2916|106_elcand.csv:630,,data/raw/cec_all_offices/106_elcand.csv:630,,,,0,,本輪未辨識出明確證據,,,0,1,3
+215072,花蓮縣,花蓮縣第1選舉區,莊依婕,False,,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:2994,,,,,,0,1,本輪公開資料支持，待全文複核,父親曾任縣議員,https://hualien.fongnews.net/hualien-councilor-election-dpp-six-seats-2026/,1,1,9
+215063,花蓮縣,花蓮縣第1選舉區,黃達祥,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2595|091_elcand.csv:2742|103_elcand.csv:2975,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215071,花蓮縣,花蓮縣第1選舉區,謝國榮,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:606|072_elcand.csv:504|086_elcand.csv:547|106_elcand.csv:632,,data/raw/cec_all_offices/106_elcand.csv:632,,,,0,1,本輪公開資料支持，待全文複核,女兒任市民代表,https://tw.news.yahoo.com/%E8%8A%B1%E8%93%AE%E7%B8%A3%E6%94%BF%E4%BA%8C%E4%BB%A3%E5%8F%83%E9%81%B8-%E8%94%A1%E5%95%9F%E5%A1%94%E5%AE%B6%E6%97%8F3%E4%BA%BA%E6%88%90%E5%8A%9F%E7%95%B6%E9%81%B8-071318672.html,1,1,6
+215070,花蓮縣,花蓮縣第1選舉區,徐子芳,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:554|106_elcand.csv:629,,data/raw/cec_all_offices/106_elcand.csv:629,,,,0,1,本輪公開資料支持，待全文複核,配偶曾任議長,https://www.cna.com.tw/news/aloc/202006190090.aspx,1,1,2
+215073,花蓮縣,花蓮縣第1選舉區,江躍辰,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215075,花蓮縣,花蓮縣第1選舉區,傅國淵,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2763|086_elcand.csv:561|106_elcand.csv:626,,data/raw/cec_all_offices/106_elcand.csv:626,0,全文父親伐木工人，未發現符合親屬；不因與傅崐萁同姓或一同出現而合併。,https://www.villanews.tw/political-news/wei-hua-lian-guan-guang-er-you-xian-yi-yuan-fu-guo-yuan-wei-hua-lian-da-li-xing-xiao; data/raw/taiwan_completion_20261108/supplement_article_08.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215066,花蓮縣,花蓮縣第1選舉區,謝豪杰,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:2918|101_elcand.csv:444,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215062,花蓮縣,花蓮縣第1選舉區,許願神,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2731|091_elcand.csv:2881|095_elcand.csv:230|103_elcand.csv:2980|114_elcand.csv:26,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215074,花蓮縣,花蓮縣第1選舉區,陳財能,False,,0,歷屆同姓名、性別、出生年月日,051_elcand.csv:53|061_elcand.csv:267|106_elcand.csv:638,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215067,花蓮縣,花蓮縣第1選舉區,洪士閔,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2732|086_elcand.csv:557|106_elcand.csv:628,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+215077,花蓮縣,花蓮縣第2選舉區,鄭寶秀,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2682|086_elcand.csv:565|106_elcand.csv:637,,data/raw/cec_all_offices/106_elcand.csv:637,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215078,花蓮縣,花蓮縣第2選舉區,張美華,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2738|091_elcand.csv:2883|103_elcand.csv:3036,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+215079,花蓮縣,花蓮縣第3選舉區,姜景文,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:2766|103_elcand.csv:3038,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215085,花蓮縣,花蓮縣第3選舉區,徐雪玉,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:619|072_elcand.csv:528|086_elcand.csv:579|106_elcand.csv:641,,data/raw/cec_all_offices/106_elcand.csv:641,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,14
+215084,花蓮縣,花蓮縣第3選舉區,陳思伃,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215092,花蓮縣,花蓮縣第3選舉區,彭建華,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2748|091_elcand.csv:2891|103_elcand.csv:3046,,,,,,0,,本輪未辨識出明確證據,,,0,1,1
+215088,花蓮縣,花蓮縣第3選舉區,吳建志,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:616|072_elcand.csv:526|086_elcand.csv:569|106_elcand.csv:642,,data/raw/cec_all_offices/106_elcand.csv:642,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215080,花蓮縣,花蓮縣第3選舉區,鄭乾龍,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:625|072_elcand.csv:522|093_elcand.csv:423|106_elcand.csv:649,,data/raw/cec_all_offices/106_elcand.csv:649,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215089,花蓮縣,花蓮縣第3選舉區,林則葹,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:639,,data/raw/cec_all_offices/106_elcand.csv:639,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215087,花蓮縣,花蓮縣第3選舉區,張宸瑋,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親曾任議長,https://www.ftvnews.com.tw/news/detail/2026C18N08M1,1,1,2
+215086,花蓮縣,花蓮縣第3選舉區,蘇文將,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2614|091_elcand.csv:2768|103_elcand.csv:3042,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215083,花蓮縣,花蓮縣第3選舉區,劉靜文,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2613|091_elcand.csv:2764|103_elcand.csv:3039,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+215091,花蓮縣,花蓮縣第3選舉區,蔡文隆,False,,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:12732|091_elcand.csv:2889|106_elcand.csv:647,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+215082,花蓮縣,花蓮縣第3選舉區,孟繁嘉,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215090,花蓮縣,花蓮縣第3選舉區,黃宣寓,False,,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:372|091_elcand.csv:2888,,,,,,0,,本輪未辨識出明確證據,,,0,1,1
+215081,花蓮縣,花蓮縣第3選舉區,楊悟空,False,,0,同名同性同出生年，歷屆同區或參選紀錄支持（推定）,118_elcand.csv:103|121_elcand.csv:13|124_elcand.csv:153,,,,,,1,,本輪未辨識出明確證據,,,0,1,7
+215094,花蓮縣,花蓮縣第4選舉區,黃玲蘭,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:434|078_elcand.csv:394|086_elcand.csv:583|106_elcand.csv:655,,data/raw/cec_all_offices/106_elcand.csv:655,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215097,花蓮縣,花蓮縣第4選舉區,鍾素政,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2662|106_elcand.csv:656,,data/raw/cec_all_offices/106_elcand.csv:656,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215093,花蓮縣,花蓮縣第4選舉區,詹金富,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2719|091_elcand.csv:2853|106_elcand.csv:657,,data/raw/cec_all_offices/106_elcand.csv:657,,,,0,,本輪未辨識出明確證據,,,0,1,7
+215095,花蓮縣,花蓮縣第4選舉區,林宏熙,False,,1,同名同性者出生年均不同，推定首次,,,,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215096,花蓮縣,花蓮縣第4選舉區,吳新文,False,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:2754|103_elcand.csv:3014,,data/raw/cec_all_offices/103_elcand.csv; CSV row 3014,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214680,苗栗縣,苗栗縣第1選舉區,彭晧宇,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,舅舅韓茂賢為前議員，三親等。,https://udn.com/news/story/124652/9678172?from=udn-catelistnews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#10ed0e10bbbb262670e7,1,1,沿用舊表親屬公職紀錄,,,1,0,4
+214675,苗栗縣,苗栗縣第1選舉區,楊明燁,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:74|106_elcand.csv:184,,data/raw/cec_all_offices/106_elcand.csv:184,,,,0,1,本輪公開資料支持，待全文複核,母親曾任苗栗市長,https://tw.news.yahoo.com/%E9%82%B1%E9%8E%AE%E8%BB%8D%E6%88%90%E5%8A%9F%E6%8F%9B%E8%B7%91%E9%81%93-%E5%BB%B6%E4%BC%B8%E6%88%B0%E9%96%8B%E6%89%93-%E5%B8%82%E9%95%B7%E8%A3%9C%E9%81%B8%E5%A4%9A%E4%BD%8D%E6%B0%91%E4%BB%A3%E8%A1%A8%E6%85%8B-045620097.html,1,1,6
+214671,苗栗縣,苗栗縣第1選舉區,許櫻萍,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:68|086_elcand.csv:86|106_elcand.csv:172,,data/raw/cec_all_offices/106_elcand.csv:172,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+214673,苗栗縣,苗栗縣第1選舉區,徐筱菁,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:323|086_elcand.csv:84|106_elcand.csv:178,,data/raw/cec_all_offices/106_elcand.csv:178,1,祖父曾任頭屋村長（二親等）、伯父曾當選六屆鄉民代表（三親等）；文中未具名，保留此限制。父親曾參選不單獨算G6正碼。,https://video.udn.com/news/1169666; data/raw/taiwan_completion_20261108/supplement_article_02.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,0,1,沿用舊表親屬公職紀錄,,,1,0,11
+214670,苗栗縣,苗栗縣第1選舉區,呂晟,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,3
+214672,苗栗縣,苗栗縣第1選舉區,曾美露,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:86|078_elcand.csv:33|093_elcand.csv:63|106_elcand.csv:170,,data/raw/cec_all_offices/106_elcand.csv:170,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214679,苗栗縣,苗栗縣第1選舉區,孫素娥,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:192|072_elcand.csv:70|086_elcand.csv:82|106_elcand.csv:174,,data/raw/cec_all_offices/106_elcand.csv:174,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214678,苗栗縣,苗栗縣第1選舉區,湯維岳,False,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:202|072_elcand.csv:66|086_elcand.csv:87|106_elcand.csv:171,,https://udn.com/news/story/124652/9678172?from=udn-catelistnews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#10ed0e10bbbb262670e7,1,配偶湯劉秀美曾任議員，全文明載；不以非法律配偶單獨推定。,https://udn.com/news/story/124652/9678172?from=udn-catelistnews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#10ed0e10bbbb262670e7,0,1,沿用舊表親屬公職紀錄,,,1,0,8
+214682,苗栗縣,苗栗縣第1選舉區,鄭碧玉,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:200|072_elcand.csv:61|086_elcand.csv:77|106_elcand.csv:179,,data/raw/cec_all_offices/106_elcand.csv:179,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214683,苗栗縣,苗栗縣第1選舉區,黃萬盛,False,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:182,,https://udn.com/news/story/124652/9678172?from=udn-catelistnews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#10ed0e10bbbb262670e7,,,,0,,本輪未辨識出明確證據,,,0,1,6
+214669,苗栗縣,苗栗縣第1選舉區,彭賢淳,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,3
+214676,苗栗縣,苗栗縣第1選舉區,巫召清,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214677,苗栗縣,苗栗縣第1選舉區,張志宇,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:64|086_elcand.csv:80|106_elcand.csv:173,,data/raw/cec_all_offices/106_elcand.csv:173,,,,0,1,本輪公開資料支持，待全文複核,父親曾任縣議員,https://election.ltn.com.tw/2018/news/MiaoliOverview/paper/1224208,1,1,12
+214681,苗栗縣,苗栗縣第1選舉區,林志豪,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:175,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214674,苗栗縣,苗栗縣第1選舉區,魏漢相,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,1
+214684,苗栗縣,苗栗縣第2選舉區,黎尚安,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:185,,data/raw/cec_all_offices/106_elcand.csv:185,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214685,苗栗縣,苗栗縣第2選舉區,羅貴星,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:72|086_elcand.csv:92|095_elcand.csv:117|106_elcand.csv:189,,data/raw/cec_all_offices/106_elcand.csv:189,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214686,苗栗縣,苗栗縣第2選舉區,謝昌年,False,0,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:37|093_elcand.csv:64|101_elcand.csv:107,,https://udn.com/news/story/124652/9735364?from=udn-referralnews_ch2artbottom; data/raw/national_gap_restore_20261108/source_bodies.jsonl#b4cc8354ded3da55684c,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214687,苗栗縣,苗栗縣第3選舉區,翁杰,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:196,,data/raw/cec_all_offices/106_elcand.csv:196,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214689,苗栗縣,苗栗縣第3選舉區,徐瑞轅,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,父親徐永煌為現任議員。,https://udn.com/news/story/7324/9688113; data/raw/national_gap_restore_20261108/source_bodies.jsonl#6d78165ea70db1034399,1,1,沿用舊表親屬公職紀錄,,,1,0,6
+214692,苗栗縣,苗栗縣第3選舉區,陳薈茗,False,0,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:8087|093_elcand.csv:41,,https://www.pridewatch.tw/candidate/chenhuiminghub; data/raw/national_gap_restore_20261108/source_bodies.jsonl#84077098e00177617389,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214693,苗栗縣,苗栗縣第3選舉區,周玉滿,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:100|072_elcand.csv:80|093_elcand.csv:48|106_elcand.csv:195,,data/raw/cec_all_offices/106_elcand.csv:195,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214690,苗栗縣,苗栗縣第3選舉區,郭汶沂,False,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:270|103_elcand.csv:600,,https://udn.com/news/amp/story/124652/9293813; data/raw/national_gap_restore_20261108/source_bodies.jsonl#d3d8e9649fff768ea94c,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214691,苗栗縣,苗栗縣第3選舉區,杜文卿,False,0,0,歷屆同姓名、性別、出生年月日,045_elcand.csv:148|052_elcand.csv:104|061_elcand.csv:198|078_elcand.csv:45|093_elcand.csv:47|101_elcand.csv:90,,https://zh.wikipedia.org/w/index.php?oldid=91197134,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+214688,苗栗縣,苗栗縣第3選舉區,王建鑫,False,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:269|103_elcand.csv:609,,https://udn.com/news/story/7324/9688113; data/raw/national_gap_restore_20261108/source_bodies.jsonl#6d78165ea70db1034399,1,父親王獻榮曾任苑港里長。,https://udn.com/news/story/7324/9688113; data/raw/national_gap_restore_20261108/source_bodies.jsonl#6d78165ea70db1034399,0,,舊證據僅里長，依新定義排除，其他親屬待核,,,,1,4
+214698,苗栗縣,苗栗縣第4選舉區,李文斌,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:227|072_elcand.csv:99|086_elcand.csv:108|106_elcand.csv:198,,data/raw/cec_all_offices/106_elcand.csv:198,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,12
+214699,苗栗縣,苗栗縣第4選舉區,邱毓興,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:199,,data/raw/cec_all_offices/106_elcand.csv:199,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214703,苗栗縣,苗栗縣第4選舉區,張佳玲,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:361|086_elcand.csv:118|106_elcand.csv:202,,data/raw/cec_all_offices/106_elcand.csv:202,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214697,苗栗縣,苗栗縣第4選舉區,吳亭亭,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:203,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214705,苗栗縣,苗栗縣第4選舉區,蔡君婷,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,5
+214695,苗栗縣,苗栗縣第4選舉區,鄭秋風,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:221|072_elcand.csv:97|086_elcand.csv:109|106_elcand.csv:209,,data/raw/cec_all_offices/106_elcand.csv:209,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214704,苗栗縣,苗栗縣第4選舉區,陳碧華,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:229|072_elcand.csv:98|086_elcand.csv:106|106_elcand.csv:205,,data/raw/cec_all_offices/106_elcand.csv:205,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214696,苗栗縣,苗栗縣第4選舉區,林寶珠,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:219|072_elcand.csv:85|086_elcand.csv:104|106_elcand.csv:201,,data/raw/cec_all_offices/106_elcand.csv:201,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214702,苗栗縣,苗栗縣第4選舉區,廖秀紅,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:115|106_elcand.csv:211,,data/raw/cec_all_offices/106_elcand.csv:211,,,,0,1,本輪公開資料支持，待全文複核,配偶曾任縣議員,https://www.knews.com.tw/news/DCFB6FC7356542B1D1E6B3D39EF82B66,1,1,10
+214694,苗栗縣,苗栗縣第4選舉區,廖英利,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:114|072_elcand.csv:92|086_elcand.csv:110|106_elcand.csv:207,,data/raw/cec_all_offices/106_elcand.csv:207,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214700,苗栗縣,苗栗縣第4選舉區,吳翌立,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:213,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214701,苗栗縣,苗栗縣第4選舉區,謝美香,False,,0,歷屆同姓名、性別、出生年月日,090_elcand.csv:551|112_elcand.csv:1036,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214717,苗栗縣,苗栗縣第5選舉區,張淑芬,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:106|086_elcand.csv:126|106_elcand.csv:219,,data/raw/cec_all_offices/106_elcand.csv:219,1,配偶游忠鈿為前議長。,https://udn.com/news/story/124652/9692688; data/raw/national_gap_restore_20261108/source_bodies.jsonl#785b0e011f5ed7018a4c,0,1,沿用舊表親屬公職紀錄,,,1,0,12
+214711,苗栗縣,苗栗縣第5選舉區,陳光軒,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:104|086_elcand.csv:119|106_elcand.csv:215,,data/raw/cec_all_offices/106_elcand.csv:215,0,兩輪搜尋未發現符合親屬；「謝長廷子弟兵」為政治關係，不是親子。,https://www.cna.com.tw/news/aloc/202404160245.aspx; data/raw/taiwan_completion_20261108/supplement_article_03.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214706,苗栗縣,苗栗縣第5選舉區,彭茜柔,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,2
+214716,苗栗縣,苗栗縣第5選舉區,陳詩弦,False,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:451|091_elcand.csv:467|106_elcand.csv:227,,data/raw/cec_all_offices/106_elcand.csv:227,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://zh.wikipedia.org/wiki/%E9%99%B3%E8%A9%A9%E5%BC%A6; data/raw/national_gap_restore_20261108/source_bodies.jsonl#1844b78b4658b1f6f008,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,4
+214709,苗栗縣,苗栗縣第5選舉區,蕭詠萱,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:224,,data/raw/cec_all_offices/106_elcand.csv:224,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+214712,苗栗縣,苗栗縣第5選舉區,鄭聚然,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:125|106_elcand.csv:232,,data/raw/cec_all_offices/106_elcand.csv:232,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214708,苗栗縣,苗栗縣第5選舉區,陳永賢,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:235|072_elcand.csv:101|093_elcand.csv:54|106_elcand.csv:223,,data/raw/cec_all_offices/106_elcand.csv:223,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+214714,苗栗縣,苗栗縣第5選舉區,黎煥強,False,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:445|086_elcand.csv:124|101_elcand.csv:97,,https://udn.com/news/story/124652/9692688; data/raw/national_gap_restore_20261108/source_bodies.jsonl#785b0e011f5ed7018a4c,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214713,苗栗縣,苗栗縣第5選舉區,林志學,False,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:218,,https://udn.com/news/story/124652/9692688; data/raw/national_gap_restore_20261108/source_bodies.jsonl#785b0e011f5ed7018a4c,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://ipdb.tw/candidates/cmu3ox40300c0hvcn3ohkvzn6; data/raw/national_gap_restore_20261108/source_bodies.jsonl#842db956de84e1fdd34f,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214707,苗栗縣,苗栗縣第5選舉區,鍾孟儒,False,0,0,歷屆同姓名、性別、出生年月日,112_elcand.csv:1132,,https://udn.com/news/story/124652/9692688; data/raw/national_gap_restore_20261108/source_bodies.jsonl#785b0e011f5ed7018a4c,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214715,苗栗縣,苗栗縣第5選舉區,温俊勇,True,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:393|095_elcand.csv:43|106_elcand.csv:221,,data/raw/cec_all_offices/106_elcand.csv:221,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214710,苗栗縣,苗栗縣第5選舉區,古益弦,False,,0,歷屆同姓名、性別、出生年月日,112_elcand.csv:1120,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214719,苗栗縣,苗栗縣第6選舉區,盛瑛,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:233,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214718,苗栗縣,苗栗縣第6選舉區,楊恭林,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:245|072_elcand.csv:113|086_elcand.csv:137|106_elcand.csv:235,,data/raw/cec_all_offices/106_elcand.csv:235,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214720,苗栗縣,苗栗縣第6選舉區,詹錦章,False,,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:8360|093_elcand.csv:59|101_elcand.csv:100,,,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://elections.olc.tw/candidates/view/19f3b211-ac26-44f1-b97a-af1519c75f75; data/raw/national_gap_restore_20261108/source_bodies.jsonl#2b24bf4290a46b787636,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214513,連江縣,連江縣第1選舉區,曹以標,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:832|072_elcand.csv:792|086_elcand.csv:869|106_elcand.csv:5,,data/raw/cec_all_offices/106_elcand.csv:5,0,兩輪搜尋未見具體符合親屬；曹氏宗親及同姓同議會不足證明三親等。,https://www.matsu-news.gov.tw/news/article/36412; data/raw/taiwan_completion_20261108/supplement_article_10.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+214514,連江縣,連江縣第1選舉區,林明揚,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:794|086_elcand.csv:870|106_elcand.csv:7,,data/raw/cec_all_offices/106_elcand.csv:7,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+214509,連江縣,連江縣第1選舉區,曹丞君,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:827|072_elcand.csv:796|086_elcand.csv:866|106_elcand.csv:2,,data/raw/cec_all_offices/106_elcand.csv:2,0,兩輪搜尋未見具體符合親屬；曹氏宗親及同姓同議會不足證明三親等。,https://www.mtcc.gov.tw/ch/content/7229?mcid=108563; data/raw/taiwan_completion_20261108/supplement_article_11.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+214512,連江縣,連江縣第1選舉區,林惠萍,False,,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:830|072_elcand.csv:793|086_elcand.csv:867|106_elcand.csv:6,,,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214515,連江縣,連江縣第1選舉區,曹爾章,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:829|072_elcand.csv:797|086_elcand.csv:865|106_elcand.csv:1,,data/raw/cec_all_offices/106_elcand.csv:1,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214511,連江縣,連江縣第1選舉區,陳書建,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:831|072_elcand.csv:795|086_elcand.csv:868|106_elcand.csv:4,,data/raw/cec_all_offices/106_elcand.csv:4,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214510,連江縣,連江縣第1選舉區,吳軾子,False,,0,同名同性同出生年，歷屆同區或參選紀錄支持（推定）,037_elcand.csv:74|124_elcand.csv:165,,,,,,1,,本輪未辨識出明確證據,,,0,1,1
+214518,連江縣,連江縣第2選舉區,謝秉軒,False,1,1,首次參選任何民選公職,,,https://www.beigan.gov.tw/Chhtml/Detail/2219?mcid=113322,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214517,連江縣,連江縣第2選舉區,周瑞國,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:465|072_elcand.csv:800|086_elcand.csv:873|106_elcand.csv:9,,data/raw/cec_all_offices/106_elcand.csv:9,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214516,連江縣,連江縣第2選舉區,陳玉發,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:871|106_elcand.csv:11,,data/raw/cec_all_offices/106_elcand.csv:11,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214519,連江縣,連江縣第3選舉區,陳貽斌,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:802|086_elcand.csv:874|106_elcand.csv:13,,data/raw/cec_all_offices/106_elcand.csv:13,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214520,連江縣,連江縣第3選舉區,王孝榛,False,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:875,,https://www.mtcc.gov.tw/ch/Detail/7168?mcid=113316&webaid=; data/raw/national_gap_restore_20261108/source_bodies.jsonl#c18ac5c1cf06cfa531d9,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214522,連江縣,連江縣第4選舉區,林德建,False,0,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:470|093_elcand.csv:523|101_elcand.csv:6,,data/raw/career_expansion_20261019/0f6cb8fb7434f0306954.source; 人物頁過往民選職務／參選段落,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214521,連江縣,連江縣第4選舉區,馮印才,False,,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:804|106_elcand.csv:14,,,1,胞弟馮印樂曾任東引鄉長，非只本次參選。,https://www.dongyin.gov.tw/chhtml/Detail/2618?mcid=113319; data/raw/national_gap_restore_20261108/source_bodies.jsonl#499dd71f257b5059f4bb,0,1,沿用舊表親屬公職紀錄,,,1,0,4
+214534,金門縣,金門縣第1選舉區,董森堡,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:841|106_elcand.csv:30,,data/raw/cec_all_offices/106_elcand.csv:30,0,中央社全文祖父及父母賣魚，本輪未發現符合親屬。,https://www.cna.com.tw/news/aloc/202201300037.aspx; data/raw/taiwan_completion_20261108/supplement_article_12.txt; data/raw/taiwan_completion_20261108/G6_adjudications.json,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214535,金門縣,金門縣第1選舉區,董家瑋,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214526,金門縣,金門縣第1選舉區,蔡其雍,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:20,,data/raw/cec_all_offices/106_elcand.csv:20,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214537,金門縣,金門縣第1選舉區,莊勝騏,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,胞兄莊振源曾任鄉代會主席。,https://udn.com/vote2026/story/7325/9730479; data/raw/national_gap_restore_20261108/source_bodies.jsonl#fd17c3ffb62cc08a36db,1,1,沿用舊表親屬公職紀錄,,,1,0,3
+214525,金門縣,金門縣第1選舉區,許大鴻,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:28,,data/raw/cec_all_offices/106_elcand.csv:28,,,,0,1,本輪公開資料支持，待全文複核,父親曾任議員,https://www.cna.com.tw/news/aloc/202211260334.aspx,1,1,7
+214524,金門縣,金門縣第1選舉區,許玉仙,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,胞妹許玉昭為議員；丈夫衛生所主任為常任醫療職，不獨立作依據。,https://udn.com/vote2026/story/7325/9730479; data/raw/national_gap_restore_20261108/source_bodies.jsonl#fd17c3ffb62cc08a36db,1,1,沿用舊表親屬公職紀錄,,,1,0,3
+214523,金門縣,金門縣第1選舉區,唐麗輝,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:807|072_elcand.csv:771|086_elcand.csv:844|106_elcand.csv:26,,data/raw/cec_all_offices/106_elcand.csv:26,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,11
+214539,金門縣,金門縣第1選舉區,陳泱瑚,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:23,,data/raw/cec_all_offices/106_elcand.csv:23,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+214531,金門縣,金門縣第1選舉區,洪允典,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:811|072_elcand.csv:769|086_elcand.csv:842|106_elcand.csv:24,,data/raw/cec_all_offices/106_elcand.csv:24,0,兩輪姓名＋金門家族查詢未見可核實符合親屬；其他候選人父親洪成發不可錯置給本候選人。,data/raw/taiwan_completion_20261108/G6_adjudications.json,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214530,金門縣,金門縣第1選舉區,楊霈璿,False,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:846|106_elcand.csv:19,,https://udn.com/news/story/124652/9538743?from=udn-referralnews_ch2artbottom; data/raw/national_gap_restore_20261108/source_bodies.jsonl#75b4ccc19bd5d165ccc6,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214527,金門縣,金門縣第1選舉區,尚文凱,False,,0,歷屆同姓名、性別、出生年月日,114_elcand.csv:172,,,,,,0,1,本輪公開資料支持，待全文複核,配偶任副議長,https://www.youtube.com/watch?v=zSqH5kRwbwg,1,1,11
+214541,金門縣,金門縣第1選舉區,楊忠俊,False,0,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:455|093_elcand.csv:510|101_elcand.csv:15,,https://udn.com/news/story/124652/9732965; data/raw/national_gap_restore_20261108/source_bodies.jsonl#5880f6e6850cd22fceae,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214538,金門縣,金門縣第1選舉區,李慧艷,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,父親李養生為縣議員。,https://udn.com/news/story/124652/9732965; data/raw/national_gap_restore_20261108/source_bodies.jsonl#5880f6e6850cd22fceae,1,1,沿用舊表親屬公職紀錄,,,1,0,4
+214533,金門縣,金門縣第1選舉區,倪于媃,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:3020|091_elcand.csv:3191|103_elcand.csv:46,,,,,,0,,本輪未辨識出明確證據,,,0,1,5
+214529,金門縣,金門縣第1選舉區,黃世丞,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,6
+214540,金門縣,金門縣第1選舉區,戴德滿,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,3
+214536,金門縣,金門縣第1選舉區,陳子芸,False,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:3186|103_elcand.csv:41,,https://udn.com/news/story/124652/9732965; data/raw/national_gap_restore_20261108/source_bodies.jsonl#5880f6e6850cd22fceae,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+214532,金門縣,金門縣第1選舉區,林鑫一,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,6
+214528,金門縣,金門縣第1選舉區,傅蒼松,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214549,金門縣,金門縣第2選舉區,陳麒翔,False,1,1,首次參選任何民選公職,,,https://udn.com/vote2026/story/7325/9730479; data/raw/national_gap_restore_20261108/source_bodies.jsonl#fd17c3ffb62cc08a36db,1,陳福海（父親）：金門縣長,https://udn.com/news/story/124652/9730479,0,1,沿用舊表親屬公職紀錄,,,1,0,10
+214543,金門縣,金門縣第2選舉區,李文益,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214548,金門縣,金門縣第2選舉區,陳錦偉,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:32,,data/raw/cec_all_offices/106_elcand.csv:32,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214551,金門縣,金門縣第2選舉區,王國代,True,0,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:506|106_elcand.csv:36,,data/raw/cec_all_offices/106_elcand.csv:36,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214552,金門縣,金門縣第2選舉區,楊育菡,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:38,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214544,金門縣,金門縣第2選舉區,周子傑,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:821|072_elcand.csv:775|086_elcand.csv:858|106_elcand.csv:39,,data/raw/cec_all_offices/106_elcand.csv:39,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214542,金門縣,金門縣第2選舉區,蔡水游,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:826|072_elcand.csv:780|086_elcand.csv:854|106_elcand.csv:41,,data/raw/cec_all_offices/106_elcand.csv:41,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214547,金門縣,金門縣第2選舉區,王秀玉,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:3075|086_elcand.csv:855|106_elcand.csv:40,,data/raw/cec_all_offices/106_elcand.csv:40,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214546,金門縣,金門縣第2選舉區,吳佩雯,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:43,,data/raw/cec_all_offices/106_elcand.csv:43,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214545,金門縣,金門縣第2選舉區,黃萱萱,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,配偶曾任議員,https://tw.news.yahoo.com/%E9%87%91%E9%96%80%E8%AD%B0%E5%93%A1%E7%AC%AC%E4%BA%8C%E9%81%B8%E5%8D%80-%E9%BB%91%E9%A6%AC%E8%80%81%E5%B0%8711%E6%90%B67-201000177.html,1,1,5
+214550,金門縣,金門縣第2選舉區,李應文,False,,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:820|072_elcand.csv:779|086_elcand.csv:856|099_elcand.csv:4,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214556,金門縣,金門縣第3選舉區,洪毓壕,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親任議員,https://www.kinmen.gov.tw/News_Content2.aspx?n=98E3CA7358C89100&s=6DD454A1C3EF89F7&sms=BF7D6D478B935644,1,1,2
+214555,金門縣,金門縣第3選舉區,洪若珊,False,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:3048|093_elcand.csv:516|101_elcand.csv:16,,https://reader.turnnewsapp.com/ctl/20260715/b19aa9/q1rmxziwmjywnze1x0e5xzi1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#83d768afa7bffe2f4860,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214554,金門縣,金門縣第3選舉區,洪長享,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,8
+214553,金門縣,金門縣第3選舉區,洪和興,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,7
+214861,雲林縣,雲林縣第1選舉區,陳芳盈,True,0,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:395,,data/raw/cec_all_offices/106_elcand.csv:395,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+214852,雲林縣,雲林縣第1選舉區,黃勝志,True,0,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:10492|106_elcand.csv:396,,data/raw/cec_all_offices/106_elcand.csv:396,,,,0,,本輪未辨識出明確證據,,,0,1,1
+214860,雲林縣,雲林縣第1選舉區,林岳璋,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:267|086_elcand.csv:285|106_elcand.csv:389,,data/raw/cec_all_offices/106_elcand.csv:389,,,,0,,本輪未辨識出明確證據,,,0,1,1
+214863,雲林縣,雲林縣第1選舉區,林靖冠,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:385,,,1,父親林勝雄曾任縣議員；姊姊只黨職不獨立作依據。,https://udn.com/news/story/124652/9454081; data/raw/national_gap_restore_20261108/source_bodies.jsonl#395cf4cd2005df37d31f,0,1,沿用舊表親屬公職紀錄,,,1,0,10
+214867,雲林縣,雲林縣第1選舉區,江文登,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:394|072_elcand.csv:271|086_elcand.csv:292|106_elcand.csv:386,,data/raw/cec_all_offices/106_elcand.csv:386,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214854,雲林縣,雲林縣第1選舉區,陳永修,True,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:1562|106_elcand.csv:384,,data/raw/cec_all_offices/106_elcand.csv:384,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214865,雲林縣,雲林縣第1選舉區,林群力,False,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:1410|103_elcand.csv:1769,,https://tw.news.yahoo.com/%E9%9B%B2%E6%9E%97%E7%B8%A3%E9%95%B7-%E7%B8%A3%E8%AD%B0%E5%93%A1%E7%B4%AF%E8%A8%8868%E4%BA%BA%E5%8F%83%E6%88%B0-%E5%8A%89%E5%BB%BA%E5%9C%8B%E6%98%8E%E6%97%A9%E7%99%BB%E8%A8%98-131121820.html; data/raw/national_gap_restore_20261108/source_bodies.jsonl#e751a4ec717b58fd88c1,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214857,雲林縣,雲林縣第1選舉區,鍾明馨,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:248|072_elcand.csv:259|086_elcand.csv:288|106_elcand.csv:399,,data/raw/cec_all_offices/106_elcand.csv:399,,,,0,,本輪未辨識出明確證據,,,0,1,6
+214853,雲林縣,雲林縣第1選舉區,曾博鴻,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1521|091_elcand.csv:1566|106_elcand.csv:400,,data/raw/cec_all_offices/106_elcand.csv:400,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214856,雲林縣,雲林縣第1選舉區,邱世文,False,,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:251|072_elcand.csv:268|086_elcand.csv:279|101_elcand.csv:240,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214866,雲林縣,雲林縣第1選舉區,廖郁賢,False,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:277|106_elcand.csv:391,,data/raw/cec_all_offices/106_elcand.csv:391,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214868,雲林縣,雲林縣第1選舉區,廖昶淳,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,1
+214864,雲林縣,雲林縣第1選舉區,王竣毅,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親任縣議員,https://2udn.com/78720/,1,1,2
+214869,雲林縣,雲林縣第1選舉區,許百芳,False,,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:200|091_elcand.csv:1352|101_elcand.csv:219,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214862,雲林縣,雲林縣第1選舉區,張光儀,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:388,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214859,雲林縣,雲林縣第1選舉區,賴瑪玲,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1523|091_elcand.csv:1563|103_elcand.csv:1636,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214858,雲林縣,雲林縣第1選舉區,楊朝祈,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,1
+214855,雲林縣,雲林縣第1選舉區,黃釋瑩,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214876,雲林縣,雲林縣第2選舉區,張庭綺,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:296|106_elcand.csv:404,,data/raw/cec_all_offices/106_elcand.csv:404,,,,0,,本輪未辨識出明確證據,,,0,1,9
+214872,雲林縣,雲林縣第2選舉區,高明達,False,,0,歷屆同姓名、性別、出生年月日,101_elcand.csv:223,,,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://xn--2lw665d.tw/politician/de524b82-deef-4981-8103-3215bc83c9a6; data/raw/national_gap_restore_20261108/source_bodies.jsonl#38e445715aa56ccb171b,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,7
+214878,雲林縣,雲林縣第2選舉區,王秋足,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:403|072_elcand.csv:283|086_elcand.csv:302|106_elcand.csv:410,,data/raw/cec_all_offices/106_elcand.csv:410,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214874,雲林縣,雲林縣第2選舉區,賴明源,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:281|086_elcand.csv:298|106_elcand.csv:411,,data/raw/cec_all_offices/106_elcand.csv:411,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214873,雲林縣,雲林縣第2選舉區,林森寳,False,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1527|093_elcand.csv:227|101_elcand.csv:235,,https://tw.news.yahoo.com/%E9%9B%B2%E6%9E%97%E7%B8%A3%E9%95%B7-%E7%B8%A3%E8%AD%B0%E5%93%A1%E7%B4%AF%E8%A8%8868%E4%BA%BA%E5%8F%83%E6%88%B0-%E5%8A%89%E5%BB%BA%E5%9C%8B%E6%98%8E%E6%97%A9%E7%99%BB%E8%A8%98-131121820.html; data/raw/national_gap_restore_20261108/source_bodies.jsonl#e751a4ec717b58fd88c1,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+214877,雲林縣,雲林縣第2選舉區,洪惠玲,False,,0,同名同性同出生年，歷屆同區或參選紀錄支持（推定）,025_elcand.csv:894,,,,,,1,1,本輪公開資料支持，待全文複核,配偶任縣議員,https://www.yunlin.gov.tw/News_Content.aspx?n=1244&s=419329,1,1,4
+214875,雲林縣,雲林縣第2選舉區,黃景鴻,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:1482|103_elcand.csv:1653,,,,,,0,,本輪未辨識出明確證據,,,0,1,5
+214870,雲林縣,雲林縣第2選舉區,陳麗蘭,False,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:1570|103_elcand.csv:1656,,https://org-today.line-apps.com/tw/v3/article/Ggwr37L; data/raw/national_gap_restore_20261108/source_bodies.jsonl#ca9f4e5d5d65070bc94b,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214871,雲林縣,雲林縣第2選舉區,吳延豐,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,2
+214879,雲林縣,雲林縣第3選舉區,黃美瑤,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:307|106_elcand.csv:419,,data/raw/cec_all_offices/106_elcand.csv:419,,,,0,1,本輪公開資料支持，待全文複核,姊姊曾任縣議員,https://tw.news.yahoo.com/%E7%84%A1%E9%BB%A8%E7%B1%8D%E8%AD%B0%E5%93%A1%E9%BB%83%E7%BE%8E%E7%91%A4%E5%8F%83%E9%81%B8%E8%99%8E%E5%B0%BE%E9%8E%AE%E9%95%B7%E8%A3%9C%E9%81%B8-131622641.html,1,1,6
+214882,雲林縣,雲林縣第3選舉區,李明明,False,,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:248|101_elcand.csv:259,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214889,雲林縣,雲林縣第3選舉區,林文彬,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:231|078_elcand.csv:176|086_elcand.csv:313|106_elcand.csv:416,,data/raw/cec_all_offices/106_elcand.csv:416,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214885,雲林縣,雲林縣第3選舉區,沈昱霆,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,父親沈宗隆為前議長。,https://org-today.line-apps.com/tw/v3/article/Ggwr37L; data/raw/national_gap_restore_20261108/source_bodies.jsonl#ca9f4e5d5d65070bc94b,1,1,沿用舊表親屬公職紀錄,,,1,0,11
+214887,雲林縣,雲林縣第3選舉區,陳乙辰,True,0,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:294|086_elcand.csv:303|106_elcand.csv:413,,data/raw/cec_all_offices/106_elcand.csv:413,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214886,雲林縣,雲林縣第3選舉區,王鈺齊,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:308|106_elcand.csv:414,,data/raw/cec_all_offices/106_elcand.csv:414,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214888,雲林縣,雲林縣第3選舉區,黃凱,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:417|072_elcand.csv:285|086_elcand.csv:304|106_elcand.csv:423,,data/raw/cec_all_offices/106_elcand.csv:423,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214880,雲林縣,雲林縣第3選舉區,蔡明水,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:235|078_elcand.csv:181|086_elcand.csv:309|106_elcand.csv:417,,data/raw/cec_all_offices/106_elcand.csv:417,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://cypriq.olc.tw/persons/2244.html; data/raw/national_gap_restore_20261108/source_bodies.jsonl#d97cfcbd556d0d523c36,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214881,雲林縣,雲林縣第3選舉區,陳俊龍,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:415|072_elcand.csv:298|086_elcand.csv:317|106_elcand.csv:424|114_elcand.csv:289,,data/raw/cec_all_offices/106_elcand.csv:424,,,,0,1,本輪公開資料支持，待全文複核,父親曾任議長,https://www.cna.com.tw/news/aipl/202311150105.aspx,1,1,9
+214884,雲林縣,雲林縣第3選舉區,張維心,True,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:1656|106_elcand.csv:422,,data/raw/cec_all_offices/106_elcand.csv:422,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214883,雲林縣,雲林縣第3選舉區,魏順興,False,,0,歷屆同姓名、性別、出生年月日,106_elcand.csv:421,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214892,雲林縣,雲林縣第4選舉區,李明哲,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:429|072_elcand.csv:309|086_elcand.csv:330|106_elcand.csv:433,,data/raw/cec_all_offices/106_elcand.csv:433,,,,0,1,本輪公開資料支持，待全文複核,父親及胞姊曾任縣議員,https://www.crntt.tw/doc/docDetailCreate.jsp?coluid=46&docid=160294940&kindid=0,1,1,13
+214898,雲林縣,雲林縣第4選舉區,廖偉晴,True,0,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:191|086_elcand.csv:329|106_elcand.csv:432,,data/raw/cec_all_offices/106_elcand.csv:432,,,,0,,本輪未辨識出明確證據,,,0,1,1
+214891,雲林縣,雲林縣第4選舉區,王裔迪,False,,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:1695,,,1,母親鄭玲惠為議員。,https://org-today.line-apps.com/tw/v3/article/peZZk3e; data/raw/national_gap_restore_20261108/source_bodies.jsonl#34daa7990ea58fbb405f,0,1,沿用舊表親屬公職紀錄,,,1,0,1
+214899,雲林縣,雲林縣第4選舉區,洪如萍,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1415|091_elcand.csv:1529|106_elcand.csv:430,,data/raw/cec_all_offices/106_elcand.csv:430,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+214890,雲林縣,雲林縣第4選舉區,楊智凱,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親任議員,https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%AD%B0%E6%9C%83%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89,1,1,4
+214895,雲林縣,雲林縣第4選舉區,游淑雲,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1331|086_elcand.csv:323|106_elcand.csv:429,,data/raw/cec_all_offices/106_elcand.csv:429,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214896,雲林縣,雲林縣第4選舉區,李泓儀,False,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:243|078_elcand.csv:188|093_elcand.csv:239|101_elcand.csv:245,,https://org-today.line-apps.com/tw/v3/article/peZZk3e; data/raw/national_gap_restore_20261108/source_bodies.jsonl#34daa7990ea58fbb405f,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214894,雲林縣,雲林縣第4選舉區,廖庭輝,False,,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:1694,,,,,,0,,本輪未辨識出明確證據,,,0,1,4
+214897,雲林縣,雲林縣第4選舉區,張家閎,False,0,0,歷屆同姓名、性別、出生年月日,101_elcand.csv:244,,https://udn.com/news/amp/story/7317/9742396; data/raw/national_gap_restore_20261108/source_bodies.jsonl#0a16f2059fa789faea10,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214893,雲林縣,雲林縣第4選舉區,廖子漢,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214906,雲林縣,雲林縣第5選舉區,吳蕙蘭,True,0,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:337|106_elcand.csv:438,,data/raw/cec_all_offices/106_elcand.csv:438,,,,0,1,本輪公開資料支持，待全文複核,配偶曾任鄉長,https://guard-tw.vercel.app/c/yunlin-county-5-7,1,1,12
+214903,雲林縣,雲林縣第5選舉區,郭佩瑄,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+214907,雲林縣,雲林縣第5選舉區,吳宗典,False,0,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:1427|103_elcand.csv:1835,,https://udn.com/news/story/124652/9702284?from=udn-catelistnews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#e90c74d27ed83cfeead9,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://elections.olc.tw/candidates/name/%E5%90%B3%E5%AE%97%E5%85%B8; data/raw/national_gap_restore_20261108/source_bodies.jsonl#a7d2a17d0b6af68b1a4c,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,3
+214901,雲林縣,雲林縣第5選舉區,蘇國誼,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,胞兄蘇國瓏為現任議員；不以四親等堂親蘇俊豪獨立作依據。,https://udn.com/news/story/124652/9702284?from=udn-catelistnews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#e90c74d27ed83cfeead9,1,1,沿用舊表親屬公職紀錄,,,1,0,3
+214909,雲林縣,雲林縣第5選舉區,林建鴻,False,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:433|072_elcand.csv:311|086_elcand.csv:334|101_elcand.csv:247,,https://udn.com/news/story/124652/9702284?from=udn-catelistnews_ch2; data/raw/national_gap_restore_20261108/source_bodies.jsonl#e90c74d27ed83cfeead9,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+214908,雲林縣,雲林縣第5選舉區,林宜豊,False,0,0,歷屆同姓名、性別、出生年月日,101_elcand.csv:246,,https://zh.wikipedia.org/wiki/%E6%9E%97%E5%AE%9C%E8%B1%8A; data/raw/national_gap_restore_20261108/source_bodies.jsonl#ace95c10a2c190c9b111,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+214905,雲林縣,雲林縣第5選舉區,蔡梨美,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親曾任鄉長,https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E9%9B%B2%E6%9E%97%E7%B8%A3%E8%AD%B0%E6%9C%83%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89,1,1,4
+214902,雲林縣,雲林縣第5選舉區,蔡永順,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,胞兄蔡永富為議員。,https://org-today.line-apps.com/tw/v3/article/Ggwr37L; data/raw/national_gap_restore_20261108/source_bodies.jsonl#ca9f4e5d5d65070bc94b,1,1,沿用舊表親屬公職紀錄,,,1,0,9
+214900,雲林縣,雲林縣第5選舉區,趙育祥,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:1444|103_elcand.csv:1879,,,,,,0,,本輪未辨識出明確證據,,,0,1,3
+214904,雲林縣,雲林縣第5選舉區,許留賓,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1540|086_elcand.csv:341|106_elcand.csv:443,,data/raw/cec_all_offices/106_elcand.csv:443,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214910,雲林縣,雲林縣第6選舉區,蔡岳儒,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:447|072_elcand.csv:322|086_elcand.csv:344|106_elcand.csv:451,,data/raw/cec_all_offices/106_elcand.csv:451,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+214913,雲林縣,雲林縣第6選舉區,蔡孟真,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:444|072_elcand.csv:328|086_elcand.csv:348|106_elcand.csv:450,,data/raw/cec_all_offices/106_elcand.csv:450,1,蔡永常（父母）：第16－17屆雲林縣口湖鄉鄉長；就任 2010年3月1日；曾蔡美佐（三等旁系親屬）：第4－5屆中華民國立法委員；就任 1999年2月1日 / 第9－10屆臺灣省議員；就任 1989年12月20日,https://zh.wikipedia.org/w/index.php?oldid=95343056,0,1,沿用舊表親屬公職紀錄,,,1,0,9
+214916,雲林縣,雲林縣第6選舉區,黃文祥,True,0,0,歷屆同姓名、性別、出生年月日,048_elcand.csv:440|072_elcand.csv:326|086_elcand.csv:350|106_elcand.csv:449,,data/raw/cec_all_offices/106_elcand.csv:449,,,,0,,本輪未辨識出明確證據,,,0,1,2
+214915,雲林縣,雲林縣第6選舉區,王新堯,False,,0,歷屆同姓名、性別、出生年月日,072_elcand.csv:324|086_elcand.csv:349|106_elcand.csv:445,,,,,,0,,本輪未辨識出明確證據,,,0,1,7
+214914,雲林縣,雲林縣第6選舉區,陳定鈞,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親曾任鄉長,https://reader.turnnewsapp.com/ctl/20260702/b22aa9/q1rmxziwmjywnzayx0e5xzq1/share,1,1,3
+214912,雲林縣,雲林縣第6選舉區,黃美蘭,False,,0,歷屆同姓名、性別、出生年月日,086_elcand.csv:342|103_elcand.csv:1726,,,1,配偶蔡咏鍀為副議長。,https://udn.com/news/story/124652/9730503; data/raw/national_gap_restore_20261108/source_bodies.jsonl#63115bee267a4db6f52d,0,1,沿用舊表親屬公職紀錄,,,1,0,13
+214911,雲林縣,雲林縣第6選舉區,王承宏,False,,0,歷屆同姓名、性別、出生年月日,101_elcand.csv:268,,,,,,0,,本輪未辨識出明確證據,,,0,1,3
+215393,南投縣,南投縣第7選舉區,全文才 Balan‧Soqluman,True,,0,歷屆同姓名、性別、出生年月日,087_elcand.csv:10|110_elcand.csv:11,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215394,南投縣,南投縣第7選舉區,王榮儀,False,,0,歷屆同姓名、性別、出生年月日,087_elcand.csv:9|110_elcand.csv:10,,,,,,0,,本輪未辨識出明確證據,,,0,1,8
+215395,南投縣,南投縣第7選舉區,田東憲,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+215396,南投縣,南投縣第8選舉區,林庭秝 Ali Walis,True,1,0,中選會現任議員,,,data/raw/cec_all_offices_manifest.json,,,,0,1,本輪公開資料支持，待全文複核,父親曾任立委,https://tw.news.yahoo.com/%E9%9F%93%E5%9C%8B%E7%91%9C%E4%BB%81%E6%84%9B%E9%84%89%E5%8A%9B%E6%8C%BA%E4%B8%89%E5%80%8B1%E8%99%9F-123919069.html,1,1,5
+215401,嘉義縣,嘉義縣第7選舉區,武清山,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:1860|087_elcand.csv:16|110_elcand.csv:14,,data/raw/cec_all_offices/110_elcand.csv:14,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215443,基隆市,基隆市第9選舉區,徐馬政妘,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215442,基隆市,基隆市第9選舉區,林崇道 Motu Quyat,False,,0,異名比對同出生年月日及性別（見 G5_alias）,090_elcand.csv:6479|112_elcand.csv:6235,林崇道,,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+215444,基隆市,基隆市第9選舉區,高願孝,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,0,當屆完整人物報導與指定兩輪搜尋未發現符合親屬；其他候選人親屬的列表不得錯置。,https://udn.com/vote2026/story/124652/9530907; data/raw/national_gap_restore_20261108/source_bodies.jsonl#2a99307d481af081aaae,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215445,基隆市,基隆市第9選舉區,高李茂俊,False,,0,歷屆同姓名、性別、出生年月日,054_elcand.csv:4|069_elcand.csv:2,,,,,,0,,本輪未辨識出明確證據,,,0,1,3
+215371,宜蘭縣,宜蘭縣第12選舉區,陳傑麟,False,0,0,歷屆同姓名、性別、出生年月日,049_elcand.csv:2|073_elcand.csv:34|087_elcand.csv:41|110_elcand.csv:2,,data/raw/cec_all_offices/110_elcand.csv:2,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215372,宜蘭縣,宜蘭縣第12選舉區,沈志弘,True,0,0,歷屆同姓名、性別、出生年月日,110_elcand.csv:1,,data/raw/cec_all_offices/110_elcand.csv:1,,,,0,,本輪未辨識出明確證據,,,0,1,3
+215373,宜蘭縣,宜蘭縣第13選舉區,李勝雄,False,,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:410|101_elcand.csv:48,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215374,宜蘭縣,宜蘭縣第13選舉區,曹天民,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,2
+215402,屏東縣,屏東縣第9選舉區,張利惠,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2163|091_elcand.csv:2276|110_elcand.csv:16,,data/raw/cec_all_offices/110_elcand.csv:16,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215403,屏東縣,屏東縣第9選舉區,江金妹,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2166|087_elcand.csv:17|110_elcand.csv:15,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215405,屏東縣,屏東縣第10選舉區,高惠芬,True,0,0,歷屆同姓名、性別、出生年月日,087_elcand.csv:19|110_elcand.csv:17,,data/raw/cec_all_offices/110_elcand.csv:17,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+215404,屏東縣,屏東縣第10選舉區,蕭惠美 Zuljezulje Qapulu,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,4
+215406,屏東縣,屏東縣第11選舉區,何長成,True,0,0,歷屆同姓名、性別、出生年月日,073_elcand.csv:22|087_elcand.csv:22|110_elcand.csv:20,,data/raw/cec_all_offices/110_elcand.csv:20,,,,0,,本輪未辨識出明確證據,,,0,1,4
+215407,屏東縣,屏東縣第11選舉區,邱登星 Adrucangalj·Drusaljiyan,False,,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:328|093_elcand.csv:364|103_elcand.csv:2762,,,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://xn--2lw665d.tw/politician/9167d354-e06f-4340-82c5-b8a4da59e2a5; data/raw/national_gap_restore_20261108/source_bodies.jsonl#c9c133e186c021907a46,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+215409,屏東縣,屏東縣第12選舉區,越秋女,True,0,0,歷屆同姓名、性別、出生年月日,110_elcand.csv:22,,data/raw/cec_all_offices/110_elcand.csv:22,,,,0,,本輪未辨識出明確證據,,,0,1,7
+215410,屏東縣,屏東縣第12選舉區,莊景星,False,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2186|093_elcand.csv:366|101_elcand.csv:394,,https://zh.wikipedia.org/w/index.php?oldid=91715450,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215408,屏東縣,屏東縣第12選舉區,鄭鴻耀,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,2
+215412,屏東縣,屏東縣第13選舉區,周陳曉玟,True,0,0,歷屆同姓名、性別、出生年月日,110_elcand.csv:25,,data/raw/cec_all_offices/110_elcand.csv:25,,,,0,1,本輪公開資料支持，待全文複核,父親曾任議員,https://udn.com/news/story/7321/9757060?from=udn-ch1_breaknews-1-cate2-news,1,1,8
+215411,屏東縣,屏東縣第13選舉區,鄭志偉,False,,0,歷屆同姓名、性別、出生年月日,101_elcand.csv:396,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215414,屏東縣,屏東縣第14選舉區,周英傑,False,,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:370|101_elcand.csv:400,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215415,屏東縣,屏東縣第14選舉區,侯廉聰 Aljim Pacikel,False,,0,異名比對同出生年月日及性別（見 G5_alias）,103_elcand.csv:2796,侯廉聰,,,,,1,,本輪未辨識出明確證據,,,0,1,2
+215413,屏東縣,屏東縣第14選舉區,李振榮,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:2149|110_elcand.csv:26,,,,,,0,,本輪未辨識出明確證據,,,0,1,3
+215419,屏東縣,屏東縣第15選舉區,洪亞男,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:2154|103_elcand.csv:2805,,,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://xn--2lw665d.tw/politician/845a55b3-8852-4c9c-ae85-f535b3f6e1cc; data/raw/national_gap_restore_20261108/source_bodies.jsonl#6f3aacbc739c311e93a7,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215418,屏東縣,屏東縣第15選舉區,劉忠義,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:2158|103_elcand.csv:2807,,,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://xn--2lw665d.tw/politician/1682fd11-be69-491c-9079-17847d7aa688; data/raw/national_gap_restore_20261108/source_bodies.jsonl#cfce1c444c261849b313,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,3
+215417,屏東縣,屏東縣第15選舉區,許金吉,False,,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2200|103_elcand.csv:2812,,,,,,0,,本輪未辨識出明確證據,,,0,1,3
+215416,屏東縣,屏東縣第15選舉區,林明德,False,,0,同名同性同出生年，歷屆同區或參選紀錄支持（推定）,035_elcand.csv:45,,,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+215420,屏東縣,屏東縣第16選舉區,杜仁勇,True,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2010|087_elcand.csv:38|110_elcand.csv:30,,data/raw/cec_all_offices/110_elcand.csv:30,,,,0,,本輪未辨識出明確證據,,,0,1,7
+215421,屏東縣,屏東縣第16選舉區,杜玉慧,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,4
+215386,彰化縣,彰化縣第10選舉區,張瑋婷,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215392,彰化縣,彰化縣第10選舉區,吳秋祿,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+215391,彰化縣,彰化縣第10選舉區,金凱傑 Ilia．Nangavulan,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215388,彰化縣,彰化縣第10選舉區,肯當．迪洛安,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,1
+215385,彰化縣,彰化縣第10選舉區,謝秀美,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215390,彰化縣,彰化縣第10選舉區,高世鴻,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+215387,彰化縣,彰化縣第10選舉區,高采翎,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215389,彰化縣,彰化縣第10選舉區,王昌智 Mac Lunai,False,,0,異名比對同出生年月日及性別（見 G5_alias）,090_elcand.csv:6293,王昌智,,,,,1,,本輪未辨識出明確證據,,,0,1,3
+215446,新竹市,新竹市第7選舉區,林夏陞,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,6
+215448,新竹市,新竹市第7選舉區,卡伊．馬賴,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://political.tw/people/%E5%8D%A1%E4%BC%8A%EF%BC%8E%E9%A6%AC%E8%B3%B4/; data/raw/national_gap_restore_20261108/source_bodies.jsonl#7e9dcccdb487bade05cf,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215450,新竹市,新竹市第7選舉區,楊家玲,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+215449,新竹市,新竹市第7選舉區,趙若芸,False,1,1,首次參選任何民選公職,,,https://org-today.line-apps.com/tw/v3/article/EXrN3VY,,,,0,,本輪未辨識出明確證據,,,0,1,6
+215447,新竹市,新竹市第7選舉區,雲翔,False,,0,歷屆同姓名、性別、出生年月日,073_elcand.csv:3,,,,,,0,,本輪未辨識出明確證據,,,0,1,3
+215375,新竹縣,新竹縣第13選舉區,曾國大 Masaw．Moto,False,,0,異名比對同出生年月日及性別（見 G5_alias）,078_elcand.csv:24|093_elcand.csv:32|101_elcand.csv:83,曾國大,,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215379,新竹縣,新竹縣第13選舉區,高忠正,False,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:66|091_elcand.csv:80|103_elcand.csv:533,,https://reader.turnnewsapp.com/ctl/20260314/b20aa9/q1rmxziwmjywmze0x0e5xzu1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#35c5a7f4ef4fdd7b67df,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215378,新竹縣,新竹縣第13選舉區,羅恩加,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215376,新竹縣,新竹縣第13選舉區,范經生,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,1,父親范坤松為前議員。,https://reader.turnnewsapp.com/ctl/20260314/b20aa9/q1rmxziwmjywmze0x0e5xzu1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#35c5a7f4ef4fdd7b67df,1,1,沿用舊表親屬公職紀錄,,,1,0,2
+215377,新竹縣,新竹縣第13選舉區,林世偉,False,0,0,歷屆同姓名、性別、出生年月日,110_elcand.csv:4|115_elcand.csv:1,,https://reader.turnnewsapp.com/ctl/20260314/b20aa9/q1rmxziwmjywmze0x0e5xzu1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#35c5a7f4ef4fdd7b67df,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215380,新竹縣,新竹縣第14選舉區,張益生,True,0,0,歷屆同姓名、性別、出生年月日,087_elcand.csv:4|110_elcand.csv:6,,data/raw/cec_all_offices/110_elcand.csv:6,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,9
+215381,新竹縣,新竹縣第14選舉區,張雁萍,False,,0,歷屆同姓名、性別、出生年月日,110_elcand.csv:7,,,,,,0,,本輪未辨識出明確證據,,,0,1,6
+215382,新竹縣,新竹縣第14選舉區,Laling Yumin,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,4
+215423,臺東縣,臺東縣第12選舉區,邱文俊,False,0,0,歷屆同姓名、性別、出生年月日,076_elcand.csv:2907|091_elcand.csv:3051|103_elcand.csv:2934,,https://reader.turnnewsapp.com/ctl/20260729/B23AA9/Q1RMXzIwMjYwNzI5X0E5XzI1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#9c9c755b2872b7ec5ce5,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215422,臺東縣,臺東縣第12選舉區,温源田,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:2982|103_elcand.csv:2930,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215424,臺東縣,臺東縣第13選舉區,胡淑貞,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:3076|103_elcand.csv:2924,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215425,臺東縣,臺東縣第13選舉區,余桂花,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215427,臺東縣,臺東縣第13選舉區,胡金至,False,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:398|076_elcand.csv:2904|093_elcand.csv:466|101_elcand.csv:434,,https://reader.turnnewsapp.com/ctl/20260729/B23AA9/Q1RMXzIwMjYwNzI5X0E5XzI1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#9c9c755b2872b7ec5ce5,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+215426,臺東縣,臺東縣第13選舉區,余瑋廷 Kavas Ispalidaz,False,,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:2917,,,,,,0,,本輪未辨識出明確證據,,,0,1,7
+215429,臺東縣,臺東縣第14選舉區,章正輝 Lemaljiz‧Kusaza,True,0,0,歷屆同姓名、性別、出生年月日,073_elcand.csv:52|087_elcand.csv:62|096_elcand.csv:8|110_elcand.csv:36,,data/raw/cec_all_offices/110_elcand.csv:36,,,,0,,本輪未辨識出明確證據,,,0,1,4
+215428,臺東縣,臺東縣第14選舉區,蔣爭光,False,0,0,歷屆同姓名、性別、出生年月日,078_elcand.csv:429|093_elcand.csv:476|101_elcand.csv:438,,https://reader.turnnewsapp.com/ctl/20260729/B23AA9/Q1RMXzIwMjYwNzI5X0E5XzI1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#9c9c755b2872b7ec5ce5,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,4
+215431,臺東縣,臺東縣第15選舉區,包惠玲,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215430,臺東縣,臺東縣第15選舉區,林芳如,False,,0,歷屆同姓名、性別、出生年月日,110_elcand.csv:38,,,,,,0,,本輪未辨識出明確證據,,,0,1,5
+215432,臺東縣,臺東縣第16選舉區,董昌華,True,0,0,歷屆同姓名、性別、出生年月日,087_elcand.csv:66,,https://news.ipcf.org.tw/128082; data/raw/national_gap_restore_20261108/source_bodies.jsonl#4627e575172aa635dde2,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215434,臺東縣,臺東縣第16選舉區,李奉祈,False,,0,歷屆同姓名、性別、出生年月日,091_elcand.csv:3003|103_elcand.csv:2973,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+215433,臺東縣,臺東縣第16選舉區,鍾文明,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,4
+215436,花蓮縣,花蓮縣第8選舉區,王沈剛竹,False,,0,歷屆同姓名、性別、出生年月日,103_elcand.csv:3118,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215437,花蓮縣,花蓮縣第8選舉區,王玫瑰Sitang Yuci,False,,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:437|101_elcand.csv:466,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215435,花蓮縣,花蓮縣第8選舉區,田韻馨,False,,0,歷屆同姓名、性別、出生年月日,073_elcand.csv:39|093_elcand.csv:439|110_elcand.csv:45,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215438,花蓮縣,花蓮縣第9選舉區,伊布．達納畢瑪Ibu·Tanapinma,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://ipdb.tw/candidates/cmu3ox5ex00kihvcnz8mj8p95; data/raw/national_gap_restore_20261108/source_bodies.jsonl#7b0b64c887b9baf5f122,1,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,1
+215439,花蓮縣,花蓮縣第9選舉區,陳群,False,,0,歷屆同姓名、性別、出生年月日,090_elcand.csv:5649|103_elcand.csv:3129,,,,,,0,,本輪未辨識出明確證據,,,0,1,3
+215441,花蓮縣,花蓮縣第10選舉區,李忠祥,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215440,花蓮縣,花蓮縣第10選舉區,金淑敏,True,0,0,歷屆同姓名、性別、出生年月日,052_elcand.csv:436|078_elcand.csv:395|091_elcand.csv:2873|110_elcand.csv:50,,data/raw/cec_all_offices/110_elcand.csv:50,,,,0,,本輪未辨識出明確證據,,,0,1,7
+215383,苗栗縣,苗栗縣第8選舉區,黃茹君 Haking Yuma’,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,母親曾任議員,https://zh.wikipedia.org/wiki/2026%E5%B9%B4%E8%8B%97%E6%A0%97%E7%B8%A3%E8%AD%B0%E6%9C%83%E8%AD%B0%E5%93%A1%E9%81%B8%E8%88%89,1,1,2
+215384,苗栗縣,苗栗縣第8選舉區,劉美蘭 Iwan．Sigiy,True,,0,歷屆同姓名、性別、出生年月日,093_elcand.csv:79|110_elcand.csv:8,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215398,雲林縣,雲林縣第8選舉區,蔡嘉峻 Pisaw Hakaw,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,1,本輪公開資料支持，待全文複核,父親任縣議員,https://udn.com/news/story/124652/9725436,1,1,13
+215400,雲林縣,雲林縣第8選舉區,高瑛翠,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,6
+215399,雲林縣,雲林縣第8選舉區,李丘威達,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,5
+215397,雲林縣,雲林縣第8選舉區,張忠豪,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,4
+215303,南投縣,南投縣第6選舉區,石慶龍 Rungquan‧Lhkatafatu,True,,0,歷屆同姓名、性別、出生年月日,089_elcand.csv:10|108_elcand.csv:8,,,,,,0,,本輪未辨識出明確證據,,,0,1,2
+215302,南投縣,南投縣第6選舉區,江秉翰,False,,0,歷屆同姓名、性別、出生年月日,108_elcand.csv:9,,,0,兩輪指定網路搜尋無符合公職親屬的具體線索，已讀當屆身分相符的完整短頁。可見資料有限，按使用者規則編搜尋未發現0，非證明沒有家族；不將該頁的自動同名跨屆串聯用於G5。,https://elections.olc.tw/candidates/name/%E6%B1%9F%E7%A7%89%E7%BF%B0; data/raw/national_gap_restore_20261108/source_bodies.jsonl#cfb24e56ef5bc9e0cd80,0,0,舊表指定搜尋未見，本輪無新增正證,,,0,0,2
+215335,基隆市,基隆市第8選舉區,拔耐．茹妮老王,False,,0,歷屆同姓名、性別、出生年月日,056_elcand.csv:14|075_elcand.csv:47|108_elcand.csv:43,,,,,,0,,本輪未辨識出明確證據,,,0,1,1
+215336,基隆市,基隆市第8選舉區,陳明建,True,0,0,歷屆同姓名、性別、出生年月日,075_elcand.csv:45|089_elcand.csv:56|108_elcand.csv:45,,data/raw/cec_all_offices/108_elcand.csv:45,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+215295,宜蘭縣,宜蘭縣第11選舉區,孫湯玉惠 aly saku,True,0,0,歷屆同姓名、性別、出生年月日,089_elcand.csv:16|108_elcand.csv:1,,data/raw/cec_all_offices/108_elcand.csv:1,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+215307,屏東縣,屏東縣第8選舉區,潘翠雲,True,0,0,歷屆同姓名、性別、出生年月日,108_elcand.csv:11,,data/raw/cec_all_offices/108_elcand.csv:11,,,,0,1,本輪公開資料支持，待全文複核,兄弟曾任議員,https://tw.news.yahoo.com/%E5%B1%8F%E6%9D%B1%E7%B8%A3%E8%AD%B0%E5%93%A1%E5%9B%9E%E5%A8%98%E5%AE%B6%E6%9C%80%E9%AB%98%E9%BD%A188%E6%AD%B2-%E5%A4%AB%E5%A6%BB-%E7%88%B6%E5%AD%90%E5%A5%B3%E6%AA%94%E5%90%8C%E6%A1%86%E8%A6%8B%E8%AD%89-%E4%BA%A4%E6%A3%92-%E6%96%87%E5%8C%96-075959303.html,1,1,3
+215301,彰化縣,彰化縣第9選舉區,陳榮妹,True,0,0,歷屆同姓名、性別、出生年月日,050_elcand.csv:14|075_elcand.csv:4|089_elcand.csv:8|108_elcand.csv:6,,data/raw/cec_all_offices/108_elcand.csv:6,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215300,彰化縣,彰化縣第9選舉區,陳明義,False,,1,同名同性者出生年均不同，推定首次,,,,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215337,新竹市,新竹市第6選舉區,林慈愛,True,0,0,歷屆同姓名、性別、出生年月日,075_elcand.csv:50|089_elcand.csv:57|108_elcand.csv:46,,data/raw/cec_all_offices/108_elcand.csv:46,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,11
+215338,新竹市,新竹市第6選舉區,李雅雯,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215297,新竹縣,新竹縣第12選舉區,林秉君 kaying．kuying．kalang,True,,0,歷屆同姓名、性別、出生年月日,089_elcand.csv:2|108_elcand.csv:3,,,,,,0,1,本輪公開資料支持，待全文複核,父親曾任縣議員,https://news.nextapple.com/local/20241214/2429BA4C08A5D44F536E199FCCF64E94,1,1,8
+215296,新竹縣,新竹縣第12選舉區,法隆伊佑,False,,0,歷屆同姓名、性別、出生年月日,108_elcand.csv:2,,,,,,0,,本輪未辨識出明確證據,,,0,1,3
+215309,臺東縣,臺東縣第7選舉區,陳政宗,True,0,0,歷屆同姓名、性別、出生年月日,077_elcand.csv:118|089_elcand.csv:37|108_elcand.csv:17|116_elcand.csv:4,,data/raw/cec_all_offices/108_elcand.csv:17,,,,0,,本輪未辨識出明確證據,,,0,1,2
+215314,臺東縣,臺東縣第7選舉區,方賢仁,True,0,0,歷屆同姓名、性別、出生年月日,075_elcand.csv:38|089_elcand.csv:39|108_elcand.csv:16,,data/raw/cec_all_offices/108_elcand.csv:16,,,,0,,本輪未辨識出明確證據,,,0,1,3
+215310,臺東縣,臺東縣第7選舉區,林琮翰,True,0,0,歷屆同姓名、性別、出生年月日,050_elcand.csv:18|075_elcand.csv:35|089_elcand.csv:38|108_elcand.csv:18,,data/raw/cec_all_offices/108_elcand.csv:18,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+215313,臺東縣,臺東縣第7選舉區,巫化‧巴阿立佑司,False,0,0,歷屆同姓名、性別、出生年月日,092_elcand.csv:129|097_elcand.csv:2|104_elcand.csv:9,,https://zh.wikipedia.org/w/index.php?oldid=95349711,,,,0,,本輪未辨識出明確證據,,,0,1,1
+215312,臺東縣,臺東縣第7選舉區,陽奇良,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,4
+215311,臺東縣,臺東縣第7選舉區,陽昇宏,False,,0,歷屆同姓名、性別、出生年月日,089_elcand.csv:40|108_elcand.csv:13,,,,,,0,,本輪未辨識出明確證據,,,0,1,8
+215308,臺東縣,臺東縣第7選舉區,林茂松,False,,0,歷屆同姓名、性別、出生年月日,092_elcand.csv:127,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,3
+215315,臺東縣,臺東縣第8選舉區,鄭崗山,True,0,0,歷屆同姓名、性別、出生年月日,077_elcand.csv:91|089_elcand.csv:43|108_elcand.csv:19,,data/raw/cec_all_offices/108_elcand.csv:19,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,10
+215316,臺東縣,臺東縣第8選舉區,沙順恩,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,3
+215318,臺東縣,臺東縣第9選舉區,尤忠正,True,0,0,歷屆同姓名、性別、出生年月日,075_elcand.csv:40|089_elcand.csv:47|108_elcand.csv:21,,data/raw/cec_all_offices/108_elcand.csv:21,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215317,臺東縣,臺東縣第9選舉區,羅春明,False,0,0,歷屆同姓名、性別、出生年月日,092_elcand.csv:119|104_elcand.csv:63,,https://reader.turnnewsapp.com/ctl/20260729/B23AA9/Q1RMXzIwMjYwNzI5X0E5XzI1/share; data/raw/national_gap_restore_20261108/source_bodies.jsonl#9c9c755b2872b7ec5ce5,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215319,臺東縣,臺東縣第10選舉區,楊清順 Cinsun Pawtawan,True,0,0,歷屆同姓名、性別、出生年月日,077_elcand.csv:109|089_elcand.csv:49|108_elcand.csv:22,,data/raw/cec_all_offices/108_elcand.csv:22,,,,0,,本輪未辨識出明確證據,,,0,1,6
+215321,臺東縣,臺東縣第11選舉區,楊秋珍,True,0,0,歷屆同姓名、性別、出生年月日,077_elcand.csv:70|089_elcand.csv:53|108_elcand.csv:24,,data/raw/cec_all_offices/108_elcand.csv:24,,,,0,,本輪未辨識出明確證據,,,0,1,3
+215320,臺東縣,臺東縣第11選舉區,高美珠,True,0,0,歷屆同姓名、性別、出生年月日,075_elcand.csv:43|089_elcand.csv:52|108_elcand.csv:25|116_elcand.csv:1,,data/raw/cec_all_offices/108_elcand.csv:25,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,6
+215322,臺東縣,臺東縣第11選舉區,武雪恩,False,,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:13027|090_elcand.csv:5783|108_elcand.csv:26,,,,,,0,,本輪未辨識出明確證據,,,0,1,1
+215324,花蓮縣,花蓮縣第5選舉區,笛布斯．顗賚,True,0,0,歷屆同姓名、性別、出生年月日,050_elcand.csv:33|063_elcand.csv:10|075_elcand.csv:20|089_elcand.csv:18|108_elcand.csv:27,,data/raw/cec_all_offices/108_elcand.csv:27,,,,0,,本輪未辨識出明確證據,,,0,1,2
+215327,花蓮縣,花蓮縣第5選舉區,李正文,True,0,0,歷屆同姓名、性別、出生年月日,077_elcand.csv:61|089_elcand.csv:20|108_elcand.csv:31,,data/raw/cec_all_offices/108_elcand.csv:31,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215326,花蓮縣,花蓮縣第5選舉區,陳進德,False,,0,歷屆同姓名、性別、出生年月日,077_elcand.csv:40|092_elcand.csv:47|108_elcand.csv:32,,,,,,0,,本輪未辨識出明確證據,,,0,1,2
+215325,花蓮縣,花蓮縣第5選舉區,周駿宥,True,,0,歷屆同姓名、性別、出生年月日,077_elcand.csv:39|089_elcand.csv:23|108_elcand.csv:30,,,,,,0,,本輪未辨識出明確證據,,,0,1,5
+215323,花蓮縣,花蓮縣第5選舉區,那莫 諾虎Namoh Nofu,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,5
+215329,花蓮縣,花蓮縣第6選舉區,蔡依靜 Lamen‧Panay,True,,0,歷屆同姓名、性別、出生年月日,089_elcand.csv:28|108_elcand.csv:37,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,5
+215330,花蓮縣,花蓮縣第6選舉區,林正福,True,0,0,歷屆同姓名、性別、出生年月日,089_elcand.csv:27|108_elcand.csv:35,,data/raw/cec_all_offices/108_elcand.csv:35,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,8
+215331,花蓮縣,花蓮縣第6選舉區,邱福順Kacaw．Folaw,False,,0,歷屆同姓名、性別、出生年月日,077_elcand.csv:6|093_elcand.csv:432|101_elcand.csv:460,,,,,,0,,本輪未辨識出明確證據,,,0,1,2
+215328,花蓮縣,花蓮縣第6選舉區,萬中興,False,,0,歷屆同姓名、性別、出生年月日,065_elcand.csv:12810,,,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,2
+215334,花蓮縣,花蓮縣第7選舉區,林玉芬,True,0,0,歷屆同姓名、性別、出生年月日,077_elcand.csv:25|092_elcand.csv:29|108_elcand.csv:38,,data/raw/cec_all_offices/108_elcand.csv:38,,,,0,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,12
+215333,花蓮縣,花蓮縣第7選舉區,哈尼．噶照Hani Kacaw,True,0,0,歷屆同姓名、性別、出生年月日,077_elcand.csv:27|089_elcand.csv:32|108_elcand.csv:42,,data/raw/cec_all_offices/108_elcand.csv:42,,,,0,,本輪未辨識出明確證據,,,0,1,1
+215332,花蓮縣,花蓮縣第7選舉區,秀吉．撒夫洛,False,,0,歷屆同姓名、性別、出生年月日,092_elcand.csv:40|104_elcand.csv:86,,,,,,0,,本輪未辨識出明確證據,,,0,1,1
+215299,苗栗縣,苗栗縣第7選舉區,風志雄,False,,0,歷屆同姓名、性別、出生年月日,092_elcand.csv:4|104_elcand.csv:1,,,,,,0,,本輪未辨識出明確證據,,,0,1,2
+215298,苗栗縣,苗栗縣第7選舉區,朱仲一 Kalih．Tahes．Didiyun,False,0,0,歷屆同姓名、性別、出生年月日,089_elcand.csv:4|108_elcand.csv:4,,https://n.yam.com/Article/20261029183409; data/raw/national_gap_restore_20261108/source_bodies.jsonl#d9df870ea87bbb4ebf25,,,,0,,本輪未辨識出明確證據,,,0,1,1
+215305,雲林縣,雲林縣第7選舉區,呂佶娜 Aniu‧Wuhsin,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,命中親屬或交棒關鍵字，待辨識人名與職務,,,,1,7
+215304,雲林縣,雲林縣第7選舉區,周志祥 Kacaw．Kaco,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,4
+215306,雲林縣,雲林縣第7選舉區,鄭玫惠,False,1,1,首次參選任何民選公職（可用歷史檔無命中推論）,,,data/raw/cec_all_offices_manifest.json,,,,1,,本輪未辨識出明確證據,,,0,1,4

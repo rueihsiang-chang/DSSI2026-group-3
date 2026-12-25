@@ -66,7 +66,7 @@ raw(r"\weighttable{473}{58/變數/分群權重,112/年齡/2,162/性別/1,218/首
 raw(r"""\draw[k5Family,line width=.8mm,fill=k5Family!7,rounded corners=3mm] (179,500) rectangle (253,612);
 \midtext{64}{508}{\hei\fs{18}{21}\bfseries\color{k5Young!75!black} 年輕、曾參選（83 人）}
 \midtext{64}{516}{\hei\fs{15}{18} 平均 37 歲}
-\begin{scope}[shift={(64,555)}]
+\begin{scope}[shift={(64,555)},yscale=0.93998]
 \radargrid
 \radarpath{k5Young,fill=k5Young!27,line width=.95mm}{0}{55.4}{27.7}{0}{79.5}{10.8}
 \radarpath{ink!75,line width=.45mm,dash pattern=on 1.3mm off 1mm}{25.1}{60.9}{38.6}{24.6}{23.4}{27.8}
@@ -74,7 +74,7 @@ raw(r"""\draw[k5Family,line width=.8mm,fill=k5Family!7,rounded corners=3mm] (179
 \midtext{64}{598}{\hei\fs{20}{23}\bfseries\color{k5Young!75!black} 當選率 73\%}
 \midtext{140}{508}{\hei\fs{18}{21}\bfseries\color{k5First!75!black} 首次參選（120 人）}
 \midtext{140}{516}{\hei\fs{15}{18} 平均 41 歲}
-\begin{scope}[shift={(140,555)}]
+\begin{scope}[shift={(140,555)},yscale=0.93998]
 \radargrid
 \radarpath{k5First,fill=k5First!27,line width=.95mm}{100}{60}{26.7}{0}{45}{19.2}
 \radarpath{ink!75,line width=.45mm,dash pattern=on 1.3mm off 1mm}{25.1}{60.9}{38.6}{24.6}{23.4}{27.8}
@@ -82,7 +82,7 @@ raw(r"""\draw[k5Family,line width=.8mm,fill=k5Family!7,rounded corners=3mm] (179
 \midtext{140}{598}{\hei\fs{20}{23}\bfseries\color{k5First!75!black} 當選率 39\%}
 \midtext{216}{508}{\hei\fs{18}{21}\bfseries\color{k5Family!75!black} 女性政治家族（124 人）}
 \midtext{216}{516}{\hei\fs{15}{18} 平均 45 歲}
-\begin{scope}[shift={(216,555)}]
+\begin{scope}[shift={(216,555)},yscale=0.93998]
 \radargrid
 \radarpath{k5Family,fill=k5Family!27,line width=.95mm}{12.1}{73.4}{79}{4}{15.3}{83.1}
 \radarpath{ink!75,line width=.45mm,dash pattern=on 1.3mm off 1mm}{25.1}{60.9}{38.6}{24.6}{23.4}{27.8}
@@ -91,7 +91,7 @@ raw(r"""\draw[k5Family,line width=.8mm,fill=k5Family!7,rounded corners=3mm] (179
 \node[anchor=center,fill=k5Family!85!black,text=white,inner xsep=2mm,inner ysep=1mm] at (216,607) {\hei\fs{15}{17}\bfseries 五群最高};
 \midtext{292}{508}{\hei\fs{18}{21}\bfseries\color{k5Fifties!75!black} 50 多歲、曾參選（127 人）}
 \midtext{292}{516}{\hei\fs{15}{18} 平均 53 歲}
-\begin{scope}[shift={(292,555)}]
+\begin{scope}[shift={(292,555)},yscale=0.93998]
 \radargrid
 \radarpath{k5Fifties,fill=k5Fifties!27,line width=.95mm}{0}{70.9}{22}{0.8}{0}{11.8}
 \radarpath{ink!75,line width=.45mm,dash pattern=on 1.3mm off 1mm}{25.1}{60.9}{38.6}{24.6}{23.4}{27.8}
@@ -99,7 +99,7 @@ raw(r"""\draw[k5Family,line width=.8mm,fill=k5Family!7,rounded corners=3mm] (179
 \midtext{292}{598}{\hei\fs{20}{23}\bfseries\color{k5Fifties!75!black} 當選率 67\%}
 \midtext{368}{508}{\hei\fs{18}{21}\bfseries\color{k5Senior!75!black} 60 歲以上（140 人）}
 \midtext{368}{516}{\hei\fs{15}{18} 平均 66 歲}
-\begin{scope}[shift={(368,555)}]
+\begin{scope}[shift={(368,555)},yscale=0.93998]
 \radargrid
 \radarpath{k5Senior,fill=k5Senior!27,line width=.95mm}{10}{45}{34.3}{100}{0}{10.7}
 \radarpath{ink!75,line width=.45mm,dash pattern=on 1.3mm off 1mm}{25.1}{60.9}{38.6}{24.6}{23.4}{27.8}
@@ -108,33 +108,33 @@ raw(r"""\draw[k5Family,line width=.8mm,fill=k5Family!7,rounded corners=3mm] (179
 cap(LT, 616, r"圖 1　五群背景輪廓", r"色塊為群內比例、虛線為六都全體（每圈 25 個百分點）。女性政治家族群當選率 \accentdata{groupPink}{83\%} 最高，但現任比例也最高（73\%），需先控制現任與家族。")
 
 # ---- 左欄 ③ 控制現任、政黨、年齡與保障名額 -----------------------------
-panel(LX, 651, 163, "③ 控制現任、政黨、年齡與保障名額後呢？")
-sub(LT, 688, "條件都控制之後，女性的當選機率仍多約 6 個百分點")
-raw(r"\node[anchor=east,inner sep=0pt,text=ruleblue] at (405,688) {\hei\fs{17}{20}\bfseries 樣本：全國 2026 議員候選人};")
-plot(LT, 698, TW, 66, "v3_fig2c_ladder3")
-cap(LT, 767, r"圖 2　逐步加入控制變數", r"當選率＝當選人數 ÷ 候選人數，男女分開計算（女性 68.7\%，男性 57.5\%）；第一列為兩者之差，其餘各列為條件相同的男女候選人之間的當選機率差距。六都另控制政治家族、首次參選與學歷後，女性仍多 \accentdata{groupPink}{6.9} 個百分點（\(p=.045\)）。")
+panel(LX, 651, 163, "③ 控制現任、政黨、年齡與家族後，女性仍具當選優勢")
+sub(LT, 688, "條件都控制之後，女性的當選機率仍多約 7 個百分點")
+raw(r"\node[anchor=east,inner sep=0pt,text=ruleblue] at (405,688) {\hei\fs{17}{20}\bfseries 樣本：六都 2026 議員候選人};")
+plot(LT, 697, TW, 76, "v3_fig2c_ladder3")
+cap(LT, 775, r"圖 2　逐步加入控制變數", r"當選率＝當選人數 ÷ 候選人數（女性 72.6\%，男性 57.1\%）；第一列為兩者之差，其餘各列為條件相同的男女候選人之間的當選機率差距。加入政治家族、首次參選與學歷後，女性仍多 \accentdata{groupPink}{6.9} 個百分點（\(p=.045\)）。")
 
 # ---- 左欄 ④ 年輕女性的優勢 ----------------------------------------------
 panel(LX, 822, 158, "④ 女性當中，越年輕優勢越大")
-plot(LT, 855, TW, 80, "v3_fig3c_age_curve")
-raw(r"\node[anchor=north west,inner sep=0pt,text=ruleblue] at (26,936) {\hei\fs{17}{20}\bfseries 樣本：全國 2026 議員候選人（1,493 人）};")
-cap(LT, 943, r"圖 3　女性當選優勢隨年齡的變化", r"縱軸為同年齡的女性與男性候選人之間的當選機率差距，在相同選區、現任、政黨下比較。55 歲以下的女性都有顯著優勢，點估計\textbf{越年輕越大}（每老 10 歲少 3.0 個百分點）；但只看 2026 一屆，這個斜率未達統計顯著（\(p=.12\)），屬趨勢。因此接著看優勢最大的年輕女性有什麼不同（⑤）。")
+raw(r"\node[anchor=north,inner sep=0pt] at (215.5,855) {\includegraphics[width=379mm,height=80mm,keepaspectratio]{asset/v3_fig3c_age_curve.png}};")   # 置中
+raw(r"\node[anchor=north west,inner sep=0pt,text=ruleblue] at (26,936) {\hei\fs{17}{20}\bfseries 樣本：六都 2026 議員候選人（605 人）};")
+cap(LT, 943, r"圖 3　女性當選優勢隨年齡的變化", r"縱軸為同年齡的女性與男性候選人之間的當選機率差距，在相同選區、現任、政黨下比較。女性的優勢\textbf{越年輕越大}（每老 10 歲少 5.0 個百分點）；這個斜率只達 10\% 的邊際顯著（\(p=.098\)），宜視為趨勢。接著比較各年齡層女性的政見（⑤）。")
 
 # ---- 左欄 ⑤ 年輕女性的政見 ---------------------------------------------
-panel(LX, 988, 185, "⑤ 年輕女性有什麼不同？")
-# ⑤ 議題提到率表：數值由 policy_table_national.py 計算（定義同 finding/council_policy_gender_age_20261224.ipynb，
-# 提到＝至少一條政見屬於該子題或含關鍵字；樣本改為全國 2026 直轄市與縣市議員候選人 1,488 人）
-ROWS5 = [("女性較常提", None), ("性平（女性、婦女、性別等）", (20.4, 16.8, 18.6, 5.2)), ("生育育兒", (75.2, 66.1, 51.7, 50.4)),
-         ("凍卵", (8.0, 5.0, 0.7, 0.5)), ("男性較常提", None), ("里長、志工、義警消", (3.5, 4.6, 5.5, 7.5)),
-         ("觀光", (38.9, 41.1, 38.6, 44.7)), ("水利防洪", (31.9, 39.6, 43.4, 40.7))]
+panel(LX, 988, 185, "⑤ 各年齡層女性的政見有何不同？")
+# ⑤ 議題提到率表：數值依 finding/council_policy_gender_age_20261224.ipynb 的定義計算
+# （提到＝至少一條政見屬於該子題或含關鍵字；六都議員候選人 592 人。2026-12-25 學生決定海報全部用六都，改回此版）
+ROWS5 = [("女性較常提", None), ("性平（女性、婦女、性別等）", (16.4, 22.5, 9.4, 5.2)), ("生育育兒", (81.8, 82.5, 67.9, 63.7)),
+         ("凍卵", (9.1, 10.0, 1.9, 1.4)), ("男性較常提", None), ("里長、志工、義警消", (1.8, 4.2, 5.7, 11.5)),
+         ("觀光", (25.5, 35.8, 32.1, 38.7)), ("水利防洪", (27.3, 45.8, 52.8, 45.1))]
 CX = [178, 243, 308, 373]        # 四欄中心
 T5 = [r"\fill[pale] (26,1021) rectangle (405,1031);",
       r"\node[anchor=west,inner sep=0pt,text=navy] at (29,1026) {\hei\fs{18}{21}\bfseries 各年齡女性與男性全體：政見中提到下列議題的比例};",
-      r"\node[anchor=east,inner sep=0pt,text=ruleblue] at (402,1026) {\hei\fs{16}{19}\bfseries 樣本：全國 2026 議員候選人};",
+      r"\node[anchor=east,inner sep=0pt,text=ruleblue] at (402,1026) {\hei\fs{16}{19}\bfseries 樣本：六都 2026 議員候選人};",
       r"\fill[k5Family!18,rounded corners=1.5mm] (146,1033.5) rectangle (275,1041.5);",
-      r"\node[text=k5Family!60!black] at (210.5,1037.5) {\hei\fs{16}{19}\bfseries 未滿 60 歲女性：育兒、凍卵較高};",
+      r"\node[text=k5Family!60!black] at (210.5,1037.5) {\hei\fs{16}{19}\bfseries 未滿 60 歲女性：彼此相近};",
       r"\fill[groupBlue!14,rounded corners=1.5mm] (276,1033.5) rectangle (405,1041.5);",
-      r"\node[text=groupBlue!80!black] at (340.5,1037.5) {\hei\fs{16}{19}\bfseries 60 歲以上女性：多數議題近男性};"]
+      r"\node[text=groupBlue!80!black] at (340.5,1037.5) {\hei\fs{16}{19}\bfseries 60 歲以上女性 ≈ 男性全體};"]
 for cx, lab, col in zip(CX, ["女性 未滿 40 歲", "女性 40–59 歲", "女性 60 歲以上", "男性全體"],
                         ["k5Family!70!black", "k5Family!70!black", "groupBlue!80!black", "groupBlue!80!black"]):
     T5.append(rf"\node[text={col}] at ({cx},1047) {{\hei\fs{{16}}{{19}}\bfseries {lab}}};")
@@ -154,13 +154,13 @@ for lab, vals in ROWS5:
             T5.append(rf"\node[text=ink] at ({cx},{y}) {{\hei\fs{{17}}{{20}}{bold}{v:.1f}\%}};")
     y += 9.4
 T5.append(rf"\node[anchor=west,inner sep=0pt,text=ruleblue] at (29,{y}) {{\hei\fs{{15}}{{18}}人數}};")
-for cx, n in zip(CX, [113, 280, 145, 950]):
+for cx, n in zip(CX, [55, 120, 53, 364]):
     T5.append(rf"\node[text=ruleblue] at ({cx},{y}) {{\hei\fs{{15}}{{18}}{n}}};")
 T5.append(r"\draw[ruleblue,line width=.4mm] (26,1052.3)--(405,1052.3);")
 T5.append(rf"\draw[ruleblue,line width=.4mm] (26,{y+4.5})--(405,{y+4.5});")
 T5.append(rf"\draw[white,line width=1.2mm] (275.5,1043)--(275.5,{y-4.5});")
 raw("\n".join(T5))
-cap(LT, 1141, r"圖 4　政見議題依年齡與性別", r"「提到」＝至少一條政見屬於該議題（性平、凍卵、里長志工依政見內文關鍵字判定）。女性越年輕，越常提\textbf{育兒與凍卵}；\textbf{60 歲以上女性在育兒、凍卵、水利防洪上與男性全體相近}。性平則是各年齡女性都明顯高於男性（約 17–20\% 對 5\%）。顏色越深表示該列比例越高，粗體為該列最高。")
+cap(LT, 1139, r"圖 4　政見議題依年齡與性別", r"「提到」＝至少一條政見屬於該議題（性平、凍卵、里長志工依關鍵字判定）。未滿 60 歲女性彼此相近、與男性差距大；\textbf{60 歲以上女性則與男性全體相近}。色深＝比例較高。")
 
 # ---- 右欄 ---------------------------------------------------------------
 panel(RX, 155, 1018, "⑥ 女性的當選優勢從何而來？")
@@ -170,17 +170,18 @@ para(RT, 186, r"以下依序檢驗四個可能的解釋。H1–H3 比較\textbf{
 sub(RT, 214, "H1　條件篩選：女性挑戰者的條件比較好？")
 raw(r"\node[anchor=east,inner sep=0pt,text=ruleblue] at (814,214) {\hei\fs{17}{20}\bfseries 樣本：六都 2026 非現任候選人};")
 para(RT, 222, r"\textbf{為什麼只看非現任？}現任者當選率 88.9\%，非現任只有 35.1\%：現任身分幾乎決定勝負，會蓋過其他條件的差異。在非現任者中，女性當選率 \accentdata{groupPink}{46.5\%}，男性 29.2\%。", size=20, lead=25)
-plot(RT, 240, 190, 111, "v3_fig4_h3_newcomers")
+plot(RT, 240, 190, 104, "v3_fig4_h3_newcomers")
 para(RT + 198, 242, r"學歷、首次參選比例、年齡分布，男女挑戰者都差不多；前次得票也沒有比較好。唯一明顯較高的是\textbf{政治家族比例}（女 29\% 對 男 16\%，見圖中最上列）；但如 ③ 所示，控制家族後女性仍多 6.9 個百分點。", w=181, size=20, lead=25)
 cap(RT + 198, 305, r"判斷：不支持", r"控制學歷、經驗、前次得票後，女性係數幾乎不變；人脈、口才等看不到的條件無法排除。", w=181)
-div(RT, 358)
+div(RT, 351)
 
 # H2
-sub(RT, 371, "H2　區隔效果：同區女性少，女性比較突出？")
-plot(RT, 381, TW, 90, "v4_h2_distinct")
-raw(r"\node[anchor=north west,inner sep=0pt,text=ruleblue] at (435,472) {\hei\fs{17}{20}\bfseries 樣本：(a) 全國 2018–2026 議員候選人};")
-raw(r"\node[anchor=north west,inner sep=0pt,text=ruleblue] at (640,472) {\hei\fs{17}{20}\bfseries 樣本：(b) 全國 2022、2026 區域選區的國民黨與民進黨非現任者};")
-para(RT, 482, r"\textbf{上屆該黨在此區只派男性、本屆首次改派女性}的情形，全國共 \accentdata{groupPink}{27 個選區×屆別、30 位女性}：25 人當選（83\%），9 人拿下選區第一。以下是其中兩個六都選區的兩屆結果（藍＝男性、粉紅＝女性）：", size=20, lead=25)
+sub(RT, 364, "H2　區隔效果：同區女性越少，女性優勢越大（全國成立，六都不明顯）")
+para(RT, 374, r"\textbf{區隔效果}指的是：同一選區的女性候選人很少時，「女性」本身就是讓選民注意、記住候選人的鮮明標記；同區女性越多，這個區隔越弱，女性優勢也可能隨之縮小。", size=20, lead=25)
+plot(RT, 393, TW, 122, "v4_h2_distinct")
+raw(r"\node[anchor=north west,inner sep=0pt,text=ruleblue] at (435,516) {\hei\fs{17}{20}\bfseries 樣本：(a) 全國與六都 2018–2026 議員候選人};")
+raw(r"\node[anchor=north east,inner sep=0pt,text=ruleblue] at (814,516) {\hei\fs{17}{20}\bfseries 樣本：(b) 全國與六都 2022、2026 區域選區的國民黨與民進黨非現任者};")
+para(RT, 526, r"\textbf{上屆該黨在此區只派男性、本屆首次改派女性}的情形，六都共 \accentdata{groupPink}{10 個選區×屆別、11 位女性}：8 人當選（73\%），2 人拿下選區第一。以下是這 2 位第一名所在選區的兩屆結果（藍＝男性、粉紅＝女性）：", size=20, lead=25)
 
 
 def card(y, title, rows):
@@ -201,34 +202,34 @@ def card(y, title, rows):
     raw("\n".join(out))
 
 
-card(503, r"臺中市第 5 選舉區｜民進黨", [("2022", [("男", "第 1 名", True), ("男", "第 2 名", True), ("男", "第 8 名", False)]),
+card(547, r"臺中市第 5 選舉區｜民進黨", [("2022", [("男", "第 1 名", True), ("男", "第 2 名", True), ("男", "第 8 名", False)]),
                                      ("2026", [("女", r"\bfseries 陳映辰\ 第 1 名", True), ("男", "第 3 名", True), ("男", "第 6 名", True)])])
-card(539, r"臺南市第 5 選舉區｜國民黨", [("2022", [("男", "第 1 名", True), ("男", "第 7 名", False)]),
+card(583, r"臺南市第 5 選舉區｜國民黨", [("2022", [("男", "第 1 名", True), ("男", "第 7 名", False)]),
                                      ("2026", [("女", r"\bfseries 李佳蓉\ 第 1 名", True), ("男", "第 7 名", False)])])
-cap(RT, 576, r"判斷：部分支持", r"(a) 同區其他候選人中女性越多，女性的當選機率優勢越小（\(p=.019\)）；削弱優勢的主要是\textbf{同黨}女性（\(p=.020\)），他黨女性幾乎沒有影響。(b) 首次改派的女性當選率 \accentdata{groupPink}{83\%}，高於此區已有同黨女性時再派的女性（74\%）與男性新人（58\%）。")
-div(RT, 612)
+cap(RT, 620, r"判斷：全國支持，六都不明顯", r"(a) 全國：同區其他候選人中女性越多，女性優勢越小（\(p=.019\)）；六都則沒有明顯關係（\(p=.75\)）。深色＝95\% 信賴區間不含 0；灰字為各女性比例區間的選區×屆別數。(b) 全國首次改派的女性當選率 83\%，高於再派女性（74\%）與男性新人（58\%）；六都兩者相同（73\%）。")
+div(RT, 656)
 
 # H3
-sub(RT, 625, "H3　個人品牌：女性比較會經營社群嗎？")
-raw(r"\node[anchor=east,inner sep=0pt,text=ruleblue] at (814,625) {\hei\fs{17}{20}\bfseries 樣本：六都 2026 有 IG 貼文的候選人};")
-plot(RT, 635, 185, 100, "v4_h3_brand")
-para(RT + 193, 637, r"我們從\textbf{經營社群}的角度檢驗女性是否較會經營個人品牌。女性每人發文數與男性差不多（中位數 44 對 47 篇），發文天數與內容類型也沒有差異；但每篇得到的按讚較多（26 對 18）。控制選區、現任、政黨與年齡後，女性的按讚約多 \accentdata{groupPink}{71\%}（\(p=.001\)）。", w=186, size=20, lead=25)
-cap(RT, 739, r"判斷：方向一致，因果不明", r"女性不是「做得比較多」，而是「得到比較多回應」；按讚多也可能反映候選人原本的知名度。")
-div(RT, 765)
+sub(RT, 669, "H3　個人品牌：女性比較會經營社群嗎？")
+raw(r"\node[anchor=east,inner sep=0pt,text=ruleblue] at (814,669) {\hei\fs{17}{20}\bfseries 樣本：六都 2026 有 IG 貼文的候選人};")
+plot(RT, 679, 185, 86, "v4_h3_brand")
+para(RT + 193, 681, r"我們從\textbf{經營社群}的角度檢驗女性是否較會經營個人品牌。女性每人發文數與男性差不多（中位數 44 對 47 篇），發文天數與內容類型也沒有差異；但每篇得到的按讚較多（26 對 18）。控制選區、現任、政黨與年齡後，女性的按讚約多 \accentdata{groupPink}{71\%}（\(p=.001\)）。", w=186, size=20, lead=25)
+cap(RT, 769, r"判斷：方向一致，因果不明", r"女性不是「做得比較多」，而是「得到比較多回應」；按讚多也可能反映候選人原本的知名度。")
+div(RT, 795)
 
 # H4 長相
-sub(RT, 778, "H4　年輕女性形象：長相，還是整體印象？")
-raw(r"\node[anchor=east,inner sep=0pt,text=ruleblue] at (814,778) {\hei\fs{17}{20}\bfseries 樣本：六都 2026 議員候選人的公報大頭照};")
-para(RT, 788, r"我們用兩種方式評估長相：\textbf{①} AI 模型 \textbf{Claude} 看公報大頭照，評\textbf{能幹、吸引力、親和力}三項印象（1–7 分，兩輪獨立評分，相關 0.82–0.87）；\textbf{②} \textbf{Google MediaPipe} 量測 15 項五官比例（臉型、眼睛大小、左右對稱、嘴角上揚等）。", size=20, lead=25)
-plot(RT, 815, TW, 104, "v4_h5_appearance")
-cap(RT, 922, r"判斷：整體印象，而非五官比例", r"(a) 未滿 40 歲女性的吸引力與親和力明顯高於同齡男性，能幹則相近。(b) 所有候選人中，AI 吸引力每高 1 分，當選率高 8.8 個百分點；同選區比較並控制現任、政黨、年齡後，仍高 4.2 個百分點（\(p=.014\)）。(c) 控制 15 項五官比例後，年輕女性的當選優勢不但沒有消失，還從 +14.3 增至 \accentdata{groupPink}{+17.4} 個百分點（以得票門檻比衡量則幾乎不變）。AI 評分可能帶模型偏誤。")
-div(RT, 970)
+sub(RT, 808, "H4　年輕女性形象：整體形象，還是五官？")
+raw(r"\node[anchor=east,inner sep=0pt,text=ruleblue] at (814,808) {\hei\fs{17}{20}\bfseries 樣本：六都 2026 議員候選人的公報大頭照};")
+para(RT, 818, r"我們用兩種方式評估長相：\textbf{①} AI 模型 \textbf{Claude} 看公報大頭照，評\textbf{能力好、吸引力、親和力}三項印象（1–7 分，兩輪獨立評分，相關 0.82–0.87）；\textbf{②} \textbf{Google MediaPipe} 量測 15 項五官比例（臉型、眼睛大小、左右對稱、嘴角上揚等）。", size=20, lead=25)
+plot(RT, 845, TW, 102, "v4_h5_appearance")
+cap(RT, 950, r"判斷：整體印象，而非五官比例", r"(a) 未滿 40 歲女性的吸引力與親和力明顯高於同齡男性，能力好則相近。(b) 所有候選人中，AI 吸引力每高 1 分，當選率高 8.8 個百分點；同選區比較並控制現任、政黨、年齡後，仍高 4.2 個百分點（\(p=.014\)）。但 7 分只有 19 人，當選率（68\%）並未高於 4–6 分。(c) 控制 15 項五官比例後，年輕女性的當選優勢不但沒有消失，還從 +14.3 增至 \accentdata{groupPink}{+17.4} 個百分點。")
+div(RT, 1000)
 
 # 結論
-sub(RT, 983, "結論：年輕女性是特別鮮明的一群")
-para(RT, 994, r"控制政治家族、現任與保障名額後，女性仍較容易當選，而且\textbf{越年輕優勢越大}：25 歲女性比同齡男性多約 14 個百分點，55 歲以後差距不再顯著（年齡斜率屬趨勢，2026 單屆未達顯著）。年輕女性的政見最偏向育兒與凍卵，60 歲以上女性在這些議題上則接近男性；性平是各年齡女性都較常提。女性的優勢\textbf{並非來自較好的條件}（H1 不支持），部分來自\textbf{選區結構}（H2 部分支持：同區、尤其同黨女性少時，首次派出的女性特別容易當選），更多與\textbf{選民的反應}重疊：女性發文並不較多，卻得到較多回應（H3 方向一致）；年輕女性在照片上給人較高的親和力與吸引力，這種整體印象與得票相關，而五官比例本身並不能說明她們的優勢（H4）。", size=24, lead=31)
-cap(RT, 1098, r"研究限制", r"全部是關聯，不是因果。政治家族、IG 與長相只有六都；IG 互動可能反映原有知名度；長相為 AI 評分，可能帶模型偏誤；年齡分組的政見差異屬趨勢。")
-cap(RT, 1136, r"資料來源", r"中選會 2018–2026 議員得票、2026 選舉公報（含候選人照片）、候選人公開 IG 帳號。")
+sub(RT, 1012, "結論：年輕女性形象鮮明，且具有當選優勢")
+para(RT, 1022, r"控制現任、政黨、年齡與政治家族後，女性仍較容易當選，而且\textbf{越年輕優勢越大}：25 歲女性比同齡男性多約 20 個百分點（年齡斜率邊際顯著）。年輕女性的政見最偏向性平、育兒與凍卵，60 歲以上女性則與男性相近。女性的優勢\textbf{並非來自較好的條件}（H1 不支持），\textbf{選區結構}的作用在全國可見、在六都不明顯（H2），而是與\textbf{選民的反應}重疊：女性發文並不較多，卻得到較多回應（H3 方向一致）；年輕女性在照片上給人較高的親和力與吸引力，這種整體印象與得票相關，而五官比例本身並不能說明她們的優勢（H4）。不過，本研究只涵蓋地方議員選舉，結論的\textbf{外部效度}仍無法確定。議員選舉採複數選區、單記不可讓渡投票制，候選人多、當選門檻相對低，並設有婦女保障名額；這些制度條件可能讓「女性」更容易成為選民辨識候選人的線索。到了立委、縣市長等單一席次、競爭更集中的選舉，女性的當選優勢是否仍然存在、方向是否相同，都需要另外檢驗。\textbf{未來方向}是追蹤同一批候選人在不同層級選舉的參選與當選紀錄，比較女性優勢是否隨選舉層級與制度而改變。", size=20, lead=25)
+cap(RT, 1129, r"研究限制", r"全部是關聯，不是因果；IG 互動可能反映原有知名度；長相為 AI 評分，可能帶模型偏誤。")
+cap(RT, 1149, r"資料來源", r"中選會 2018–2026 議員得票、2026 選舉公報（含候選人照片）、候選人公開 IG 帳號。")
 
 # ---------------------------------------------------------------- TeX 輸出
 PRE = r"""% XeLaTeX, two passes from deliverable/poster. All layout coordinates are mm.
@@ -270,13 +271,13 @@ PRE = r"""% XeLaTeX, two passes from deliverable/poster. All layout coordinates 
 \newcommand{\panel}[4]{%
   \draw[ruleblue,line width=.56mm] (#1,#2) rectangle ++(400,#3);
   \node[anchor=north west,fill=royal,inner xsep=8mm,inner ysep=3.4mm,
-        minimum height=23mm,text=white] at (#1,#2)
-    {\fs{41}{47}\bfseries #4};}
+        minimum height=20mm,text=white] at (#1,#2)
+    {\fs{36}{41}\bfseries #4};}
 \newcommand{\subtitleat}[3]{%
   \node[anchor=west,text=navy,inner sep=0pt] at (#1,#2)
-    {\fs{31}{36}\hei\bfseries #3};}
+    {\fs{28}{33}\hei\bfseries #3};}
 \newcommand{\captionat}[5]{%
-  \textat{#1}{#2}{#3}{\fs{21}{26}\hei
+  \textat{#1}{#2}{#3}{\fs{22.5}{28}\hei
     {\color{navy}\bfseries #4}\quad #5}}
 \newcommand{\divider}[2]{\draw[hair,line width=.42mm] (#1,#2)--++(379,0);}
 \newcommand{\plotbox}[5]{%
@@ -319,15 +320,14 @@ PRE = r"""% XeLaTeX, two passes from deliverable/poster. All layout coordinates 
 \null
 \begin{tikzpicture}[remember picture,overlay,x=1mm,y=-1mm]
 \begin{scope}[shift={(current page.north west)}]
-\shade[left color=navy,middle color=royal,right color=navy] (16,16) rectangle (825,146);
-\draw[white,opacity=.58,line width=.45mm] (19,19) rectangle (822,143);
-\midtext{78}{81}{\includegraphics[width=74mm]{asset/ntu-emblem.png}}
-\midtext{462}{46}{\color{white}\fs{84}{94}\bfseries 為什麼女性議員候選人比較容易當選？}
-\midtext{462}{80}{\color{white}\fs{50}{60}\bfseries 從六都議員分群出發：家族、條件、選民反應與長相}
-\draw[white,opacity=.55,line width=.45mm] (255.5,97)--(668.5,97);
-\midtext{462}{111}{\color{white}\fs{32}{38}\bfseries
-  張睿庠 \enspace B12303030\qquad 楊喬茵 \enspace B12303061\qquad 許以琳 \enspace B12303131}
-\midtext{462}{131}{\color{white}\fs{26}{31}\latin ECON 5166\quad \hei 第三組期末研究}
+\shade[left color=navy,middle color=royal,right color=navy] (16,16) rectangle (825,81);
+\draw[white,opacity=.58,line width=.45mm] (19,19) rectangle (822,78);
+\midtext{58}{48.5}{\includegraphics[width=50mm]{asset/ntu-emblem.png}}
+\midtext{420.5}{33}{\color{white}\fs{54}{62}\bfseries 女性議員候選人的當選優勢：2026 年六都議員選舉的實證分析}
+\midtext{420.5}{53}{\color{white}\fs{34}{40}\bfseries 從六都議員分群出發：家族、條件、選民反應與長相}
+\midtext{420.5}{70}{\color{white}\fs{23}{28}\bfseries
+  張睿庠 \enspace B12303030\qquad 楊喬茵 \enspace B12303061\qquad 許以琳 \enspace B12303131\qquad\qquad
+  2026 Fall 資料科學與社會研究\quad 第三組期末專題}
 """
 POST = r"""\end{scope}
 \end{tikzpicture}
@@ -345,7 +345,7 @@ def tex_line(e):
         return rf"\subtitleat{{{e[1]}}}{{{e[2]}}}{{{e[3]}}}"
     if k == "para":
         _, x, y, w, s, l, t = e
-        return rf"\textat{{{x}}}{{{y}}}{{{w}}}{{\fs{{{s}}}{{{l}}}{t}}}"
+        return rf"\textat{{{x}}}{{{y}}}{{{w}}}{{\fs{{{s + 1.5}}}{{{l + 1.8}}}{t}}}"   # 2026-12-25：內文大一號
     if k == "cap":
         _, x, y, w, b, t = e
         return rf"\captionat{{{x}}}{{{y}}}{{{w}}}{{{b}}}{{{t}}}"
@@ -381,7 +381,9 @@ def tex_line(e):
     raise ValueError(k)
 
 
-TEX_OUT.write_text(PRE + "\n".join(tex_line(e) for e in E) + "\n" + POST, encoding="utf-8")
+K_Y = 1.06385   # 2026-12-25：頁首縮一半，內容 y=155–1173 對應到 90–1173
+BODY_OPEN = rf"\begin{{scope}}[cm={{1,0,0,{K_Y},(0mm,{155 * K_Y - 90:.3f}mm)}}]"
+TEX_OUT.write_text(PRE + BODY_OPEN + "\n" + "\n".join(tex_line(e) for e in E) + "\n\\end{scope}\n" + POST, encoding="utf-8")
 print("wrote", TEX_OUT.name)
 
 # ---------------------------------------------------------------- PNG 預覽

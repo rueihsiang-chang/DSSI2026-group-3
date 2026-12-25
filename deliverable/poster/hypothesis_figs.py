@@ -2,8 +2,8 @@
 
 從 deliverable/poster 執行：python hypothesis_figs.py
 沿用 female_story_figs.py 的字型、配色與尺寸慣例（以實際 mm 輸出，300 dpi）。全部是描述性關聯。
-- v4_h2_distinct：同區其他女性比例與女性優勢（2018–2026 全國，同 finding/female_council_heterogeneity_20261222.ipynb 表 9）；
-  黨內首次派女性的女性新人當選率（全國 2022、2026，國民黨與民進黨非現任者，席次不變的區域選區）。
+- v4_h2_distinct：同區其他女性比例與女性優勢（2018–2026 全國與六都並列；模型同 finding/female_council_heterogeneity_20261222.ipynb 表 9）；
+  黨內首次派女性的女性新人當選率（六都 2022、2026，國民黨與民進黨非現任者，席次不變的區域選區）。
 - v4_h3_brand：六都 2026 有 IG 貼文者，男女的觀測貼文數與每篇按讚（中位數）。
 - v4_h4_topics、v4_h4_converge：六都議員公報政見細項主題占比（男女差距最大的各 3 項），
   以及各年齡組男女政見輪廓差距（主題占比差的絕對值總和 ÷ 2）與隨機分組的對照。
@@ -60,77 +60,118 @@ def cl(m, df, col):
 
 
 # ====================================================================== H2
-p = pd.read_csv(DATA / "council_votes_panel_2018_2026_20261222.csv", keep_default_na=False, na_values=[""],
-                dtype={"cec_victor_flag": str, "education": str})
-p["female"] = p["sex"].eq("女").astype(int); p["incumbent"] = p["is_incumbent"].astype(int); p["elected_01"] = p["elected"].astype(int)
-p["party5"] = p["party_name"].map(MAJOR).fillna("其他政黨")
-p["age_group"] = pd.cut(p["age"], [0, 39, 49, 59, 200], labels=["a", "b", "c", "d"])
-p["district_year"] = p["year"].astype(str) + "|" + p["council_type"] + "|" + p["constituency_type"] + "|" + p["county_city"] + "|" + p["district_no"].astype(str)
-g = p.groupby("district_year")
-p["other_female_share"] = (g["female"].transform("sum") - p["female"]) / (g["female"].transform("count") - 1).replace(0, np.nan)
-dd = p.dropna(subset=["other_female_share"])
+pall = pd.read_csv(DATA / "council_votes_panel_2018_2026_20261222.csv", keep_default_na=False, na_values=[""],
+                   dtype={"cec_victor_flag": str, "education": str})
+SIX = ["臺北市", "新北市", "桃園市", "臺中市", "臺南市", "高雄市"]
+pall["female"] = pall["sex"].eq("女").astype(int); pall["incumbent"] = pall["is_incumbent"].astype(int); pall["elected_01"] = pall["elected"].astype(int)
+pall["party5"] = pall["party_name"].map(MAJOR).fillna("其他政黨")
+pall["age_group"] = pd.cut(pall["age"], [0, 39, 49, 59, 200], labels=["a", "b", "c", "d"])
+pall["district_year"] = pall["year"].astype(str) + "|" + pall["council_type"] + "|" + pall["constituency_type"] + "|" + pall["county_city"] + "|" + pall["district_no"].astype(str)
+g = pall.groupby("district_year")
+pall["other_female_share"] = (g["female"].transform("sum") - pall["female"]) / (g["female"].transform("count") - 1).replace(0, np.nan)
 CTRL = 'incumbent + C(party5, Treatment("無黨籍")) + C(age_group, Treatment("b")) + C(district_year)'
-mh = cl(smf.ols(f"elected_01 ~ female + female:other_female_share + {CTRL}", dd), dd, "district_year")
-xs = np.linspace(0, 0.6, 61); ef, lo, hi = [], [], []
-for x in xs:
-    t = mh.t_test(f"female + {x}*female:other_female_share = 0")
-    ef.append(float(np.squeeze(t.effect)) * 100); c = np.asarray(t.conf_int()).ravel() * 100; lo.append(c[0]); hi.append(c[1])
-# 黨內首次派女性：席次不變的區域選區，國民黨與民進黨非現任者，2022、2026
-p["dist"] = p["council_type"] + "|" + p["constituency_type"] + "|" + p["electoral_district"]
-seats = p.groupby(["dist", "year"])["seats"].first().unstack()
-gp = p.groupby(["dist", "party_name", "year"]).agg(n=("female", "size"), nf=("female", "sum"))
-PREV = {2022: 2018, 2026: 2022}
-nm = p[p["party_name"].isin(["中國國民黨", "民主進步黨"]) & p["incumbent"].eq(0) & p["year"].isin([2022, 2026]) & p["constituency_type"].eq("區域")].copy()
-
-
-def hist(r):
-    k = (r.dist, r.party_name, PREV[r.year])
-    if k not in gp.index:
-        return "new"
-    return "male_only" if gp.loc[k, "nf"] == 0 else "had_women"
-
-
-nm["party_hist"] = nm.apply(hist, axis=1)
-nm["same_seats"] = [seats.loc[d_, PREV[y]] == seats.loc[d_, y] for d_, y in zip(nm["dist"], nm["year"])]
-nm = nm[nm["same_seats"] & nm["party_hist"].ne("new")]
-bars = [("該黨首次在此區\n派女性", nm[nm["party_hist"].eq("male_only") & nm["female"].eq(1)]["elected_01"]),
-        ("此區已有同黨女性\n時再派女性", nm[nm["party_hist"].eq("had_women") & nm["female"].eq(1)]["elected_01"]),
-        ("派男性新人", nm[nm.female == 0]["elected_01"])]
-
-f, axs = plt.subplots(1, 2, figsize=(379 * MM, 90 * MM), gridspec_kw={"width_ratios": [1.25, 1]})
-ax = axs[0]
-TEAL = "#00755F"
 pts_ = [0, 20, 40, 60]
+
+
+def curve(df):
+    """女性 × 同區其他女性比例；回傳 0／20／40／60% 的女性優勢與 95% CI、交互作用 p、各比例附近的選區×屆別數。"""
+    dd = df.dropna(subset=["other_female_share"])
+    m = cl(smf.ols(f"elected_01 ~ female + female:other_female_share + {CTRL}", dd), dd, "district_year")
+    out = []
+    for x in pts_:
+        tt = m.t_test(f"female + {x / 100}*female:other_female_share = 0")
+        c = np.asarray(tt.conf_int()).ravel() * 100
+        out.append((float(np.squeeze(tt.effect)) * 100, c[0], c[1]))
+    dsh = df.groupby("district_year")["female"].mean()
+    bins = pd.cut(dsh, [-0.01, 0.10, 0.30, 0.50, 1.01], labels=pts_, right=False).value_counts().reindex(pts_)
+    return out, m.pvalues["female:other_female_share"], bins, int(m.nobs)
+
+
+# 2026-12-25 學生決定：海報全部用六都；H2(a) 另疊上全國版，呈現「全國有、六都不明顯」
+CUR = {"全國": curve(pall), "六都": curve(pall[pall["county_city"].isin(SIX)])}
+PREV = {2022: 2018, 2026: 2022}
+
+
+def nominations(df):
+    """黨內首次派女性：席次不變的區域選區，國民黨與民進黨非現任者，2022、2026。回傳 (nm, bars)。"""
+    df = df.copy()
+    df["dist"] = df["council_type"] + "|" + df["constituency_type"] + "|" + df["electoral_district"]
+    seats = df.groupby(["dist", "year"])["seats"].first().unstack()
+    gp = df.groupby(["dist", "party_name", "year"]).agg(n=("female", "size"), nf=("female", "sum"))
+    nm = df[df["party_name"].isin(["中國國民黨", "民主進步黨"]) & df["incumbent"].eq(0) & df["year"].isin([2022, 2026]) & df["constituency_type"].eq("區域")].copy()
+
+    def hist(r):
+        k = (r.dist, r.party_name, PREV[r.year])
+        if k not in gp.index:
+            return "new"
+        return "male_only" if gp.loc[k, "nf"] == 0 else "had_women"
+
+    nm["party_hist"] = nm.apply(hist, axis=1)
+    nm["same_seats"] = [seats.loc[d_, PREV[y]] == seats.loc[d_, y] for d_, y in zip(nm["dist"], nm["year"])]
+    nm = nm[nm["same_seats"] & nm["party_hist"].ne("new")]
+    bars = [("該黨首次在此區\n派女性", nm[nm["party_hist"].eq("male_only") & nm["female"].eq(1)]["elected_01"]),
+            ("此區已有同黨女性\n時再派女性", nm[nm["party_hist"].eq("had_women") & nm["female"].eq(1)]["elected_01"]),
+            ("派男性新人", nm[nm.female == 0]["elected_01"])]
+    return nm, bars
+
+
+nm_nat, bars_nat = nominations(pall)
+p = pall[pall["county_city"].isin(SIX)].copy()   # 案例與 (b) 的六都
+nm, bars = nominations(p)
+ORG, ORG_L, PUR, PUR_L = "#C8551B", "#F0B48F", "#6A3E9E", "#BDA8DA"   # 全國＝橘、六都＝紫（2026-12-25 學生指定）
+
+f, axs = plt.subplots(1, 2, figsize=(379 * MM, 122 * MM), gridspec_kw={"width_ratios": [1.25, 1]})
+ax = axs[0]
+# 全國（橘）：寬長條；六都（紫）：窄長條疊在前面；CI 稍微錯開
+for x, (e_, l_, h_) in zip(pts_, CUR["全國"][0]):
+    sig = l_ > 0 or h_ < 0
+    ax.bar(x, e_, width=13, color=ORG if sig else ORG_L, zorder=2)
+    ax.errorbar(x - 3.2, e_, yerr=[[e_ - l_], [h_ - e_]], color=ORG, capsize=4, lw=1.6, zorder=4)
+    ax.text(x - 3.2, h_ + 0.8, f"{round(e_, 1) + 0.0:+.1f}", ha="center", va="bottom", fontsize=13, color=ORG, fontweight="bold")
+for x, (e_, l_, h_) in zip(pts_, CUR["六都"][0]):
+    sig = l_ > 0 or h_ < 0
+    ax.bar(x + 2.2, e_, width=5.5, color=PUR if sig else PUR_L, zorder=3, edgecolor="white", lw=0.8)
+    ax.errorbar(x + 2.2, e_, yerr=[[e_ - l_], [h_ - e_]], color=PUR, capsize=4, lw=1.6, zorder=4)
+    ax.text(x + 2.2, l_ - 0.8, f"{round(e_, 1) + 0.0:+.1f}", ha="center", va="top", fontsize=13, color=PUR, fontweight="bold")
+for k, (out, pv, bins, n) in CUR.items():
+    print("H2(a)", k, "N", n, "p", round(pv, 3), [tuple(round(v, 1) for v in o) for o in out], "選區分段", bins.to_dict(), "合計", int(bins.sum()))
+y_lo = min(o[1] for v in CUR.values() for o in v[0]) - 17
+bn, bs = CUR["全國"][2], CUR["六都"][2]
 for x in pts_:
-    i = int(round(x)); e_, l_, h_ = ef[i], lo[i], hi[i]
-    ax.bar(x, e_, width=11, color=TEAL if l_ > 0 else "#9CC9BE", zorder=2)
-    ax.errorbar(x, e_, yerr=[[e_ - l_], [h_ - e_]], color=INK, capsize=5, lw=1.5, zorder=3)
-    ax.text(x + 6.5, e_, f"{e_:+.1f}", va="center", fontsize=16, color=TEAL, fontweight="bold")
+    ax.text(x, y_lo + 5.6, f"全國 {bn[x]} 區（{bn[x] / bn.sum() * 100:.0f}%）", ha="center", va="bottom", fontsize=11.5, color=ORG, fontweight="bold")
+    ax.text(x, y_lo + 1.0, f"六都 {bs[x]} 區（{bs[x] / bs.sum() * 100:.0f}%）", ha="center", va="bottom", fontsize=11.5, color=PUR, fontweight="bold")
+ax.set_ylim(y_lo, max(o[2] for v in CUR.values() for o in v[0]) + 10)
+from matplotlib.patches import Patch
+ax.legend(handles=[Patch(color=ORG, label=f"全國（p={CUR['全國'][1]:.3f}）"), Patch(color=PUR_L, label=f"六都（p={CUR['六都'][1]:.2f}）")],
+          frameon=False, fontsize=13, loc="upper right", ncol=2, handlelength=1.4, columnspacing=1.2)
 ax.axhline(0, color=INK, lw=1.2)
 ax.set_xlabel("同選區其他候選人中的女性比例（%）"); ax.set_ylabel("當選機率差距：女－男（百分點）", fontsize=14, labelpad=6)
-ax.set_title("(a) 同區女性越多，女性優勢越小", color=NAVY, fontweight="bold", loc="left")
-ax.set_xticks(pts_, ["0%", "20%", "40%", "60%"]); ax.set_xlim(-10, 72); ax.grid(axis="x", visible=False)
+ax.set_title("(a) 同區女性越多，女性優勢越小？全國與六都", color=NAVY, fontweight="bold", loc="left")
+ax.set_xticks(pts_, ["0%", "20%", "40%", "60%"]); ax.set_xlim(-10, 70); ax.grid(axis="x", visible=False)
 ax = axs[1]
-cols = [FEM, "#D98AB1", MALE]
-for i, ((lab, s), c) in enumerate(zip(bars, cols)):
-    v = s.mean() * 100
-    ax.bar(i, v, width=0.62, color=c)
-    ax.text(i, v + 2, f"{v:.0f}%", ha="center", fontsize=18, color=c, fontweight="bold")
-    ax.text(i, 4, f"{len(s)} 人", ha="center", fontsize=13, color="white")
-ax.set_xticks(range(3), [b[0] for b in bars], fontsize=13); ax.set_ylim(0, 100); ax.set_ylabel("當選率（%）", fontsize=15, labelpad=6)
-ax.text(2.45, 97, "當選率＝當選人數 ÷ 提名人數", ha="right", va="top", fontsize=13, color=INK)
+for i, ((lab, sn), (_, ss)) in enumerate(zip(bars_nat, bars)):
+    vn, vs = sn.mean() * 100, ss.mean() * 100
+    ax.bar(i - 0.06, vn, width=0.62, color=ORG, zorder=2)
+    ax.bar(i + 0.13, vs, width=0.30, color=PUR, zorder=3, edgecolor="white", lw=0.8)
+    top = max(vn, vs) + 2
+    ax.text(i - 0.2, top, f"{vn:.0f}%\n{len(sn)} 人", ha="center", va="bottom", fontsize=13, color=ORG, fontweight="bold", linespacing=1.0)
+    ax.text(i + 0.2, top, f"{vs:.0f}%\n{len(ss)} 人", ha="center", va="bottom", fontsize=13, color=PUR, fontweight="bold", linespacing=1.0)
+    print("H2(b)", lab.replace(chr(10), ""), "全國", len(sn), round(vn, 1), "六都", len(ss), round(vs, 1))
+ax.set_xticks(range(3), [b[0] for b in bars], fontsize=13); ax.set_ylim(0, 122); ax.set_yticks(range(0, 101, 20))
+ax.set_ylabel("當選率（%）＝當選人數 ÷ 提名人數", fontsize=13, labelpad=6)
+ax.legend(handles=[Patch(color=ORG, label="全國"), Patch(color=PUR, label="六都")], frameon=False, fontsize=13, loc="upper right", ncol=2, handlelength=1.4)
 ax.set_title("(b) 國民黨、民進黨新人的當選率，依提名類型", color=NAVY, fontweight="bold", loc="left", fontsize=16); ax.grid(axis="x", visible=False)
 f.tight_layout(w_pad=2.5)
 save(f, "v4_h2_distinct")
-print({"女性係數（0%）": round(mh.params["female"] * 100, 1), "交互作用": round(mh.params["female:other_female_share"], 3),
-       "p": round(mh.pvalues["female:other_female_share"], 3), "N": int(mh.nobs),
-       "當選率": {b[0].replace("\n", ""): (round(b[1].mean() * 100, 1), len(b[1])) for b in bars}})
+fo = nm[nm["party_hist"].eq("male_only") & nm["female"].eq(1)]
+print("H2(b)", [(lab.replace(chr(10), ""), len(s), round(s.mean() * 100, 1)) for lab, s in bars],
+      "首次派女性：選區×屆別", fo.groupby(["dist", "year"]).ngroups, "人", len(fo), "當選", int(fo["elected_01"].sum()), "第一名", int((fo["vote_rank"] == 1).sum()))
 
 # ====================================================================== H3
 st = pd.read_csv(DATA / "council_strategy_2026_20261222.csv", low_memory=False)
 six = st[st["is_six_city"] & st["has_ig_row"]].copy()
 igp = six[six["ig_has_posts"].eq(True) & six["ig_likes_median"].notna()]
-f, axs = plt.subplots(1, 2, figsize=(185 * MM, 100 * MM))
+f, axs = plt.subplots(1, 2, figsize=(185 * MM, 86 * MM))
 for ax, (col, lab, tt) in zip(axs, [("ig_observed_posts", "每人貼文數（中位數）", "(a) 發文量：差不多"),
                                      ("ig_likes_median", "每篇按讚數（中位數）", "(b) 每篇按讚：女性較多")]):
     for i, (sx, c) in enumerate([("男", MALE), ("女", FEM)]):
@@ -218,10 +259,10 @@ m0 = cl(smf.ols(f"elected_01 ~ fy + fo + {C5}", d), d, "district_id")
 m1 = cl(smf.ols(f"elected_01 ~ fy + fo + abs_yaw + pitch_deg + log_face_px + " + " + ".join(c + "_s" for c in FEATS) + f" + {C5}", d), d, "district_id")
 ma = cl(smf.ols(f"votes_to_cutoff_ratio ~ female + attr_s + {C5}", d), d, "district_id")
 
-f, axs = plt.subplots(1, 3, figsize=(379 * MM, 112 * MM), gridspec_kw={"width_ratios": [1.25, 0.95, 0.8]})
+f, axs = plt.subplots(1, 3, figsize=(379 * MM, 110 * MM), gridspec_kw={"width_ratios": [1.25, 0.95, 0.8]})
 ax = axs[0]
 y_ = d[d.young.eq(1)]
-TR = [("competence", "能幹"), ("attractiveness", "吸引力"), ("approachability", "親和力")]
+TR = [("competence", "能力好"), ("attractiveness", "吸引力"), ("approachability", "親和力")]
 for i, (t, lab) in enumerate(TR):
     pv = stats.ttest_ind(y_[y_.female == 1][t], y_[y_.female == 0][t], equal_var=False).pvalue
     for sx, c, off in [(0, MALE, -0.19), (1, FEM, 0.19)]:
@@ -236,6 +277,7 @@ ax = axs[1]
 d["lvl"] = d["attractiveness"].round().clip(2, 7)    # 1 分只有 1 人，併入 2 分
 lv = d.groupby("lvl")["elected_01"].agg(["mean", "size"])
 mr = smf.ols("elected_01 ~ attractiveness", d).fit(cov_type="HC1")
+mrc = cl(smf.ols(f"elected_01 ~ attractiveness + {C5}", d), d, "district_id")
 xx = np.linspace(1.5, 7, 50); pr = mr.get_prediction(pd.DataFrame({"attractiveness": xx})).summary_frame()
 ax.fill_between(xx, pr["mean_ci_lower"] * 100, pr["mean_ci_upper"] * 100, color=FEM, alpha=.15)
 ax.plot(xx, pr["mean"] * 100, color=FEM, lw=2.5)
@@ -243,9 +285,15 @@ ax.scatter(lv.index, lv["mean"] * 100, s=lv["size"] * 2.2, color=FEM, alpha=.85,
 for k, r in lv.iterrows():
     ax.text(k, r["mean"] * 100 - 4 - np.sqrt(r["size"]) * 0.75, f"{r['size']:.0f}人", ha="center", va="top", fontsize=11, color=INK)
 ax.text(1.7, 93, f"每 +1 分，當選率 +{mr.params['attractiveness']*100:.1f} 個百分點", fontsize=13, color=FEM, fontweight="bold")
+# 2026-12-25 學生要求補充：7 分這群人數少，當選率並未高於 4–6 分
+r7 = lv.loc[7.0]
+ax.annotate(f"7 分只有 {r7['size']:.0f} 人，\n當選率 {r7['mean']*100:.0f}%，未較高", xy=(7, r7["mean"] * 100), xytext=(6.95, 32),
+            ha="right", va="center", fontsize=12, color=GREY, fontweight="bold",
+            arrowprops=dict(arrowstyle="-", color=GREY, lw=1.2))
 ax.set_xlim(1.5, 7.4); ax.set_ylim(15, 100); ax.set_xticks(range(2, 8))
 ax.set_xlabel("AI 吸引力評分（1–7，四捨五入）"); ax.set_ylabel("當選率（%）＝當選人數 ÷ 候選人數", fontsize=13, labelpad=6)
 ax.set_title("(b) 越好看，越容易當選", color=NAVY, fontweight="bold", loc="left")
+print("各分數當選率", (lv["mean"] * 100).round(1).to_dict(), "控制後每分", round(mrc.params["attractiveness"] * 100, 1), "p", round(mrc.pvalues["attractiveness"], 3))
 print("吸引力每 1 分（原始）", round(mr.params["attractiveness"] * 100, 1), "p", mr.pvalues["attractiveness"])
 ax = axs[2]
 for i, (lab, m) in enumerate([("未控制\n五官", m0), ("控制 15 項\n五官比例", m1)]):

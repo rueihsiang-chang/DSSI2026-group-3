@@ -50,11 +50,35 @@ def save(f, name):
 
 
 # ---------- v3_fig2c_ladder3 ----------
-lad = pd.read_csv(OUT / "v3_fig2b_ladder.csv").set_index("label")
+# 2026-12-25 學生決定海報全部用六都：改在這裡以六都 2026 議員候選人重估（同 female_story_figs.py 的模型）
+SIXF, SIXF_SHA = DATA / "council_votes_2026_six_city_g1g6_20261221.csv", "52625fd675a491d5126c0c6d6328e67ff60bac67be6cf4088ac3d2606ef4aec3"
+assert hashlib.sha256(SIXF.read_bytes()).hexdigest() == SIXF_SHA, "六都得票檔與登記的 SHA-256 不同"
+import statsmodels.formula.api as smf0
+sx = pd.read_csv(SIXF)
+tob = lambda c: c.astype(str).str.lower().isin(["true", "1", "1.0"]).astype(int)
+sx["female"] = sx.sex.eq("女").astype(int); sx["inc"] = tob(sx.is_incumbent); sx["elected"] = tob(sx.elected)
+sx["quota"] = tob(sx.quota_elected.fillna(False)); sx["elected_noquota"] = np.where(sx.quota == 1, 0, sx.elected)
+sx["party"] = np.where(sx.party_name.isin(["中國國民黨", "民主進步黨", "台灣民眾黨"]), sx.party_name, "其他／無黨")
+sx["agegrp"] = pd.cut(sx.age_2026, [0, 39, 49, 59, 120], labels=["未滿 40", "40–49", "50–59", "60+"])
+FE = " + C(electoral_district)"
+FAM = " + G6_political_family + G5_first_time_any_elected_office + C(G3_education_level)"
+L = []
+for key, fml, cols in [("原始差距", "elected ~ female", ()), ("＋是否現任", "elected ~ female + inc" + FE, ()),
+                       ("＋排除保障名額當選", "elected_noquota ~ female + inc + C(party) + C(agegrp)" + FE, ()),
+                       ("＋家族", "elected ~ female + inc + C(party) + C(agegrp)" + FAM + FE,
+                        ("G6_political_family", "G5_first_time_any_elected_office", "G3_education_level"))]:
+    dd_ = sx.dropna(subset=list(cols))
+    r_ = smf0.ols(fml, dd_).fit(cov_type="cluster", cov_kwds={"groups": pd.factorize(dd_.electoral_district)[0]})
+    L.append((key, r_.params["female"] * 100, r_.bse["female"] * 100, r_.pvalues["female"], len(dd_)))
+lad = pd.DataFrame(L, columns=["label", "b", "se", "p", "n"]).set_index("label")
+print(lad.round(3).to_string())
+print("六都當選率：女", round(sx[sx.female == 1].elected.mean() * 100, 1), "男", round(sx[sx.female == 0].elected.mean() * 100, 1),
+      "保障名額當選", int(sx.quota.sum()), "N", len(sx))
 rows = [("原始差距", "未控制任何變數"),
         ("＋是否現任", "控制：同選區比較、現任"),
-        ("＋排除保障名額當選", "控制：同選區比較、現任、政黨、年齡\n（並排除靠保障名額當選者）")]
-f, ax = plt.subplots(figsize=(379 * MM, 72 * MM))
+        ("＋排除保障名額當選", "控制：同選區比較、現任、政黨、年齡"),
+        ("＋家族", "控制：同選區比較、現任、政黨、年齡、\n政治家族、首次參選、學歷")]
+f, ax = plt.subplots(figsize=(379 * MM, 86 * MM))
 y = np.arange(len(rows))[::-1]
 for yi, (key, lab) in zip(y, rows):
     r = lad.loc[key]
@@ -65,8 +89,8 @@ for yi, (key, lab) in zip(y, rows):
     ax.text(r.b + 1.96 * r.se + 0.6, yi, f"{r.b:+.1f}{star}", va="center", fontsize=18, color=col, fontweight="bold")
 ax.axvline(0, color=INK, lw=1.4)
 ax.set_yticks(y, [lab for _, lab in rows], fontsize=17)
-ax.set_xlabel("當選率差距：女性－男性（百分點，95% 信賴區間；全國 1,493 人）")
-ax.set_xlim(-2, 22); ax.set_ylim(-0.6, len(rows) - 0.4); ax.grid(axis="y", visible=False)
+ax.set_xlabel("當選率差距：女性－男性（百分點，95% 信賴區間；六都 605 人，最後一列 593 人）")
+ax.set_xlim(-2, 26); ax.set_ylim(-0.6, len(rows) - 0.4); ax.grid(axis="y", visible=False)
 save(f, "v3_fig2c_ladder3")
 
 # ---------- v3_fig3c_age_curve ----------
@@ -77,7 +101,7 @@ p["party5"] = p["party_name"].map(MAJOR).fillna("其他政黨")
 p["age_group"] = pd.cut(p["age"], [0, 39, 49, 59, 200], labels=["未滿40歲", "40–49歲", "50–59歲", "60歲以上"])
 p["district_year"] = p["year"].astype(str) + "|" + p["council_type"] + "|" + p["constituency_type"] + "|" + p["county_city"] + "|" + p["district_no"].astype(str)
 p["age10c"] = (p["age"] - 45) / 10
-q = p[p["year"].eq(2026)].copy()
+q = p[p["year"].eq(2026) & p["county_city"].isin(["臺北市", "新北市", "桃園市", "臺中市", "臺南市", "高雄市"])].copy()   # 2026-12-25：海報全部用六都
 CTRL_P = 'incumbent + C(party5, Treatment("無黨籍")) + C(age_group, Treatment("40–49歲")) + C(district_year)'
 m = smf.ols(f"elected_01 ~ female + female:age10c + {CTRL_P}", q).fit(cov_type="cluster", cov_kwds={"groups": pd.factorize(q["district_year"])[0]})
 ages = np.arange(25, 71)
@@ -93,10 +117,7 @@ ax.axhline(0, color="grey", ls="--", lw=1.4)
 cross = ages[np.argmax(np.array(lo) < 0)]
 top = max(pp(hi)) * 1.12
 ax.axvspan(25, 39.5, color=FEM, alpha=.10, lw=0)
-ax.axvspan(cross, 70, color="#8A9BB0", alpha=.14, lw=0)
-ax.axvline(cross, color=INK, ls=":", lw=1.6)
 ax.text(32.25, top * 0.97, "未滿 40 歲\n優勢最大", ha="center", va="top", fontsize=20, color=FEM, fontweight="bold", linespacing=1.1)
-ax.text((cross + 70) / 2, top * 0.97, f"{cross} 歲以後\n不再顯著", ha="center", va="top", fontsize=20, color=INK, fontweight="bold", linespacing=1.1)
 for a_ in (25, 45):
     v = pp(eff)[list(ages).index(a_)]
     ax.scatter(a_, v, s=90, color=FEM, zorder=3); ax.text(a_ + 0.6, v + 1.2, f"{v:+.1f}", fontsize=18, color=FEM, fontweight="bold")
