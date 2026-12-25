@@ -5,8 +5,8 @@
 - v3_fig2c_ladder3：取 female_story_figs.py 產生的 asset/v3_fig2b_ladder.csv 中三列
   （未控制、控制同選區與現任、再控制政黨與年齡並排除保障名額當選），標籤寫明各列控制的變數。
 - v3_fig3c_age_curve：與 finding/female_council_hypotheses_20261222.ipynb 圖 2 相同的模型與畫法
-  （2022＋2026 全國議員候選人；女性 × 年齡交互作用；控制現任、政黨、年齡組與選區×屆別；
-  以選區×屆別為叢集），只拿掉 notebook 內的標題並以海報解析度輸出。
+  （女性 × 年齡交互作用；控制現任、政黨、年齡組與選區×屆別；以選區×屆別為叢集），
+  但依學生 2026-12-25 指示只用 2026 全國議員候選人（notebook 為 2022＋2026），並以海報解析度輸出。
 """
 from pathlib import Path
 import hashlib
@@ -77,7 +77,7 @@ p["party5"] = p["party_name"].map(MAJOR).fillna("其他政黨")
 p["age_group"] = pd.cut(p["age"], [0, 39, 49, 59, 200], labels=["未滿40歲", "40–49歲", "50–59歲", "60歲以上"])
 p["district_year"] = p["year"].astype(str) + "|" + p["council_type"] + "|" + p["constituency_type"] + "|" + p["county_city"] + "|" + p["district_no"].astype(str)
 p["age10c"] = (p["age"] - 45) / 10
-q = p[p["year"].isin([2022, 2026])].copy()
+q = p[p["year"].eq(2026)].copy()
 CTRL_P = 'incumbent + C(party5, Treatment("無黨籍")) + C(age_group, Treatment("40–49歲")) + C(district_year)'
 m = smf.ols(f"elected_01 ~ female + female:age10c + {CTRL_P}", q).fit(cov_type="cluster", cov_kwds={"groups": pd.factorize(q["district_year"])[0]})
 ages = np.arange(25, 71)
